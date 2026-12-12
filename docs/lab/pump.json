@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 13.9,
    "low_pct": -3.8,
-   "value": -0.4583,
+   "value": -0.4595,
    "missing": 0,
-   "last_pct": 3.37
+   "last_pct": 3.36
   },
   {
    "id": 2237,
@@ -16012,21 +16012,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 20173,
+  "scans": 20175,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 534
  },
  "equity_history": [
-  [
-   "2026-12-09T03:47:38Z",
-   360299.425
-  ],
-  [
-   "2026-12-09T03:48:38Z",
-   360299.2572
-  ],
   [
    "2026-12-09T03:49:35Z",
    360299.7779
@@ -36018,6 +36010,14 @@
   [
    "2026-12-12T22:25:45Z",
    532748.6991
+  ],
+  [
+   "2026-12-12T22:26:44Z",
+   532748.6705
+  ],
+  [
+   "2026-12-12T22:27:41Z",
+   532748.6979
   ]
  ],
  "log": [
@@ -37222,7 +37222,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BANK [GemsmineEth] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-12T22:25:45Z",
+ "last_run": "2026-12-12T22:27:41Z",
  "next_id": 2251,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -37256,38 +37256,6 @@
    "value": -1.398,
    "missing": 0,
    "last_pct": -6.81
-  },
-  {
-   "id": 2250,
-   "kind": "call",
-   "mint": "CjspZFZx1KMc1VVyMWLMKb2AD89sqki3M8NFU8WkE9B6",
-   "name": "BANK",
-   "channel": "GemsmineEth",
-   "entry_market": 1.37007373e-05,
-   "entry": 1.4248766792e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-12T22:24:44Z",
-   "entry_ts": 1797114284,
-   "pool": "D5NEJY5cBrYvosdUiZQiHTzCYcxAfWYAUXb3gWK7mNSY",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ρηχό pool",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "4cZh5dcfqz1WJwq7AmkESMrR2SANMezP68PMJyogXWP8": 226.04,
-    "8h7fFJaigSx57N9iYLM7ZbWBgVwSiVPWWmK6iCaFYzuR": 191.79,
-    "FmkVBavsVassMFVQG7tfPaQyH5tVjB7WApstxK82qW53": 182.39,
-    "9w2My399g5gRu9jj3ksAFZgkhhY6cawopUfUuS4kXGh6": 175.91,
-    "GxoQDLVvx8pNJN4ocf3nBVy3qYe1wy2kV4uSHMkKVgr7": 169.38
-   },
-   "cluster_pct": null,
-   "peak_pct": 29.0,
-   "low_pct": -6.1,
-   "value": 1.905,
-   "missing": 0,
-   "last_pct": 28.97
   }
  ],
  "events": [
@@ -37765,12 +37733,12 @@
   "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump": 1797113444,
   "CjspZFZx1KMc1VVyMWLMKb2AD89sqki3M8NFU8WkE9B6": 1797114284
  },
- "last_dump_check": 1797114284,
+ "last_dump_check": 1797114404,
  "shield": {
   "taken": 704,
   "taken_pnl": 532648.9455,
-  "blocked": 1541,
-  "blocked_pnl": 962.1018,
+  "blocked": 1542,
+  "blocked_pnl": 980.1969,
   "cluster_n": 5,
   "cluster_pnl": -13.3321
  },
@@ -75386,6 +75354,32 @@
    "pnl_pct": -59.79,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 2250,
+   "kind": "call",
+   "mint": "CjspZFZx1KMc1VVyMWLMKb2AD89sqki3M8NFU8WkE9B6",
+   "name": "BANK",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-12T22:24:44Z",
+   "entry_market": 1.37007373e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 204.4,
+   "low_pct": -6.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-12T22:26:44Z",
+   "exit_market": 4.17e-05,
+   "pnl": 18.0951,
+   "pnl_pct": 180.95,
+   "reason": "TP +100%",
+   "hold_min": 2.0
   }
  ],
  "wallets": {
