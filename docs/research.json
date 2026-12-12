@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-12T19:14:03Z",
+ "updated": "2026-12-12T19:18:55Z",
  "now": {
-  "topic": "Ουρά: Darvas Box, Connors MDD ETF, OPEX, Flipper, IBS5 + πτωτική αγορά",
-  "detail": "Backtest των 5 ιδεών της ουράς (SPY/QQQ/ETF ημερήσια) και έλεγχος short σπασίματος εύρους 4h σε BTC/ETH για πτωτική φάση."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "Connors 4 πτώσεις στις 5 (13 ETF) ΥΠΟΣΧΟΜΕΝΗ (OOS PF 1,70, 558 trades) → νέος paper agent down4. OPEX ΑΠΕΤΥΧΕ (OOS PF 1,00). Short σπασίματος 4h BTC/ETH ΑΠΕΤΥΧΕ (OOS 0,90)."
  },
- "next": "Αύριο: πτωτική αγορά — μετρητά + είσπραξη funding/HLP ως «agent αναμονής» και short μετά από σπάσιμο εύρους 4h μόνο σε BTC/ETH με time-stop· ουρά αν υπάρχει.",
+ "next": "Αύριο: ουρά (Darvas Box SPY/QQQ, 20% Flipper, IBS 5 ημερών) και πτωτική αγορά: μετρητά + funding ως «agent αναμονής».",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "x_connors_mdd_etf",
+   "date": "2026-12-12",
+   "name": "Connors MDD: αγορά ETF μετά από 4 πτώσεις στις 5 μέρες (13 ETF, έως 5×20%)",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Ουρά Δημήτρη· X @QuantifiedStrat (2026-12-12)· L. Connors «High Probability ETF Trading»· quantifiedstrategies.com «Multiple Days Up/Down (Connors)»",
+   "file": "bot/down4.py",
+   "oos": {
+    "period": "2021-01 – 2026-12",
+    "pf": 1.7,
+    "trades": 558,
+    "max_dd_pct": -10.5,
+    "cagr_pct": 6.0
+   },
+   "note": "Μπήκε ως paper agent 2026-12-12. Κανόνες ακριβώς όπως η ουρά, κόστος 0,05%/πλευρά, προτεραιότητα στο πιο κάτω από SMA5. IS 2003–20 PF 1,45 (1.471 trades, CAGR 3,5%, DD −15,7%)· OOS 69% επιτυχία, +0,33%/trade, Sharpe 0,84 (SPY B&H 0,81, CAGR 13%, DD −24,5%)· κάθε έτος 2021–26 θετικό (2022 +1,4%)· 2× κόστη PF 1,46· χωρίς τα 2 καλύτερα PF 1,67· 18 γειτονικές ρυθμίσεις (SMA100/200, 3–5 πτώσεις, έξοδος SMA3/5/10) OOS PF 1,20–4,76, όλες ≥1,2. ~1,6 trades/εβδ. Μοιάζει με το rsi2etf (πιθανή συσχέτιση). Χαμηλότερη απόδοση από buy&hold, αλλά μικρότερο ρίσκο και ~30% χρόνο στην αγορά."
+  },
+  {
+   "id": "x_opex_week_spy",
+   "date": "2026-12-12",
+   "name": "Εβδομάδα λήξης options (OPEX) στο SPY/QQQ",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Ουρά Δημήτρη· X @QuantifiedStrat (2026-12-12)· quantifiedstrategies «The Options Expiration Week Effect»",
+   "file": "docs/queue3_bt.json",
+   "oos": {
+    "period": "2016-01 – 2026-12",
+    "pf": 1.0,
+    "trades": 109,
+    "max_dd_pct": -19.3,
+    "cagr_pct": -0.2
+   },
+   "note": "Τιμή αναφοράς: SPY με φίλτρο SMA200. IS 1993–2015 PF 1,43 (195 trades, +0,25%/trade) αλλά OOS PF 1,00, μέσο −0,00%/εβδ. έναντι +0,19% για τυχαία εβδομάδα (bootstrap p=0,82). Χωρίς φίλτρο OOS PF 0,83, μόνο μήνες τριμήνου 0,62. QQQ: OOS 0,94 / 1,19 (SMA200) / 1,01, όλα κάτω από τυχαία εβδομάδα. Το φαινόμενο χάθηκε μετά το 2015 (πιθανώς λόγω εβδομαδιαίων/0DTE options)."
+  },
+  {
+   "id": "bear_breakdown_4h_btceth",
+   "date": "2026-12-12",
+   "name": "Πτωτική αγορά: short σε σπάσιμο χαμηλού εύρους 4h σε BTC/ETH (BTC<SMA100), time-stop και stop ATR",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Αίτημα Δημήτρη 8/12 (1)· Quantpedia «Revisiting Trend-following and Mean-reversion Strategies in Bitcoin» (MAX/MIN κανόνες, εδώ ανάποδα για short)· συνέχεια bear_short_breakdown (ημερήσιο)",
+   "file": "docs/queue3_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 0.9,
+    "trades": 65,
+    "max_dd_pct": -21.3,
+    "cagr_pct": -5.9
+   },
+   "note": "48 ρυθμίσεις: κλείσιμο 4h κάτω από χαμηλό 6/12/18/30 κεριών → short στο επόμενο άνοιγμα, έξοδος σε 3/6/12/18 κεριά, stop 0/2/3×ATR, κόστος 0,065%/πλευρά + funding. Διάμεσος IS PF 0,85, OOS 1,12. Καλύτερη στο IS (30 κεριά, 18 κεριά, 3×ATR) IS 1,08 → OOS 0,90· ανά έτος PF 0,68/1,23/0,14/3,55/0,67/1,14 (2021–26). 2022 μόνο θετικό. Σε ανοδική αγορά PF 0,70/0,58. Όπως και στο ημερήσιο: τα σπασίματα προς τα κάτω στο crypto αναστρέφονται συχνά."
+  },
   {
    "id": "bear_deep_rebound_btceth_4h",
    "date": "2026-12-11",
@@ -930,20 +978,6 @@
    "name": "Darvas Box στο SPY (σπάσιμο κουτιού)",
    "source": "X @QuantifiedStrat (2026-12-11, https://x.com/QuantifiedStrat/status/2131426282202177594): Darvas Box σε SPY, 279 trades, win rate 74,2%, profit factor 3,08 (κανόνες σε εικόνες, χωρίς αναφορά κόστους)",
    "ask": "Ημερήσια SPY και QQQ. Κουτί: νέο υψηλό 20 ημερών που δεν ξεπερνιέται για 3 μέρες = πάνω όριο, χαμηλότερο χαμηλό αυτών των ημερών = κάτω όριο. Είσοδος long στο κλείσιμο πάνω από το πάνω όριο, έξοδος στο κλείσιμο κάτω από το κάτω όριο (ή trailing στο κάτω όριο νέου κουτιού). Δοκίμασε παραλλαγές 10/20/50 ημερών και 2–4 ημερών επιβεβαίωσης, κόστος 0,05%/πλευρά, εντός δείγματος έως 2018 και εκτός 2019+. Σύγκρινε με buy&hold (PF, CAGR, max DD, χρόνος στην αγορά)."
-  },
-  {
-   "id": "x_connors_mdd_etf",
-   "added": "2026-12-12",
-   "name": "Connors MDD: αγορά ETF μετά από 4 πτώσεις στις 5 μέρες",
-   "source": "X @QuantifiedStrat (2026-12-12, https://x.com/QuantifiedStrat/status/2131667878470688893): κανόνες Connors (High Probability ETF Trading), προσομοίωση 2000–2020 με έως 5 θέσεις × 20%, χωρίς κόστη· αριθμοί μόνο σε γράφημα",
-   "ask": "Καλάθι ETF (SPY, QQQ, IWM, DIA, XLK, XLF, XLE, XLV, XLI, EFA, EEM, TLT, GLD). Είσοδος στο κλείσιμο όταν: κλείσιμο > SMA200, κλείσιμο < SMA5, και τουλάχιστον 4 από τις 5 τελευταίες μέρες πτωτικές. Έξοδος στο κλείσιμο όταν κλείσει > SMA5. Χωρίς stop. Έως 5 θέσεις × 20%. Κόστος 0,05%/πλευρά. Εκτός δείγματος 2021+ (μετά το διάστημα της πηγής). Αναφορά: trades, PF, μέσο κέρδος/trade, max DD, σύγκριση με rsi2-qqq και x_qqq_3d20d_dip."
-  },
-  {
-   "id": "x_opex_week_spy",
-   "added": "2026-12-12",
-   "name": "Εβδομάδα λήξης options (OPEX) στο SPY",
-   "source": "X @QuantifiedStrat (2026-12-12, https://x.com/QuantifiedStrat/status/2131756348631077197): αγορά SPY στο κλείσιμο Παρασκευής πριν την εβδομάδα OPEX, πώληση στο κλείσιμο της Παρασκευής OPEX· με φίλτρο κλείσιμο > SMA200 μέσο κέρδος 0,35%/trade",
-   "ask": "Ημερήσια SPY (και QQQ). OPEX = 3η Παρασκευή του μήνα. Αγορά στο κλείσιμο της προηγούμενης Παρασκευής, πώληση στο κλείσιμο της Παρασκευής OPEX. Παραλλαγές: χωρίς φίλτρο / κλείσιμο > SMA200 / μόνο μήνες τριμήνου (Μαρ, Ιουν, Σεπ, Δεκ). Κόστος 0,05%/πλευρά. Εντός δείγματος έως 2015, εκτός 2016+. Σύγκρινε μέσο κέρδος/εβδομάδα με τυχαία εβδομάδα του SPY (t-test ή bootstrap), trades, PF, max DD."
   },
   {
    "id": "x_flipper_ndx",
