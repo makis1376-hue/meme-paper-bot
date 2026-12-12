@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 513550.4058772714,
+ "balance": 513549.896366132,
  "positions": [
   {
    "id": 1247,
@@ -19,9 +19,9 @@
    "entry_liq": 18085,
    "peak_pct": 42.6,
    "low_pct": -30.0,
-   "value": -0.3178,
+   "value": 0.1794,
    "missing": 0,
-   "last_pct": 4.89
+   "last_pct": 10.28
   },
   {
    "id": 1250,
@@ -79,25 +79,6 @@
    "value": -2.0714,
    "missing": 0,
    "last_pct": -14.11
-  },
-  {
-   "id": 1277,
-   "mint": "C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray",
-   "name": "QSD",
-   "channel": "SpyDefiLive",
-   "msg": 49569,
-   "entry_market": 3.874e-05,
-   "entry": 4.02896e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-12T15:31:02Z",
-   "entry_ts": 1797089462,
-   "delay_min": 1.5,
-   "entry_liq": 12448,
-   "peak_pct": 87.1,
-   "low_pct": -26.1,
-   "value": 2.4427,
-   "missing": 0,
-   "last_pct": 34.8
   },
   {
    "id": 1281,
@@ -23069,6 +23050,24 @@
    "peak_pct": 35.4,
    "low_pct": -66.3,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1277,
+   "name": "QSD",
+   "mint": "C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray",
+   "channel": "SpyDefiLive",
+   "msg": 49569,
+   "entry_time": "2026-12-12T15:31:02Z",
+   "exit_time": "2026-12-12T16:38:47Z",
+   "delay_min": 1.5,
+   "entry_market": 3.874e-05,
+   "exit_market": 3.983e-05,
+   "hold_min": 67.8,
+   "pnl": -0.5095,
+   "pnl_pct": -5.1,
+   "peak_pct": 87.1,
+   "low_pct": -26.1,
+   "reason": "κλείδωμα κέρδους (κορυφή +87%)"
   }
  ],
  "seen": {},
@@ -23078,19 +23077,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 19829,
+  "scans": 19831,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-08T21:35:42Z",
-   356779.5526
-  ],
-  [
-   "2026-12-08T21:40:02Z",
-   356769.676
-  ],
   [
    "2026-12-08T21:42:08Z",
    356764.8481
@@ -43082,13 +43073,17 @@
   [
    "2026-12-12T16:36:53Z",
    513547.5041
+  ],
+  [
+   "2026-12-12T16:37:29Z",
+   513547.746
+  ],
+  [
+   "2026-12-12T16:38:47Z",
+   513545.0491
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-10T23:49:45Z",
-   "msg": "ΑΓΟΡΑ CUP — call από GemsmineEth (πριν 0′) @ 3.949e-05, ρευστ. 11,800$"
-  },
   {
    "t": "2026-12-10T23:53:11Z",
    "msg": "ΑΓΟΡΑ QWOJAK — call από SpyDefiLive (πριν 2′) @ 0.0001763, ρευστ. 26,596$"
@@ -44284,9 +44279,13 @@
   {
    "t": "2026-12-12T16:10:48Z",
    "msg": "ΚΛΕΙΣΙΜΟ PUMPMAS [SpyDefiLive] — SL -40% — -6.89$ (κορυφή +35%)"
+  },
+  {
+   "t": "2026-12-12T16:38:47Z",
+   "msg": "ΚΛΕΙΣΙΜΟ QSD [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +87%) — -0.51$ (κορυφή +87%)"
   }
  ],
- "last_run": "2026-12-12T16:36:53Z",
+ "last_run": "2026-12-12T16:38:47Z",
  "next_id": 1282,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -44322,8 +44321,8 @@
    "last_id": 49576,
    "posts": 4266,
    "calls": 3493,
-   "pnl": 513918.5634,
-   "trades": 989,
+   "pnl": 513918.0539,
+   "trades": 990,
    "wins": 241,
    "dupes": 922
   },
