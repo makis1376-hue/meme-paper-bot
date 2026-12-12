@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.2,
    "low_pct": 0.0,
-   "value": -0.7523,
+   "value": -0.7602,
    "missing": 0,
-   "last_pct": 0.18
+   "last_pct": 0.1
   }
  ],
  "closed": [
@@ -15730,21 +15730,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 19877,
+  "scans": 19879,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 522
  },
  "equity_history": [
-  [
-   "2026-12-08T22:29:24Z",
-   360303.2399
-  ],
-  [
-   "2026-12-08T22:30:23Z",
-   360303.2399
-  ],
   [
    "2026-12-08T22:31:20Z",
    360304.242
@@ -35736,6 +35728,14 @@
   [
    "2026-12-12T17:25:14Z",
    532797.1914
+  ],
+  [
+   "2026-12-12T17:25:40Z",
+   532797.1914
+  ],
+  [
+   "2026-12-12T17:27:24Z",
+   532797.1835
   ]
  ],
  "log": [
@@ -36940,7 +36940,7 @@
    "msg": "ΑΓΟΡΑ MERKLE [SpyDefiLive] — call @ 0.000115987 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
   }
  ],
- "last_run": "2026-12-12T17:25:14Z",
+ "last_run": "2026-12-12T17:27:24Z",
  "next_id": 2211,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -36971,40 +36971,9 @@
    "cluster_pct": null,
    "peak_pct": 9.0,
    "low_pct": -2.8,
-   "value": -0.6503,
+   "value": -0.4101,
    "missing": 0,
-   "last_pct": 1.29
-  },
-  {
-   "id": 2209,
-   "kind": "call",
-   "mint": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
-   "name": "KET",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 3.624251979e-05,
-   "entry": 3.76922205816e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-12T17:13:58Z",
-   "entry_ts": 1797095638,
-   "pool": "CNQkLsVwSTwi4pWQRs6SY61wAyXRWWNXdHT9N943GkTp",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "CCs5zUUM86TsdZaTBa8oGckgTSd84UX4RS5Nwxhm4Rn7": 717.81,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 580.86,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 237.09,
-    "8e7hXzcPAbfP3QXf24VXPAwXomTbYVr5GexVVm946CcA": 129.81,
-    "nnnBBfAqeTnJgxMjNgUGquNFSYnw5CbcpemU89tznUj": 83.12
-   },
-   "cluster_pct": null,
-   "peak_pct": 29.9,
-   "low_pct": -17.4,
-   "value": -0.8234,
-   "missing": 0,
-   "last_pct": -0.59
+   "last_pct": 3.89
   }
  ],
  "events": [
@@ -37482,12 +37451,12 @@
   "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE": 1797095638,
   "Ez5HyKCJ1gyv1GEkCbhktYhV1tsjYCsuoEVKpYNYDgE1": 1797096314
  },
- "last_dump_check": 1797096314,
+ "last_dump_check": 1797096444,
  "shield": {
   "taken": 693,
   "taken_pnl": 532697.5341,
-  "blocked": 1513,
-  "blocked_pnl": 1089.1386,
+  "blocked": 1514,
+  "blocked_pnl": 1083.9727,
   "cluster_n": 5,
   "cluster_pnl": -13.3321
  },
@@ -74413,6 +74382,31 @@
    "pnl_pct": -46.46,
    "reason": "SL -40%",
    "hold_min": 140.0
+  },
+  {
+   "id": 2209,
+   "kind": "call",
+   "mint": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
+   "name": "KET",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-12-12T17:13:58Z",
+   "entry_market": 3.624251979e-05,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 29.9,
+   "low_pct": -47.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-12T17:27:24Z",
+   "exit_market": 1.898e-05,
+   "pnl": -5.1659,
+   "pnl_pct": -51.66,
+   "reason": "SL -40%",
+   "hold_min": 13.4
   }
  ],
  "wallets": {
