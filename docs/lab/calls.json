@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 513545.1551307397,
+ "balance": 513540.5239702677,
  "positions": [
   {
    "id": 1247,
@@ -19,9 +19,9 @@
    "entry_liq": 18085,
    "peak_pct": 42.6,
    "low_pct": -30.0,
-   "value": -0.5388,
+   "value": -0.6779,
    "missing": 0,
-   "last_pct": 2.5
+   "last_pct": 0.99
   },
   {
    "id": 1250,
@@ -76,28 +76,9 @@
    "entry_liq": 27611,
    "peak_pct": 9.3,
    "low_pct": -2.6,
-   "value": -0.3864,
+   "value": -0.2691,
    "missing": 0,
-   "last_pct": 4.15
-  },
-  {
-   "id": 1282,
-   "mint": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
-   "name": "KET",
-   "channel": "SpyDefiLiveSol",
-   "msg": 26259,
-   "entry_market": 3.657e-05,
-   "entry": 3.80328e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-12T17:13:30Z",
-   "entry_ts": 1797095610,
-   "delay_min": 0.3,
-   "entry_liq": 11336,
-   "peak_pct": 36.1,
-   "low_pct": -37.5,
-   "value": -3.311,
-   "missing": 0,
-   "last_pct": -27.54
+   "last_pct": 5.42
   },
   {
    "id": 1283,
@@ -112,11 +93,11 @@
    "entry_ts": 1797096288,
    "delay_min": 0.8,
    "entry_liq": 39903,
-   "peak_pct": 2.5,
+   "peak_pct": 6.6,
    "low_pct": -1.3,
-   "value": -0.5381,
+   "value": -0.1634,
    "missing": 0,
-   "last_pct": 2.5
+   "last_pct": 6.56
   }
  ],
  "closed": [
@@ -23105,6 +23086,24 @@
    "peak_pct": 0.0,
    "low_pct": -43.0,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1282,
+   "name": "KET",
+   "mint": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
+   "channel": "SpyDefiLiveSol",
+   "msg": 26259,
+   "entry_time": "2026-12-12T17:13:30Z",
+   "exit_time": "2026-12-12T17:30:59Z",
+   "delay_min": 0.3,
+   "entry_market": 3.657e-05,
+   "exit_market": 2.127e-05,
+   "hold_min": 17.5,
+   "pnl": -4.6312,
+   "pnl_pct": -46.31,
+   "peak_pct": 36.1,
+   "low_pct": -41.8,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -23114,19 +23113,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 19881,
+  "scans": 19883,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-08T22:34:21Z",
-   356778.3517
-  ],
-  [
-   "2026-12-08T22:35:25Z",
-   356777.6746
-  ],
   [
    "2026-12-08T22:36:48Z",
    356775.4162
@@ -43118,13 +43109,17 @@
   [
    "2026-12-12T17:29:02Z",
    513535.5905
+  ],
+  [
+   "2026-12-12T17:29:39Z",
+   513534.9231
+  ],
+  [
+   "2026-12-12T17:30:59Z",
+   513534.6233
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-11T00:03:44Z",
-   "msg": "ΑΓΟΡΑ CLAVTOSHI — call από SpyDefiLive (πριν 2′) @ 0.0004675, ρευστ. 55,693$"
-  },
   {
    "t": "2026-12-11T00:25:33Z",
    "msg": "ΚΛΕΙΣΙΜΟ CLAVTOSHI [SpyDefiLive] — SL -40% — -4.79$ (κορυφή +0%)"
@@ -44320,9 +44315,13 @@
   {
    "t": "2026-12-12T17:24:48Z",
    "msg": "ΑΓΟΡΑ MERKLE — call από SpyDefiLive (πριν 1′) @ 0.0001158, ρευστ. 39,903$"
+  },
+  {
+   "t": "2026-12-12T17:30:59Z",
+   "msg": "ΚΛΕΙΣΙΜΟ KET [SpyDefiLiveSol] — SL -40% — -4.63$ (κορυφή +36%)"
   }
  ],
- "last_run": "2026-12-12T17:29:02Z",
+ "last_run": "2026-12-12T17:30:59Z",
  "next_id": 1284,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -44415,8 +44414,8 @@
    "posts": 3272,
    "calls": 3272,
    "dupes": 1822,
-   "pnl": -186.7748,
-   "trades": 81,
+   "pnl": -191.406,
+   "trades": 82,
    "wins": 15
   },
   "casgems": {
