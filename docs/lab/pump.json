@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 24.2,
    "low_pct": -10.5,
-   "value": 1.3762,
+   "value": 1.4053,
    "missing": 0,
-   "last_pct": 23.24
+   "last_pct": 23.56
   }
  ],
  "closed": [
@@ -16006,21 +16006,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 20205,
+  "scans": 20207,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 534
  },
  "equity_history": [
-  [
-   "2026-12-09T04:19:34Z",
-   360277.6772
-  ],
-  [
-   "2026-12-09T04:20:38Z",
-   360277.6409
-  ],
   [
    "2026-12-09T04:21:34Z",
    360277.777
@@ -36012,6 +36004,14 @@
   [
    "2026-12-12T22:57:40Z",
    532749.5823
+  ],
+  [
+   "2026-12-12T22:58:44Z",
+   532749.609
+  ],
+  [
+   "2026-12-12T22:59:48Z",
+   532749.6114
   ]
  ],
  "log": [
@@ -37216,7 +37216,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BOOM [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-12T22:57:40Z",
+ "last_run": "2026-12-12T22:59:48Z",
  "next_id": 2253,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -37277,40 +37277,9 @@
    "cluster_pct": null,
    "peak_pct": 46.2,
    "low_pct": -12.9,
-   "value": -1.4685,
+   "value": -0.5377,
    "missing": 0,
-   "last_pct": -7.58
-  },
-  {
-   "id": 2252,
-   "kind": "call",
-   "mint": "5VdMXWpqSb8LmvNYBPP8NgvpNhw5MvJiMu9WX77Mpump",
-   "name": "BOOM",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001710178331,
-   "entry": 0.000177858546424,
-   "notional": 10.0,
-   "entry_time": "2026-12-12T22:48:45Z",
-   "entry_ts": 1797115725,
-   "pool": "3mSaKzCBaagijKnh7JvXxUKfnQVadNi3oejGazrYjiZB",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "4Y4719KYxZ46wifkEhHYP2nRWWMNxnXz9ezcEsqAVL3z": 265.69,
-    "4sDJxmaRUAZt9Xp7tNaLjqDxq4jmgvrEfkuRuGFKpBhs": 213.59,
-    "BnqHwQD46nNY61mtT1C9r68vEt1oY6ytACPVjzv9juWz": 137.91,
-    "Eno2SrEeVV3SyGL2sW2BFA7zhh1HwnGzyxnpCnaSuMmH": 135.41,
-    "6uNiUDWejcKWruCh9czaCeUrjzPeMeHHmjjQQ7rBN9b8": 128.77
-   },
-   "cluster_pct": null,
-   "peak_pct": 30.6,
-   "low_pct": -37.2,
-   "value": -3.8036,
-   "missing": 0,
-   "last_pct": -32.87
+   "last_pct": 2.51
   }
  ],
  "events": [
@@ -37787,12 +37756,12 @@
   "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump": 1797114765,
   "5VdMXWpqSb8LmvNYBPP8NgvpNhw5MvJiMu9WX77Mpump": 1797115725
  },
- "last_dump_check": 1797116165,
+ "last_dump_check": 1797116324,
  "shield": {
   "taken": 705,
   "taken_pnl": 532647.7965,
-  "blocked": 1542,
-  "blocked_pnl": 980.1969,
+  "blocked": 1543,
+  "blocked_pnl": 974.9807,
   "cluster_n": 5,
   "cluster_pnl": -13.3321
  },
@@ -75434,6 +75403,31 @@
    "pnl_pct": 180.95,
    "reason": "TP +100%",
    "hold_min": 2.0
+  },
+  {
+   "id": 2252,
+   "kind": "call",
+   "mint": "5VdMXWpqSb8LmvNYBPP8NgvpNhw5MvJiMu9WX77Mpump",
+   "name": "BOOM",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-12T22:48:45Z",
+   "entry_market": 0.0001710178331,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 30.6,
+   "low_pct": -48.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-12T22:58:44Z",
+   "exit_market": 8.863e-05,
+   "pnl": -5.2162,
+   "pnl_pct": -52.16,
+   "reason": "SL -40%",
+   "hold_min": 10.0
   }
  ],
  "wallets": {
