@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 513416.7267335299,
+ "balance": 513412.18503002264,
  "positions": [
   {
    "id": 1303,
@@ -38,9 +38,9 @@
    "entry_liq": 41888,
    "peak_pct": 18.1,
    "low_pct": -19.3,
-   "value": -0.0371,
+   "value": 0.0169,
    "missing": 0,
-   "last_pct": 7.93
+   "last_pct": 8.52
   },
   {
    "id": 1336,
@@ -56,29 +56,10 @@
    "delay_min": 1.7,
    "entry_liq": 60063,
    "peak_pct": 15.9,
-   "low_pct": 0.0,
-   "value": -0.7567,
+   "low_pct": -1.8,
+   "value": -0.9368,
    "missing": 0,
-   "last_pct": 0.14
-  },
-  {
-   "id": 1342,
-   "mint": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
-   "name": "ZK256",
-   "channel": "SpyDefiLive",
-   "msg": 49736,
-   "entry_market": 0.0002349,
-   "entry": 0.000244296,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T07:55:36Z",
-   "entry_ts": 1797148536,
-   "delay_min": 0.9,
-   "entry_liq": 34396,
-   "peak_pct": 16.1,
-   "low_pct": -39.1,
-   "value": -4.3531,
-   "missing": 0,
-   "last_pct": -38.83
+   "last_pct": -1.82
   },
   {
    "id": 1344,
@@ -95,9 +76,9 @@
    "entry_liq": 19087,
    "peak_pct": 97.6,
    "low_pct": 0.0,
-   "value": 7.1143,
+   "value": 6.6878,
    "missing": 0,
-   "last_pct": 85.4
+   "last_pct": 80.78
   }
  ],
  "closed": [
@@ -24220,6 +24201,24 @@
    "peak_pct": 7.0,
    "low_pct": -49.6,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1342,
+   "name": "ZK256",
+   "mint": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
+   "channel": "SpyDefiLive",
+   "msg": 49736,
+   "entry_time": "2026-12-13T07:55:36Z",
+   "exit_time": "2026-12-13T08:45:35Z",
+   "delay_min": 0.9,
+   "entry_market": 0.0002349,
+   "exit_market": 0.0001389,
+   "hold_min": 50.0,
+   "pnl": -4.5417,
+   "pnl_pct": -45.42,
+   "peak_pct": 16.1,
+   "low_pct": -40.9,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -24229,19 +24228,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 20785,
+  "scans": 20787,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-09T14:06:35Z",
-   356755.7004
-  ],
-  [
-   "2026-12-09T14:07:55Z",
-   356756.2603
-  ],
   [
    "2026-12-09T14:08:35Z",
    356756.0066
@@ -44233,13 +44224,17 @@
   [
    "2026-12-13T08:44:17Z",
    513419.2439
+  ],
+  [
+   "2026-12-13T08:45:35Z",
+   513418.8066
+  ],
+  [
+   "2026-12-13T08:46:16Z",
+   513418.5027
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-11T19:20:10Z",
-   "msg": "ΑΓΟΡΑ https — call από SpyDefiLive (πριν 2′) @ 0.000136, ρευστ. 22,584$"
-  },
   {
    "t": "2026-12-11T19:25:55Z",
    "msg": "ΚΛΕΙΣΙΜΟ FINE [SpyDefiLive] — 12 ώρες — +1.79$ (κορυφή +64%)"
@@ -45435,9 +45430,13 @@
   {
    "t": "2026-12-13T08:43:35Z",
    "msg": "ΚΛΕΙΣΙΜΟ Tuzki [SpyDefiLive] — SL -40% — -5.35$ (κορυφή +7%)"
+  },
+  {
+   "t": "2026-12-13T08:45:35Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ZK256 [SpyDefiLive] — SL -40% — -4.54$ (κορυφή +16%)"
   }
  ],
- "last_run": "2026-12-13T08:44:17Z",
+ "last_run": "2026-12-13T08:46:16Z",
  "next_id": 1346,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -45473,8 +45472,8 @@
    "last_id": 49745,
    "posts": 4435,
    "calls": 3633,
-   "pnl": 513771.5867,
-   "trades": 1040,
+   "pnl": 513767.045,
+   "trades": 1041,
    "wins": 247,
    "dupes": 955
   },
