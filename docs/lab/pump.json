@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615088.6452859187,
+ "balance": 615088.118481134,
  "positions": [
   {
    "id": 2346,
@@ -24,35 +24,6 @@
    "value": -1.7601,
    "missing": 0,
    "last_pct": -10.73
-  },
-  {
-   "id": 2372,
-   "kind": "call",
-   "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
-   "name": "Vibed",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001116673023,
-   "entry": 0.00011613399439200001,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T21:39:33Z",
-   "entry_ts": 1797197973,
-   "pool": "7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "7EDMAvjzQnBUC7KKPAeL5hNAL2PkNV9KQd3UytsMfgc4": 743.94,
-    "4bbyTGryTQ2iyY6qBExdApiFPwzaMbEg9sLMjbuvTxWn": 705.39,
-    "2Pqgn7MGudYHU27iPVp8Y1CrMuR3by14bjUmZey4ndiQ": 504.62,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 490.08,
-    "4tPqzNHfYWG9MBY2VpgnZ6SbpFmTEmbiiGgBUiEAtH5c": 397.44
-   },
-   "cluster_pct": null,
-   "peak_pct": 42.9,
-   "low_pct": -12.1,
-   "value": -0.1383,
-   "missing": 0,
-   "last_pct": 6.84
   },
   {
    "id": 2378,
@@ -16913,6 +16884,29 @@
    "pnl_pct": -3.05,
    "reason": "χρόνος",
    "hold_min": 360.6
+  },
+  {
+   "id": 2372,
+   "kind": "call",
+   "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+   "name": "Vibed",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-13T21:39:33Z",
+   "entry_market": 0.0001116673023,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 42.9,
+   "low_pct": -12.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-13T23:42:19Z",
+   "exit_market": 0.0001146,
+   "pnl": -0.5268,
+   "pnl_pct": -5.27,
+   "reason": "dump: οι insiders πούλησαν 52%",
+   "hold_min": 122.8
   }
  ],
  "seen": {},
@@ -16922,7 +16916,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 21668,
+  "scans": 21670,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 55,
@@ -16930,14 +16924,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-10T08:38:30Z",
-   375717.107
-  ],
-  [
-   "2026-12-10T08:39:41Z",
-   375717.1022
-  ],
   [
    "2026-12-10T08:40:30Z",
    375717.2597
@@ -36929,13 +36915,17 @@
   [
    "2026-12-13T23:41:12Z",
    615086.5433
+  ],
+  [
+   "2026-12-13T23:42:19Z",
+   615086.1548
+  ],
+  [
+   "2026-12-13T23:43:12Z",
+   615086.1548
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T05:11:58Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Cyber [SpyDefiLive] — ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-12T05:19:58Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BEAT [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -38131,9 +38121,13 @@
   {
    "t": "2026-12-13T23:28:19Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα DEER [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-13T23:42:19Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Vibed — dump: οι insiders πούλησαν 52% — -0.53$ (κορυφή +43%)"
   }
  ],
- "last_run": "2026-12-13T23:41:12Z",
+ "last_run": "2026-12-13T23:43:12Z",
  "next_id": 2386,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -38556,10 +38550,10 @@
   "3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump": 1797204259,
   "CfMqKoLnFy3YiZTSgN8LcPqkdbEoLTsiUbB8JRXZpump": 1797204499
  },
- "last_dump_check": 1797205153,
+ "last_dump_check": 1797205339,
  "shield": {
-  "taken": 743,
-  "taken_pnl": 614988.2352,
+  "taken": 744,
+  "taken_pnl": 614987.7084,
   "blocked": 1638,
   "blocked_pnl": 691.1843,
   "cluster_n": 5,
