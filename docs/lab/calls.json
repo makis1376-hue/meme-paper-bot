@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 513430.55533317843,
+ "balance": 513443.86151572864,
  "positions": [
   {
    "id": 1325,
@@ -19,9 +19,9 @@
    "entry_liq": 41888,
    "peak_pct": 18.1,
    "low_pct": -19.3,
-   "value": -1.3124,
+   "value": -1.2011,
    "missing": 0,
-   "last_pct": -5.88
+   "last_pct": -4.68
   },
   {
    "id": 1336,
@@ -57,9 +57,9 @@
    "entry_liq": 19087,
    "peak_pct": 97.6,
    "low_pct": 0.0,
-   "value": 3.5711,
+   "value": 3.8445,
    "missing": 0,
-   "last_pct": 47.02
+   "last_pct": 49.98
   },
   {
    "id": 1346,
@@ -76,9 +76,9 @@
    "entry_liq": 23203,
    "peak_pct": 16.3,
    "low_pct": -30.2,
-   "value": -0.7216,
+   "value": -1.0141,
    "missing": 0,
-   "last_pct": 0.52
+   "last_pct": -2.65
   },
   {
    "id": 1348,
@@ -95,9 +95,9 @@
    "entry_liq": 29309,
    "peak_pct": 22.0,
    "low_pct": -23.8,
-   "value": -1.5793,
+   "value": -1.9822,
    "missing": 0,
-   "last_pct": -8.78
+   "last_pct": -13.14
   },
   {
    "id": 1350,
@@ -114,9 +114,9 @@
    "entry_liq": 32095,
    "peak_pct": 38.9,
    "low_pct": -8.5,
-   "value": 1.8747,
+   "value": 1.5616,
    "missing": 0,
-   "last_pct": 28.64
+   "last_pct": 25.25
   },
   {
    "id": 1351,
@@ -136,25 +136,6 @@
    "value": -3.9195,
    "missing": 0,
    "last_pct": -34.13
-  },
-  {
-   "id": 1353,
-   "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
-   "name": "BRUME",
-   "channel": "SpyDefiLive",
-   "msg": 49761,
-   "entry_market": 4.127e-05,
-   "entry": 4.2920800000000004e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T11:32:25Z",
-   "entry_ts": 1797161545,
-   "delay_min": 0.9,
-   "entry_liq": 12563,
-   "peak_pct": 70.7,
-   "low_pct": 0.0,
-   "value": 5.7574,
-   "missing": 0,
-   "last_pct": 70.71
   }
  ],
  "closed": [
@@ -24367,6 +24348,24 @@
    "peak_pct": 77.3,
    "low_pct": 0.0,
    "reason": "κλείδωμα κέρδους (κορυφή +77%)"
+  },
+  {
+   "id": 1353,
+   "name": "BRUME",
+   "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+   "channel": "SpyDefiLive",
+   "msg": 49761,
+   "entry_time": "2026-12-13T11:32:25Z",
+   "exit_time": "2026-12-13T11:39:44Z",
+   "delay_min": 0.9,
+   "entry_market": 4.127e-05,
+   "exit_market": 0.0001042,
+   "hold_min": 7.3,
+   "pnl": 13.3062,
+   "pnl_pct": 133.06,
+   "peak_pct": 152.5,
+   "low_pct": 0.0,
+   "reason": "TP +100%"
   }
  ],
  "seen": {},
@@ -24376,19 +24375,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 20955,
+  "scans": 20957,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-09T17:56:46Z",
-   356711.8631
-  ],
-  [
-   "2026-12-09T17:57:20Z",
-   356712.8691
-  ],
   [
    "2026-12-09T17:58:49Z",
    356710.8269
@@ -44380,13 +44371,17 @@
   [
    "2026-12-13T11:37:45Z",
    513433.4292
+  ],
+  [
+   "2026-12-13T11:38:25Z",
+   513435.2653
+  ],
+  [
+   "2026-12-13T11:39:44Z",
+   513440.3542
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-11T20:06:14Z",
-   "msg": "ΑΓΟΡΑ Pepe — call από SpyDefiLive (πριν 2′) @ 3.631e-05, ρευστ. 11,155$"
-  },
   {
    "t": "2026-12-11T20:08:19Z",
    "msg": "ΑΓΟΡΑ Chadmas — call από SpyDefiLive (πριν 0′) @ 0.0003276, ρευστ. 36,135$"
@@ -45582,9 +45577,13 @@
   {
    "t": "2026-12-13T11:32:25Z",
    "msg": "ΑΓΟΡΑ BRUME — call από SpyDefiLive (πριν 1′) @ 4.127e-05, ρευστ. 12,563$"
+  },
+  {
+   "t": "2026-12-13T11:39:44Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BRUME [SpyDefiLive] — TP +100% — +13.31$ (κορυφή +152%)"
   }
  ],
- "last_run": "2026-12-13T11:37:45Z",
+ "last_run": "2026-12-13T11:39:44Z",
  "next_id": 1354,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -45620,9 +45619,9 @@
    "last_id": 49763,
    "posts": 4453,
    "calls": 3649,
-   "pnl": 513776.8391,
-   "trades": 1043,
-   "wins": 249,
+   "pnl": 513790.1453,
+   "trades": 1044,
+   "wins": 250,
    "dupes": 961
   },
   "Doraemon_Call": {
