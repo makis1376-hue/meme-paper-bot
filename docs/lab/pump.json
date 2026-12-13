@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615084.9313466253,
+ "balance": 615087.612895489,
  "positions": [
   {
    "id": 2336,
@@ -53,35 +53,6 @@
    "value": -0.006,
    "missing": 0,
    "last_pct": 8.27
-  },
-  {
-   "id": 2343,
-   "kind": "call",
-   "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-   "name": "ETCHY",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.004563868633,
-   "entry": 0.00474642337832,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T17:31:50Z",
-   "entry_ts": 1797183110,
-   "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "EL9UVYKSc3pR4Gf6Znd7Mg3LeVP8NBixvJPR3Me2jYTi": 1281.85,
-    "7H75QKscdUm3jx6bc4ffBmiheTQrRbWEep5GfbGNJStV": 1187.4,
-    "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ": 589.63,
-    "CwvyvNt9DrvcVjtaPCmkdhsquoNshxFRta7HyzJxSVEw": 358.24,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 355.8
-   },
-   "cluster_pct": null,
-   "peak_pct": 40.4,
-   "low_pct": -0.3,
-   "value": 2.7362,
-   "missing": 0,
-   "last_pct": 37.98
   },
   {
    "id": 2346,
@@ -16798,6 +16769,29 @@
    "pnl_pct": -53.91,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 2343,
+   "kind": "call",
+   "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+   "name": "ETCHY",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-13T17:31:50Z",
+   "entry_market": 0.004563868633,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 40.4,
+   "low_pct": -0.3,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-13T21:12:52Z",
+   "exit_market": 0.00627,
+   "pnl": 2.6815,
+   "pnl_pct": 26.82,
+   "reason": "dump: οι insiders πούλησαν 52%",
+   "hold_min": 221.0
   }
  ],
  "seen": {},
@@ -16807,7 +16801,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 21523,
+  "scans": 21525,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 53,
@@ -16815,14 +16809,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-10T06:13:58Z",
-   375720.2173
-  ],
-  [
-   "2026-12-10T06:14:06Z",
-   375720.2173
-  ],
   [
    "2026-12-10T06:15:32Z",
    375721.0437
@@ -36814,13 +36800,17 @@
   [
    "2026-12-13T21:10:51Z",
    615087.9529
+  ],
+  [
+   "2026-12-13T21:11:10Z",
+   615087.9529
+  ],
+  [
+   "2026-12-13T21:12:52Z",
+   615087.8983
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T02:08:48Z",
-   "msg": "ΑΓΟΡΑ xQc [SpyDefiLive] — call @ 6.98502e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
   {
    "t": "2026-12-12T02:08:48Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα FRIENDS [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -38016,9 +38006,13 @@
   {
    "t": "2026-12-13T21:05:30Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα eepy [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
+  },
+  {
+   "t": "2026-12-13T21:12:52Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ETCHY — dump: οι insiders πούλησαν 52% — +2.68$ (κορυφή +40%)"
   }
  ],
- "last_run": "2026-12-13T21:10:51Z",
+ "last_run": "2026-12-13T21:12:52Z",
  "next_id": 2366,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -38049,9 +38043,9 @@
    "cluster_pct": null,
    "peak_pct": 59.1,
    "low_pct": -26.5,
-   "value": 4.683,
+   "value": 2.508,
    "missing": 0,
-   "last_pct": 59.07
+   "last_pct": 35.5
   }
  ],
  "events": [],
@@ -38469,10 +38463,10 @@
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797194251,
   "BX2iYFVA5Td9AQFEbAFqg4noyNGCcigFnYVokTGF7rJM": 1797195930
  },
- "last_dump_check": 1797196251,
+ "last_dump_check": 1797196372,
  "shield": {
-  "taken": 737,
-  "taken_pnl": 614984.5214,
+  "taken": 738,
+  "taken_pnl": 614987.2029,
   "blocked": 1622,
   "blocked_pnl": 750.1045,
   "cluster_n": 5,
