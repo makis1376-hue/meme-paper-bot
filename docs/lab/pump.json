@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 532746.1436926427,
+ "balance": 532745.5523117865,
  "positions": [
-  {
-   "id": 2294,
-   "kind": "call",
-   "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
-   "name": "FINE",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0008815157705,
-   "entry": 0.00091677640132,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T05:34:26Z",
-   "entry_ts": 1797140066,
-   "pool": "FwREH7h9YepBjvTQaH2o9J7vK3D8uuKbp8Ucim6u11dw",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 1055.85,
-    "GVwA6wT66qeu9puiJZYczATUFKM9SAVwHSMZGnhacGZe": 425.55,
-    "8UdXRUAeDo3J94tGftMhMAeArcGK63i8jPVKMB56n5y2": 110.21,
-    "5L1T7p9StLsZwD2YBsT4aiXgy47bLkonxLUShU5NdAPY": 93.42,
-    "5Ab9hWPHajNxY3VLLT9DyfQ8TmLWWYMZNXf7mLpyuZnr": 39.81
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 15.8,
-   "low_pct": -3.2,
-   "value": -0.5914,
-   "missing": 0,
-   "last_pct": 1.93
-  },
   {
    "id": 2299,
    "kind": "call",
@@ -85,9 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 19.5,
    "low_pct": -20.9,
-   "value": -2.6713,
+   "value": -2.1892,
    "missing": 0,
-   "last_pct": -20.61
+   "last_pct": -15.38
   },
   {
    "id": 2318,
@@ -114,9 +85,9 @@
    "cluster_pct": 4.32,
    "peak_pct": 36.5,
    "low_pct": -9.4,
-   "value": 1.8954,
+   "value": 1.1978,
    "missing": 0,
-   "last_pct": 28.87
+   "last_pct": 21.31
   }
  ],
  "closed": [
@@ -16561,6 +16532,29 @@
    "pnl_pct": -6.85,
    "reason": "κλείδωμα κέρδους (κορυφή +88%)",
    "hold_min": 42.0
+  },
+  {
+   "id": 2294,
+   "kind": "call",
+   "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+   "name": "FINE",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-13T05:34:26Z",
+   "entry_market": 0.0008815157705,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 15.8,
+   "low_pct": -3.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-13T11:34:42Z",
+   "exit_market": 0.0008985,
+   "pnl": -0.5914,
+   "pnl_pct": -5.91,
+   "reason": "χρόνος",
+   "hold_min": 360.3
   }
  ],
  "seen": {},
@@ -16570,21 +16564,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 20951,
+  "scans": 20953,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 558
  },
  "equity_history": [
-  [
-   "2026-12-09T17:50:19Z",
-   374399.8279
-  ],
-  [
-   "2026-12-09T17:51:44Z",
-   374400.0077
-  ],
   [
    "2026-12-09T17:52:39Z",
    374399.7824
@@ -36576,13 +36562,17 @@
   [
    "2026-12-13T11:33:44Z",
    532746.9942
+  ],
+  [
+   "2026-12-13T11:34:42Z",
+   532747.0009
+  ],
+  [
+   "2026-12-13T11:35:45Z",
+   532746.7787
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-11T21:00:52Z",
-   "msg": "ΑΓΟΡΑ NEKO [SpyDefiLive] — call @ 5.63079e-06 · σημάδια: ρηχό pool"
-  },
   {
    "t": "2026-12-11T21:00:52Z",
    "msg": "ΚΛΕΙΣΙΜΟ NEKO — rug (έφυγε η ρευστότητα) — -5.38$ (κορυφή +0%)"
@@ -37778,9 +37768,13 @@
   {
    "t": "2026-12-13T11:32:42Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BRUME [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-13T11:34:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ FINE — χρόνος — -0.59$ (κορυφή +16%)"
   }
  ],
- "last_run": "2026-12-13T11:33:44Z",
+ "last_run": "2026-12-13T11:35:45Z",
  "next_id": 2323,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -37812,9 +37806,9 @@
    "cluster_pct": null,
    "peak_pct": 17.0,
    "low_pct": -29.2,
-   "value": -0.3776,
+   "value": -1.0527,
    "missing": 0,
-   "last_pct": 4.24
+   "last_pct": -3.07
   },
   {
    "id": 2322,
@@ -37841,11 +37835,11 @@
     "6Du3MH6wzeGGzqhY7pDxqyncqzbxDeCjjnpxPNnbjgCN": 215.54
    },
    "cluster_pct": null,
-   "peak_pct": 8.8,
+   "peak_pct": 30.8,
    "low_pct": 0.0,
-   "value": 0.0455,
+   "value": 0.8842,
    "missing": 0,
-   "last_pct": 8.83
+   "last_pct": 17.91
   }
  ],
  "events": [
@@ -38312,10 +38306,10 @@
   "8TfkPbqGafSwcmyMaPHgBpTRwptUknN3C49eGoAmAeCJ": 1797159017,
   "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump": 1797161562
  },
- "last_dump_check": 1797161624,
+ "last_dump_check": 1797161745,
  "shield": {
-  "taken": 726,
-  "taken_pnl": 532645.7338,
+  "taken": 727,
+  "taken_pnl": 532645.1424,
   "blocked": 1589,
   "blocked_pnl": 843.3588,
   "cluster_n": 5,
