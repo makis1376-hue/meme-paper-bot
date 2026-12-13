@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 513452.5115701294,
+ "balance": 513448.03533104004,
  "positions": [
   {
    "id": 1295,
@@ -38,9 +38,9 @@
    "entry_liq": 97425,
    "peak_pct": 11.9,
    "low_pct": -21.4,
-   "value": -1.1962,
+   "value": -1.2165,
    "missing": 0,
-   "last_pct": -4.63
+   "last_pct": -4.85
   },
   {
    "id": 1303,
@@ -76,28 +76,9 @@
    "entry_liq": 41888,
    "peak_pct": 14.2,
    "low_pct": -19.3,
-   "value": -0.857,
+   "value": -1.083,
    "missing": 0,
-   "last_pct": -0.95
-  },
-  {
-   "id": 1327,
-   "mint": "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi",
-   "name": "Kumar",
-   "channel": "SpyDefiLive",
-   "msg": 49683,
-   "entry_market": 1.507e-05,
-   "entry": 1.56728e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T02:47:08Z",
-   "entry_ts": 1797130028,
-   "delay_min": 1.4,
-   "entry_liq": 7144,
-   "peak_pct": 0.1,
-   "low_pct": -39.7,
-   "value": -4.1841,
-   "missing": 0,
-   "last_pct": -36.99
+   "last_pct": -3.4
   }
  ],
  "closed": [
@@ -24022,6 +24003,24 @@
    "peak_pct": 52.3,
    "low_pct": -98.8,
    "reason": "κλείδωμα κέρδους (κορυφή +52%)"
+  },
+  {
+   "id": 1327,
+   "name": "Kumar",
+   "mint": "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi",
+   "channel": "SpyDefiLive",
+   "msg": 49683,
+   "entry_time": "2026-12-13T02:47:08Z",
+   "exit_time": "2026-12-13T05:19:59Z",
+   "delay_min": 1.4,
+   "entry_market": 1.507e-05,
+   "exit_market": 9.018e-06,
+   "hold_min": 152.9,
+   "pnl": -4.4762,
+   "pnl_pct": -44.76,
+   "peak_pct": 0.1,
+   "low_pct": -40.2,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -24031,19 +24030,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 20580,
+  "scans": 20582,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-09T10:35:36Z",
-   356782.443
-  ],
-  [
-   "2026-12-09T10:36:58Z",
-   356780.5271
-  ],
   [
    "2026-12-09T10:37:36Z",
    356780.9744
@@ -44035,13 +44026,17 @@
   [
    "2026-12-13T05:18:00Z",
    513446.3221
+  ],
+  [
+   "2026-12-13T05:19:17Z",
+   513446.3279
+  ],
+  [
+   "2026-12-13T05:19:59Z",
+   513445.7836
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-11T16:11:11Z",
-   "msg": "ΚΛΕΙΣΙΜΟ Patrick [SpyDefiLive] — SL -40% — -5.37$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-11T16:15:12Z",
    "msg": "ΑΓΟΡΑ murph — call από SpyDefiLive (πριν 1′) @ 0.0001575, ρευστ. 26,832$"
@@ -45237,9 +45232,13 @@
   {
    "t": "2026-12-13T05:18:00Z",
    "msg": "ΚΛΕΙΣΙΜΟ CTO [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +52%) — -9.89$ (κορυφή +52%)"
+  },
+  {
+   "t": "2026-12-13T05:19:59Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Kumar [SpyDefiLive] — SL -40% — -4.48$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-13T05:18:00Z",
+ "last_run": "2026-12-13T05:19:59Z",
  "next_id": 1335,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -45275,8 +45274,8 @@
    "last_id": 49708,
    "posts": 4398,
    "calls": 3605,
-   "pnl": 513807.3712,
-   "trades": 1029,
+   "pnl": 513802.895,
+   "trades": 1030,
    "wins": 246,
    "dupes": 951
   },
