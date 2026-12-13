@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 532753.6226543139,
+ "balance": 532753.7536777119,
  "positions": [
   {
    "id": 2286,
@@ -53,35 +53,6 @@
    "value": -0.0668,
    "missing": 0,
    "last_pct": 7.61
-  },
-  {
-   "id": 2297,
-   "kind": "call",
-   "mint": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
-   "name": "ZKCOIN",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.273721967e-05,
-   "entry": 3.40467084568e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T06:11:46Z",
-   "entry_ts": 1797142306,
-   "pool": "5JEnqTiC5QKaEKRKxKrd1wt75zLJDYRiE5makzKVRkkv",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "83xuUkqJSvSeEEA8L6MRBRVWaoCGuFXUZWPVqf4cQkXQ": 855.89,
-    "7vevLRYtobXuoFGEnP2ESwKf7wVQwnNC3GMfYN1BAM8m": 204.5,
-    "6eCR3WTuzfxSaC4K4raZWDGvWL7a9TrhxQeUwHKKXFDh": 180.22,
-    "DsJfrmnGe7dCHTJw6jnPBBtv4nwunNt9nJMEB27bcajE": 171.32,
-    "26PC8Vzj337iNoTKggPss2U95WgkxCDiGu1YfKdhqF9f": 147.89
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 52.9,
-   "low_pct": 0.0,
-   "value": 0.5624,
-   "missing": 0,
-   "last_pct": 14.43
   }
  ],
  "closed": [
@@ -16390,6 +16361,29 @@
    "pnl_pct": -44.81,
    "reason": "SL -40%",
    "hold_min": 44.2
+  },
+  {
+   "id": 2297,
+   "kind": "call",
+   "mint": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
+   "name": "ZKCOIN",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-13T06:11:46Z",
+   "entry_market": 3.273721967e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 52.9,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-13T06:32:56Z",
+   "exit_market": 3.593e-05,
+   "pnl": 0.131,
+   "pnl_pct": 1.31,
+   "reason": "κλείδωμα κέρδους (κορυφή +53%)",
+   "hold_min": 21.2
   }
  ],
  "seen": {},
@@ -16399,21 +16393,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 20653,
+  "scans": 20655,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 551
  },
  "equity_history": [
-  [
-   "2026-12-09T11:49:16Z",
-   374434.3101
-  ],
-  [
-   "2026-12-09T11:50:14Z",
-   374434.3101
-  ],
   [
    "2026-12-09T11:51:14Z",
    374434.2001
@@ -36405,13 +36391,17 @@
   [
    "2026-12-13T06:31:52Z",
    532753.6318
+  ],
+  [
+   "2026-12-13T06:32:56Z",
+   532753.2004
+  ],
+  [
+   "2026-12-13T06:33:53Z",
+   532753.2004
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-11T18:18:12Z",
-   "msg": "ΚΛΕΙΣΙΜΟ murph — dump: οι insiders πούλησαν 59% — -0.13$ (κορυφή +8%)"
-  },
   {
    "t": "2026-12-11T18:42:39Z",
    "msg": "ΚΛΕΙΣΙΜΟ LAURA — dump: οι insiders πούλησαν 51% — -0.69$ (κορυφή +2%)"
@@ -37607,9 +37597,13 @@
   {
    "t": "2026-12-13T06:11:46Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα fablemakers [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-13T06:32:56Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ZKCOIN — κλείδωμα κέρδους (κορυφή +53%) — +0.13$ (κορυφή +53%)"
   }
  ],
- "last_run": "2026-12-13T06:31:52Z",
+ "last_run": "2026-12-13T06:33:53Z",
  "next_id": 2299,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -37640,9 +37634,9 @@
    "cluster_pct": null,
    "peak_pct": 9.5,
    "low_pct": -20.9,
-   "value": -1.3235,
+   "value": -1.4328,
    "missing": 0,
-   "last_pct": -6.0
+   "last_pct": -7.19
   }
  ],
  "events": [
@@ -38106,10 +38100,10 @@
   "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd": 1797142306,
   "FAmqa9a8wR22sTBzsrmgGahdoC9Vyc51myJnzJcEpump": 1797142306
  },
- "last_dump_check": 1797143455,
+ "last_dump_check": 1797143576,
  "shield": {
-  "taken": 720,
-  "taken_pnl": 532653.2129,
+  "taken": 721,
+  "taken_pnl": 532653.3439,
   "blocked": 1573,
   "blocked_pnl": 873.2518,
   "cluster_n": 5,
