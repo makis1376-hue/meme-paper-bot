@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 557599.3099548436,
+ "balance": 557598.6086598185,
  "positions": [
   {
    "id": 1344,
@@ -38,9 +38,9 @@
    "entry_liq": 17028,
    "peak_pct": 52.1,
    "low_pct": -0.4,
-   "value": 2.219,
+   "value": 1.7721,
    "missing": 0,
-   "last_pct": 32.37
+   "last_pct": 27.53
   },
   {
    "id": 1366,
@@ -57,9 +57,9 @@
    "entry_liq": 55153,
    "peak_pct": 2.1,
    "low_pct": -5.2,
-   "value": -0.7957,
+   "value": -0.6549,
    "missing": 0,
-   "last_pct": -0.29
+   "last_pct": 1.24
   },
   {
    "id": 1371,
@@ -76,9 +76,9 @@
    "entry_liq": 188508,
    "peak_pct": 37.1,
    "low_pct": -0.4,
-   "value": 2.2969,
+   "value": 2.2323,
    "missing": 0,
-   "last_pct": 33.22
+   "last_pct": 32.52
   },
   {
    "id": 1374,
@@ -95,28 +95,9 @@
    "entry_liq": 33369,
    "peak_pct": 0.5,
    "low_pct": -10.8,
-   "value": -1.7672,
+   "value": -1.6159,
    "missing": 0,
-   "last_pct": -10.81
-  },
-  {
-   "id": 1380,
-   "mint": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
-   "name": "xQc",
-   "channel": "SpyDefiLive",
-   "msg": 49847,
-   "entry_market": 0.0001087,
-   "entry": 0.000113048,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T19:51:02Z",
-   "entry_ts": 1797191462,
-   "delay_min": 1.0,
-   "entry_liq": 20144,
-   "peak_pct": 52.8,
-   "low_pct": -11.3,
-   "value": 0.4536,
-   "missing": 0,
-   "last_pct": 13.25
+   "last_pct": -9.17
   },
   {
    "id": 1382,
@@ -133,9 +114,9 @@
    "entry_liq": 11456,
    "peak_pct": 4.1,
    "low_pct": -30.2,
-   "value": -3.5541,
+   "value": -3.2748,
    "missing": 0,
-   "last_pct": -30.17
+   "last_pct": -27.14
   }
  ],
  "closed": [
@@ -24888,6 +24869,24 @@
    "peak_pct": 0.0,
    "low_pct": -41.0,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1380,
+   "name": "xQc",
+   "mint": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+   "channel": "SpyDefiLive",
+   "msg": 49847,
+   "entry_time": "2026-12-13T19:51:02Z",
+   "exit_time": "2026-12-13T20:11:01Z",
+   "delay_min": 1.0,
+   "entry_market": 0.0001087,
+   "exit_market": 0.0001095,
+   "hold_min": 20.0,
+   "pnl": -0.7013,
+   "pnl_pct": -7.01,
+   "peak_pct": 52.8,
+   "low_pct": -11.3,
+   "reason": "κλείδωμα κέρδους (κορυφή +53%)"
   }
  ],
  "seen": {},
@@ -24897,19 +24896,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 21463,
+  "scans": 21465,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-10T05:12:04Z",
-   356622.8909
-  ],
-  [
-   "2026-12-10T05:12:42Z",
-   356620.7292
-  ],
   [
    "2026-12-10T05:14:11Z",
    356619.5152
@@ -44901,13 +44892,17 @@
   [
    "2026-12-13T20:09:02Z",
    557601.504
+  ],
+  [
+   "2026-12-13T20:10:21Z",
+   557601.8861
+  ],
+  [
+   "2026-12-13T20:11:01Z",
+   557600.409
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T02:42:41Z",
-   "msg": "ΚΛΕΙΣΙΜΟ FAKEBEAR [SpyDefiLive] — 12 ώρες — -1.20$ (κορυφή +15%)"
-  },
   {
    "t": "2026-12-12T02:43:22Z",
    "msg": "ΑΓΟΡΑ KIWI — call από SpyDefiLive (πριν 2′) @ 3.334e-05, ρευστ. 12,584$"
@@ -46103,9 +46098,13 @@
   {
    "t": "2026-12-13T20:00:23Z",
    "msg": "ΑΓΟΡΑ Charizard — call από SpyDefiLive (πριν 4′) @ 3.603e-05, ρευστ. 11,456$"
+  },
+  {
+   "t": "2026-12-13T20:11:01Z",
+   "msg": "ΚΛΕΙΣΙΜΟ xQc [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +53%) — -0.70$ (κορυφή +53%)"
   }
  ],
- "last_run": "2026-12-13T20:09:02Z",
+ "last_run": "2026-12-13T20:11:01Z",
  "next_id": 1383,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -46141,8 +46140,8 @@
    "last_id": 49850,
    "posts": 4540,
    "calls": 3720,
-   "pnl": 513691.6255,
-   "trades": 1069,
+   "pnl": 513690.9242,
+   "trades": 1070,
    "wins": 254,
    "dupes": 988
   },
