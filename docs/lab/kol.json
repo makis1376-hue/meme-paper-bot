@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -804.6843963287608,
+ "balance": -809.1612682940049,
  "positions": [
   {
    "id": 425,
@@ -17,30 +17,11 @@
    "entry_ts": 1797173099,
    "peak_pct": 1.5,
    "low_pct": -0.3,
-   "value": -0.6902,
+   "value": -0.7259,
    "bad_ticks": 0,
-   "last_px": 3.652e-06,
+   "last_px": 3.638e-06,
    "missing": 0,
-   "last_pct": 0.86
-  },
-  {
-   "id": 427,
-   "mint": "Cs7Bra981mqWnCJ791KpP4u7WjJx7gjs4ahMzfdSpump",
-   "name": "METANOIA",
-   "kol": "MAMBA",
-   "kols": 1,
-   "entry_market": 1.505e-05,
-   "entry": 1.5652000000000002e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T16:51:48Z",
-   "entry_ts": 1797180708,
-   "peak_pct": 0.0,
-   "low_pct": -12.5,
-   "value": -1.4623,
-   "bad_ticks": 0,
-   "last_px": 1.392e-05,
-   "missing": 0,
-   "last_pct": -7.51
+   "last_pct": 0.47
   }
  ],
  "closed": [
@@ -7270,6 +7251,23 @@
    "low_pct": -52.9,
    "reason": "SL −40%",
    "hold_min": 1.0
+  },
+  {
+   "id": 427,
+   "name": "METANOIA",
+   "mint": "Cs7Bra981mqWnCJ791KpP4u7WjJx7gjs4ahMzfdSpump",
+   "kol": "MAMBA",
+   "kols": 1,
+   "entry_time": "2026-12-13T16:51:48Z",
+   "exit_time": "2026-12-13T16:53:48Z",
+   "entry_market": 1.505e-05,
+   "exit_market": 9.005e-06,
+   "pnl": -4.4769,
+   "pnl_pct": -44.77,
+   "peak_pct": 0.0,
+   "low_pct": -12.5,
+   "reason": "πούλησε ο MAMBA",
+   "hold_min": 2.0
   }
  ],
  "seen": {},
@@ -7279,21 +7277,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 10708,
+  "scans": 10710,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 8705,
+  "kol_buys": 8706,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-10T01:47:10Z",
-   -463.633
-  ],
-  [
-   "2026-12-10T01:48:21Z",
-   -463.633
-  ],
   [
    "2026-12-10T01:49:21Z",
    -463.0933
@@ -27285,13 +27275,17 @@
   [
    "2026-12-13T16:52:48Z",
    -806.8369
+  ],
+  [
+   "2026-12-13T16:53:48Z",
+   -809.8872
+  ],
+  [
+   "2026-12-13T16:54:48Z",
+   -809.8872
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-10T09:03:12Z",
-   "msg": "ΚΛΕΙΣΙΜΟ NEURABOOK [S] — TP +100% — +9.18$"
-  },
   {
    "t": "2026-12-10T09:45:16Z",
    "msg": "ΑΓΟΡΑ MOGGED — αγόρασε ο S @ 2.242e-05, ρευστ. 8,938$"
@@ -28487,33 +28481,37 @@
   {
    "t": "2026-12-13T16:51:48Z",
    "msg": "ΑΓΟΡΑ METANOIA — αγόρασε ο MAMBA @ 1.505e-05, ρευστ. 6,813$"
+  },
+  {
+   "t": "2026-12-13T16:53:48Z",
+   "msg": "ΚΛΕΙΣΙΜΟ METANOIA [MAMBA] — πούλησε ο MAMBA — -4.48$"
   }
  ],
- "last_run": "2026-12-13T16:52:48Z",
+ "last_run": "2026-12-13T16:54:48Z",
  "next_id": 428,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1797180708,
+ "last_poll": 1797180828,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3VAzyRWDBFUyEFspTFVyTuV4KD7ArzBBsUA9JxdRnsityy9CboEXcZ4HjZaT1HrwxMgbRLpGxT2Tfq4uoLHaFt4s",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "yRTCJZuJGRL2azGFGb6zmcBjkdLS4FofM9ZLLJsYJUBv1rFLys27spsm5hNcfuRxuQ4WzMiR3Yqvf6wYUn42ZHm",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "Z1nRvqhJvCzGvWoYJapYT3vgBEqybxVNxzppvaT1hcoRfGCWvDeNAXy5WofwKRJgKTHUmgDo4hFRETM6VvxEmSN",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "vYK1ZfxeqaSAeuH9MLoEzRRKeKhxdY16L6TVzwLizXhkLcnwqE2qWQuQfTRNimSMxAZhNYqoQYjvp7oQEiafC5z",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2Z1pDnG4zF37j5qdRGktRpJKVaPVJf3uCq4W1eHymYKWqYDMeAmXyxKDzmRpoK347PjhaXVqbXe6domSfb1LTyFv",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "2V5heCW44y5fXBWcj2ZDf9MpaRqkX5ZaqPupqAzevKY5wqRyc9JTHu5FrK1RzLQXUiKvbSghfXy6Em27Tkgr2WMF",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "61XUGvjb3oUWq2uTKRjx27D3NBnH11X61BuuG8H4nA8d2wqQEFUXAfbeo2b1dv5ihXtongnMvzGcayy9by5xzVQ3",
   "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4piTdtDWYRvCYngKuRPbsp7y7RRhvsv2MEQ3yFwk3R6M1ZWZ5yNtPPZizMzZTZCkzu8FQN4YrD6eJoEJa9d5VGUv",
-  "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "2nCoezk4SAbFEG4m3VQX9r6v7qh6NibieTBrCZajFZX49N1rrATxe3fQNGzDmK5LkpDa8xf7LLCcMA8QXYwDSCUw",
+  "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "3nctAm2gFzemqUa5fnYdeAmyK759czvuDU4ULXSvidjuXLBaPHtMzNhAyW3kpehSRtWCfwM2ib7Rhshi4HbzjRbK",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "quuYRyhGRWxgGCsj9MZJUb4aMfHM5oedEH9ZqpzqdNKbH8swu7wNrLyN5CVWWpxjxqskTZkserfvW8dWWvjDNat",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3dmdkSCidx7iFXTuQzsnhUsn6zdunEnyeT2G8thgFq1QcRPKDAsXFZTUqGGMcoNG9aLzEsJTzzBSGHhkc1gRfRne",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "5n6CMoyJ2BVsFcnr7PT6XqJpU2gE76iQS9LzB8nKa3XK9GBQFtbNSxgXdVuDb7oVMnzQYRYvyBmSYjQaYq92GnbV",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "5Rqu9pZHoHTTzZ311kixUkCEFMHDj5PdrPoyUfWvdEAT3JZraU1hc9q5oRSDy2F4aUzJavq4toYR4gM92unzwVsc",
-  "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "5xQosLkJJdf3VLueLXGT2ZQVR4tj214VSFTh6VZ8EXDRZ4YrfPNS43f6Ei26rVpMhhURe93W7LopBQbYomQ797F5",
+  "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "5CuMjV9Yvo7bQWnbt7bweGF62ZDopoArRBW1zGGB8xiuZVEzuRL4pMyDn1FtE1qrnb4HFtPUdy2E5yeVKQUusLtZ",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "Fd5aUbSvPw85EGkcDySpmDc5fL7s222jmkCzSyvRGFUbEP5diTqKUzfhxdJFbSxXTiz3sABE78s1WHHPknEsvEe",
-  "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "Tqo34M4D5KhRx89DPBMWnD5S8LDe5nBwBNbHGsMxihamaLe2S2fTCGTGfHhtrM1spgm7Eyc5W1QsyAKYzTj4TKm",
+  "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "3TFNyp4TP8fjTdd1hYHseCnw7GpxqmRSNBu8F8Y7TYuY2V6yvSxBNf1NjZhTJUntkK9RmYL1TYXi7pdNnk3KvZRu",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "64TvaDYSo3wqQRcPnwkbnxH236LUTFzPueSFyQFNLZpkJ8U1xWbgfa1tq1K2hfi7NuRDn1Q8ohQFGjikoLfYtGC3",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3RkoPsSKzgiTWPjX2sqZDxaqUYyLL4QZa6fRa3qTpVLXeMDJtzX6B93xtESHFAcwSpuaG6YyGrpFWz6jA2ey5SGS",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3RERgvS9HQQDxdCDSmVNB9CAnfs883rDfyT73N3TLXbzqwD3Fbx6C5yQjX4H9C6pm8mkZ5LPS27FY9o7DfH1aPi6",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "h3nqTAs4ZWnUEcfy5Ho6h8MDRJadvZEifLKaE5LPz66ANqQTGzjyiNwXZGNPqym9hJv78fbzmjFsgnWcAaS7BHV",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "2bAmXj1SvQbCXXXh7ASwFsv5xUQdfRb2D1mgUynBpSjbFNPoyC4UcBgi5HxU1LkeSLveGAbHnNk4EsvnUB8ATfHQ",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "4zhqpsM9Z8L8zziRWMRWre4tXRKLaWHFDj8eGueERDESotCFgmky33FPvgFRRPcx8HUSsxxQ5iDtQi88YzA4UWPr",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3sX8oJ8yjKzhquEXTKbQkgXRR5uvzao5kVvKdSmYbnJWAGeePGSVXc4SbYJVEUGzyfxBXjbPZkhPkhmwwT8yLDcQ",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "5mK2E3sDn4epiCziw3tmHvJLcJTJuUXF5XiYtzRobkgWbZ4RyauTVGmUtG4pdzGKJqGQniC5m3zTxAhgLvfJi8YM"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5TkhFEqeYn9HThT7THU3XTn7jAB5iw9imAkTvtgiYfpvDp2SZmikMUfEKAt4kCgdghU8AkiKLwtigQ1Aug3EKFsX",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "59yN5eaKpP2cE6a3hfrAbYnSqVFg6EFKPZeBnX7LFYND29oU1V3wQmU3iARrHcgA4LJb8jKSBFEMJS9XhhVCtfj1"
  },
  "bought": {
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": 1797094348,
@@ -31070,9 +31068,9 @@
  },
  "kols": {
   "MAMBA": {
-   "trades": 66,
+   "trades": 67,
    "wins": 15,
-   "pnl": -116.0144
+   "pnl": -120.4913
   },
   "ban": {
    "trades": 114,
