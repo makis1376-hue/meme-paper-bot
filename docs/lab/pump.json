@@ -76,10 +76,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 2.2,
-   "low_pct": -12.7,
-   "value": -1.8933,
+   "low_pct": -13.1,
+   "value": -1.9798,
    "missing": 0,
-   "last_pct": -12.18
+   "last_pct": -13.11
   }
  ],
  "closed": [
@@ -16420,21 +16420,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 20719,
+  "scans": 20721,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 552
  },
  "equity_history": [
-  [
-   "2026-12-09T13:00:24Z",
-   374433.2939
-  ],
-  [
-   "2026-12-09T13:02:30Z",
-   374433.294
-  ],
   [
    "2026-12-09T13:02:35Z",
    374433.294
@@ -36426,6 +36418,14 @@
   [
    "2026-12-13T07:37:37Z",
    532751.5985
+  ],
+  [
+   "2026-12-13T07:39:11Z",
+   532751.512
+  ],
+  [
+   "2026-12-13T07:39:41Z",
+   532751.512
   ]
  ],
  "log": [
@@ -37630,7 +37630,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα AppInu [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool"
   }
  ],
- "last_run": "2026-12-13T07:37:37Z",
+ "last_run": "2026-12-13T07:39:41Z",
  "next_id": 2307,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -37661,39 +37661,9 @@
    "cluster_pct": null,
    "peak_pct": 9.5,
    "low_pct": -20.9,
-   "value": -0.7109,
+   "value": -0.5884,
    "missing": 0,
-   "last_pct": 0.63
-  },
-  {
-   "id": 2305,
-   "kind": "call",
-   "mint": "63SgonPnRpqkuQntcKkXP4qFTMvQ2tBLNp9C8gRsDgkL",
-   "name": "GMBL",
-   "channel": "SpyDefiLive",
-   "entry_market": 1.374433989e-05,
-   "entry": 1.42941134856e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-13T07:11:13Z",
-   "entry_ts": 1797145873,
-   "pool": "3QMuP7vEAcQmEtraD4GBgfAJEUghEvsBT397AvdTwc43",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ρηχό pool"
-   ],
-   "insiders": {
-    "3mGs495y9sWSmMhbxDwermx2H4aWNxQbiFoyQTRF5r1a": 191.69,
-    "3Gfmg6sCnuQySsZMMFW4rRCjaUW4369NmzEziWWtvkhQ": 174.42,
-    "DCALMxccSQxTnxfwhWw8fDUAqp8Ekz4FtnZxfA6TKBLR": 174.42,
-    "AF16veJysaVvB9DcmTsUjVgVd3hHMkLzac7MtuKTKMiV": 144.41,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 142.83
-   },
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 28
+   "last_pct": 1.96
   }
  ],
  "events": [
@@ -38161,12 +38131,12 @@
   "63SgonPnRpqkuQntcKkXP4qFTMvQ2tBLNp9C8gRsDgkL": 1797145873,
   "A9oxnk6o5bErSLpZWXKAjnvPuGhoAVT2eGnxjrZ7gamf": 1797146992
  },
- "last_dump_check": 1797147431,
+ "last_dump_check": 1797147551,
  "shield": {
   "taken": 721,
   "taken_pnl": 532653.3439,
-  "blocked": 1579,
-  "blocked_pnl": 870.3525,
+  "blocked": 1580,
+  "blocked_pnl": 860.814,
   "cluster_n": 5,
   "cluster_pnl": -13.3321
  },
@@ -76719,6 +76689,31 @@
    "pnl_pct": -53.84,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 2305,
+   "kind": "call",
+   "mint": "63SgonPnRpqkuQntcKkXP4qFTMvQ2tBLNp9C8gRsDgkL",
+   "name": "GMBL",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-13T07:11:13Z",
+   "entry_market": 1.374433989e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-13T07:39:41Z",
+   "exit_market": 6.872169945e-07,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "reason": "χάθηκε η τιμή (rug;)",
+   "hold_min": 28.5
   }
  ],
  "wallets": {
