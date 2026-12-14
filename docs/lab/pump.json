@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615095.6333626047,
+ "balance": 615106.0786827788,
  "positions": [
   {
    "id": 2448,
@@ -21,9 +21,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 22.1,
    "low_pct": -11.4,
-   "value": 0.0802,
+   "value": -0.4715,
    "missing": 0,
-   "last_pct": 9.2
+   "last_pct": 3.22
   },
   {
    "id": 2449,
@@ -47,39 +47,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 3.5,
-   "low_pct": -5.4,
-   "value": -1.2346,
+   "low_pct": -6.4,
+   "value": -1.2994,
    "missing": 0,
-   "last_pct": -5.04
-  },
-  {
-   "id": 2451,
-   "kind": "call",
-   "mint": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
-   "name": "JEPA",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.136019516e-05,
-   "entry": 3.2614602966400005e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T09:27:23Z",
-   "entry_ts": 1797240443,
-   "pool": "BxebB8esZK1w8yPLH315D7PrUjv2rqjL1m9S64EDrwDt",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "5dCnoS4muwRs7zugBwfBsgQFk8yTjYBdDWq1WZtmsvcm": 294.05,
-    "3nQVMuMSjvXLDAN1Y9JCS7U89UrYgTqSRBLbkWmb3Nv1": 284.08,
-    "Ad8J66HJuxm6mTSS3XF5EvZRuLrT4kJUaMgc491YfrH9": 284.08,
-    "GkCxZMf5o7ApqXZvxcz4g2szsQ3BnrP5oBXT1fvoPxLo": 283.9,
-    "BQwNXRJTMyuzWdWuFqpFv2f1aUYoPrUrf72upyykMx6J": 283.75
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 43.6,
-   "low_pct": 0.0,
-   "value": 0.4611,
-   "missing": 0,
-   "last_pct": 13.33
+   "last_pct": -5.74
   }
  ],
  "closed": [
@@ -17296,6 +17267,29 @@
    "pnl_pct": 10.01,
    "reason": "dump: οι insiders πούλησαν 54%",
    "hold_min": 25.4
+  },
+  {
+   "id": 2451,
+   "kind": "call",
+   "mint": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
+   "name": "JEPA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-14T09:27:23Z",
+   "entry_market": 3.136019516e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 121.5,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-14T09:34:31Z",
+   "exit_market": 6.946e-05,
+   "pnl": 10.4453,
+   "pnl_pct": 104.45,
+   "reason": "TP +100%",
+   "hold_min": 7.1
   }
  ],
  "seen": {},
@@ -17305,7 +17299,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22246,
+  "scans": 22248,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -17313,14 +17307,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-10T19:33:38Z",
-   375640.1686
-  ],
-  [
-   "2026-12-10T19:35:03Z",
-   375639.8329
-  ],
   [
    "2026-12-10T19:35:38Z",
    375640.1209
@@ -37312,13 +37298,17 @@
   [
    "2026-12-14T09:32:29Z",
    615094.9401
+  ],
+  [
+   "2026-12-14T09:33:22Z",
+   615093.5267
+  ],
+  [
+   "2026-12-14T09:34:31Z",
+   615104.3078
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T18:05:14Z",
-   "msg": "ΚΛΕΙΣΙΜΟ CRM — SL -40% — -6.44$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-12T18:19:09Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα TPB [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -38514,9 +38504,13 @@
   {
    "t": "2026-12-14T09:27:23Z",
    "msg": "ΑΓΟΡΑ JEPA [SpyDefiLive] — call @ 3.13602e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-14T09:34:31Z",
+   "msg": "ΚΛΕΙΣΙΜΟ JEPA — TP +100% — +10.45$ (κορυφή +122%)"
   }
  ],
- "last_run": "2026-12-14T09:32:29Z",
+ "last_run": "2026-12-14T09:34:31Z",
  "next_id": 2452,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -38548,9 +38542,9 @@
    "cluster_pct": null,
    "peak_pct": 34.5,
    "low_pct": -15.1,
-   "value": -1.193,
+   "value": -1.1108,
    "missing": 0,
-   "last_pct": -4.59
+   "last_pct": -3.7
   },
   {
    "id": 2440,
@@ -38578,10 +38572,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 13.1,
-   "low_pct": -18.2,
-   "value": -2.4468,
+   "low_pct": -25.6,
+   "value": -3.1368,
    "missing": 0,
-   "last_pct": -18.17
+   "last_pct": -25.65
   }
  ],
  "events": [],
@@ -39008,10 +39002,10 @@
   "Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH": 1797239240,
   "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump": 1797240443
  },
- "last_dump_check": 1797240683,
+ "last_dump_check": 1797240871,
  "shield": {
-  "taken": 760,
-  "taken_pnl": 614995.2233,
+  "taken": 761,
+  "taken_pnl": 615005.6686,
   "blocked": 1685,
   "blocked_pnl": 502.0842,
   "cluster_n": 5,
