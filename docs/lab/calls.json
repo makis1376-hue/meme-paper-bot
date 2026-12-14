@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 653712.9074342559,
+ "balance": 653707.756638991,
  "positions": [
   {
    "id": 1432,
@@ -114,9 +114,9 @@
    "entry_liq": 116138,
    "peak_pct": 13.5,
    "low_pct": -15.7,
-   "value": -1.2175,
+   "value": -1.0597,
    "missing": 0,
-   "last_pct": -4.86
+   "last_pct": -3.15
   },
   {
    "id": 1452,
@@ -133,9 +133,9 @@
    "entry_liq": 31033,
    "peak_pct": 23.1,
    "low_pct": -24.1,
-   "value": -0.7771,
+   "value": -1.412,
    "missing": 0,
-   "last_pct": -0.09
+   "last_pct": -6.96
   },
   {
    "id": 1459,
@@ -150,30 +150,11 @@
    "entry_ts": 1797272763,
    "delay_min": 1.6,
    "entry_liq": 21555,
-   "peak_pct": 94.3,
+   "peak_pct": 95.3,
    "low_pct": -10.6,
-   "value": 7.9343,
+   "value": 8.0234,
    "missing": 0,
-   "last_pct": 94.29
-  },
-  {
-   "id": 1461,
-   "mint": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh",
-   "name": "PSTR",
-   "channel": "SpyDefiLive",
-   "msg": 50151,
-   "entry_market": 0.0001891,
-   "entry": 0.00019666399999999999,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T19:03:23Z",
-   "entry_ts": 1797275003,
-   "delay_min": 1.2,
-   "entry_liq": 29043,
-   "peak_pct": 40.8,
-   "low_pct": -36.4,
-   "value": -4.1276,
-   "missing": 0,
-   "last_pct": -36.38
+   "last_pct": 95.25
   },
   {
    "id": 1462,
@@ -188,9 +169,11 @@
    "entry_ts": 1797276628,
    "delay_min": 1.1,
    "entry_liq": 21005,
-   "peak_pct": 0.0,
+   "peak_pct": 12.5,
    "low_pct": 0.0,
-   "value": 0.0
+   "value": 0.3856,
+   "missing": 0,
+   "last_pct": 12.51
   }
  ],
  "closed": [
@@ -26329,6 +26312,24 @@
    "peak_pct": 2.4,
    "low_pct": -55.7,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1461,
+   "name": "PSTR",
+   "mint": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh",
+   "channel": "SpyDefiLive",
+   "msg": 50151,
+   "entry_time": "2026-12-14T19:03:23Z",
+   "exit_time": "2026-12-14T19:31:50Z",
+   "delay_min": 1.2,
+   "entry_market": 0.0001891,
+   "exit_market": 9.934e-05,
+   "hold_min": 28.5,
+   "pnl": -5.1508,
+   "pnl_pct": -51.51,
+   "peak_pct": 40.8,
+   "low_pct": -47.5,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -26338,19 +26339,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22823,
+  "scans": 22825,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-11T06:07:18Z",
-   356537.5326
-  ],
-  [
-   "2026-12-11T06:08:39Z",
-   356536.3967
-  ],
   [
    "2026-12-11T06:09:18Z",
    356537.053
@@ -46342,13 +46335,17 @@
   [
    "2026-12-14T19:30:28Z",
    653712.8456
+  ],
+  [
+   "2026-12-14T19:31:50Z",
+   653711.4966
+  ],
+  [
+   "2026-12-14T19:32:27Z",
+   653711.82
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T22:48:22Z",
-   "msg": "ΑΓΟΡΑ BOOM — call από SpyDefiLive (πριν 1′) @ 0.0001865, ρευστ. 27,256$"
-  },
   {
    "t": "2026-12-12T22:56:22Z",
    "msg": "ΚΛΕΙΣΙΜΟ BOOM [SpyDefiLive] — SL -40% — -4.49$ (κορυφή +20%)"
@@ -47544,9 +47541,13 @@
   {
    "t": "2026-12-14T19:30:28Z",
    "msg": "ΑΓΟΡΑ SI — call από SpyDefiLive (πριν 1′) @ 0.0001175, ρευστ. 21,005$"
+  },
+  {
+   "t": "2026-12-14T19:31:50Z",
+   "msg": "ΚΛΕΙΣΙΜΟ PSTR [SpyDefiLive] — SL -40% — -5.15$ (κορυφή +41%)"
   }
  ],
- "last_run": "2026-12-14T19:30:28Z",
+ "last_run": "2026-12-14T19:32:27Z",
  "next_id": 1463,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -47585,8 +47586,8 @@
    "last_id": 50154,
    "posts": 4844,
    "calls": 3980,
-   "pnl": 513539.1733,
-   "trades": 1132,
+   "pnl": 513534.0225,
+   "trades": 1133,
    "wins": 268,
    "dupes": 1068
   },
