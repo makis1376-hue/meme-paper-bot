@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615104.3089361211,
+ "balance": 615102.3637917107,
  "positions": [
   {
    "id": 2448,
@@ -21,9 +21,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 22.1,
    "low_pct": -30.8,
-   "value": -1.5908,
+   "value": -0.8206,
    "missing": 0,
-   "last_pct": -8.9
+   "last_pct": -0.56
   },
   {
    "id": 2454,
@@ -49,9 +49,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 2.2,
    "low_pct": -2.6,
-   "value": -1.0133,
+   "value": -0.9827,
    "missing": 0,
-   "last_pct": -2.64
+   "last_pct": -2.31
   },
   {
    "id": 2455,
@@ -102,35 +102,6 @@
    "value": -0.9293,
    "missing": 0,
    "last_pct": -1.73
-  },
-  {
-   "id": 2460,
-   "kind": "call",
-   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "name": "TWO",
-   "channel": "GemsmineEth",
-   "entry_market": 0.003009364939,
-   "entry": 0.0031297395365600003,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T11:54:31Z",
-   "entry_ts": 1797249271,
-   "pool": "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 5332.05,
-    "BVCVKcfYcM3HWLQufkD6jAv8pqGFCKLwzLoWQcZBKNYk": 1767.78,
-    "FBE8UpCxJYPZQTw2hSn5mAQGSVSyNyDWob7TBk3aSwWd": 1489.82,
-    "yzyvpb5YWGqTdqZL9KQyjD1dqVrHMLxBeyVwa7kX888": 1422.33,
-    "5dVWkqnzex7mdb74sMnraKi5Rkf4hbDhK8WmdNhR9q8a": 1273.77
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 4.8,
-   "low_pct": -12.8,
-   "value": -1.9451,
-   "missing": 0,
-   "last_pct": -12.74
   }
  ],
  "closed": [
@@ -17391,6 +17362,29 @@
    "pnl_pct": -17.7,
    "reason": "dump: οι insiders πούλησαν 218%",
    "hold_min": 44.4
+  },
+  {
+   "id": 2460,
+   "kind": "call",
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "name": "TWO",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-14T11:54:31Z",
+   "entry_market": 0.003009364939,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 4.8,
+   "low_pct": -12.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-14T12:29:04Z",
+   "exit_market": 0.002626,
+   "pnl": -1.9451,
+   "pnl_pct": -19.45,
+   "reason": "dump: οι insiders πούλησαν 52%",
+   "hold_min": 34.6
   }
  ],
  "seen": {},
@@ -17400,7 +17394,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22412,
+  "scans": 22414,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -17408,14 +17402,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-10T23:14:27Z",
-   375617.4858
-  ],
-  [
-   "2026-12-10T23:14:54Z",
-   375617.4858
-  ],
   [
    "2026-12-10T23:16:49Z",
    375616.7232
@@ -37407,13 +37393,17 @@
   [
    "2026-12-14T12:27:56Z",
    615098.0508
+  ],
+  [
+   "2026-12-14T12:29:04Z",
+   615098.8007
+  ],
+  [
+   "2026-12-14T12:29:57Z",
+   615098.8516
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T19:37:22Z",
-   "msg": "ΑΓΟΡΑ Reservoir [SpyDefiLiveSol] — call @ 4.49258e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-12T19:37:22Z",
    "msg": "ΚΛΕΙΣΙΜΟ Reservoir — SL -40% — -5.10$ (κορυφή +0%)"
@@ -38609,9 +38599,13 @@
   {
    "t": "2026-12-14T12:23:04Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Inscribe [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, λίγα πορτοφόλια μάζεψαν πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-14T12:29:04Z",
+   "msg": "ΚΛΕΙΣΙΜΟ TWO — dump: οι insiders πούλησαν 52% — -1.95$ (κορυφή +5%)"
   }
  ],
- "last_run": "2026-12-14T12:27:56Z",
+ "last_run": "2026-12-14T12:29:57Z",
  "next_id": 2463,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -38671,11 +38665,11 @@
     "8uhCs97JQE7Aww1SXsP4dRtF13oCYqBrLAdif71QunnB": 1428.24
    },
    "cluster_pct": null,
-   "peak_pct": 14.3,
+   "peak_pct": 54.2,
    "low_pct": -24.0,
-   "value": 0.5531,
+   "value": 1.9951,
    "missing": 0,
-   "last_pct": 14.32
+   "last_pct": 29.95
   },
   {
    "id": 2462,
@@ -38704,9 +38698,9 @@
    "cluster_pct": null,
    "peak_pct": 76.2,
    "low_pct": 0.0,
-   "value": 5.6334,
+   "value": 6.2163,
    "missing": 0,
-   "last_pct": 69.36
+   "last_pct": 75.68
   }
  ],
  "events": [],
@@ -39134,10 +39128,10 @@
   "UT93RNym2o4PBNiXGNWpWPxiGjTPdtLZi8kgKbHmM7U": 1797250866,
   "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump": 1797250984
  },
- "last_dump_check": 1797251224,
+ "last_dump_check": 1797251344,
  "shield": {
-  "taken": 762,
-  "taken_pnl": 615003.8989,
+  "taken": 763,
+  "taken_pnl": 615001.9538,
   "blocked": 1691,
   "blocked_pnl": 478.428,
   "cluster_n": 5,
