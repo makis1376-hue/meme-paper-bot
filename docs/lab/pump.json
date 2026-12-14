@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615095.6618168538,
+ "balance": 615094.6328021423,
  "positions": [
   {
    "id": 2443,
@@ -25,38 +25,11 @@
     "kEFiAX3jo5NmemysQov342TZ9mGh6yp92GDRjhA8XDf": 436.42
    },
    "cluster_pct": 0.0,
-   "peak_pct": 0.0,
+   "peak_pct": 12.8,
    "low_pct": -9.9,
-   "value": -1.5471,
+   "value": 0.4168,
    "missing": 0,
-   "last_pct": -8.43
-  },
-  {
-   "id": 2444,
-   "kind": "call",
-   "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
-   "name": "TWENIGHT",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001197707391,
-   "entry": 0.000124561568664,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T08:32:15Z",
-   "entry_ts": 1797237135,
-   "pool": "Euc2qRaj8pkQN1HoBGRbKQfpznLQ9oHujJvewW1WruDp",
-   "flags": [],
-   "insiders": {
-    "2d6rbyHx5sEWbEsEe7fx2672qQMRpMvmdTndPTnPMfNY": 473.63,
-    "3q6s6bK1xHUgVXRnp5LFWbMjXKKjAS1jenKAiGKh9mK4": 419.63,
-    "6mL32qqD51oZNWkz6WJUVpzQEEA2SQRMq4z6Dk3KCjCt": 401.48,
-    "WSBwiuhDpYTsjzuiHyvb3vEpASi2STL65m5z53cJzab": 398.04,
-    "BA7fPZgjMuewzLx2cqWy3nVZiLcksP1jG2JwaWibA3gG": 387.43
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 55.8,
-   "low_pct": 0.0,
-   "value": 1.9151,
-   "missing": 0,
-   "last_pct": 29.08
+   "last_pct": 12.85
   }
  ],
  "closed": [
@@ -17231,6 +17204,27 @@
    "pnl_pct": 85.38,
    "reason": "TP +100%",
    "hold_min": 20.1
+  },
+  {
+   "id": 2444,
+   "kind": "call",
+   "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+   "name": "TWENIGHT",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-14T08:32:15Z",
+   "entry_market": 0.0001197707391,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 55.8,
+   "low_pct": -2.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-14T08:45:42Z",
+   "exit_market": 0.0001164,
+   "pnl": -1.029,
+   "pnl_pct": -10.29,
+   "reason": "κλείδωμα κέρδους (κορυφή +56%)",
+   "hold_min": 13.5
   }
  ],
  "seen": {},
@@ -17240,7 +17234,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22198,
+  "scans": 22200,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -17248,14 +17242,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-10T18:01:32Z",
-   375668.2381
-  ],
-  [
-   "2026-12-10T18:07:16Z",
-   375667.9793
-  ],
   [
    "2026-12-10T18:09:38Z",
    375668.0001
@@ -37247,13 +37233,17 @@
   [
    "2026-12-14T08:43:29Z",
    615096.0298
+  ],
+  [
+   "2026-12-14T08:43:53Z",
+   615096.0298
+  ],
+  [
+   "2026-12-14T08:45:42Z",
+   615095.0496
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T17:32:11Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Kelvaroq [SpyDefiLiveSol] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-12T17:37:24Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα PQBVault [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -38449,9 +38439,13 @@
   {
    "t": "2026-12-14T08:38:13Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Agency [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-14T08:45:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ TWENIGHT — κλείδωμα κέρδους (κορυφή +56%) — -1.03$ (κορυφή +56%)"
   }
  ],
- "last_run": "2026-12-14T08:43:29Z",
+ "last_run": "2026-12-14T08:45:42Z",
  "next_id": 2446,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -38483,9 +38477,9 @@
    "cluster_pct": null,
    "peak_pct": 34.5,
    "low_pct": -15.1,
-   "value": -0.9168,
+   "value": -0.7834,
    "missing": 0,
-   "last_pct": -1.6
+   "last_pct": -0.15
   },
   {
    "id": 2440,
@@ -38514,14 +38508,13 @@
    "cluster_pct": null,
    "peak_pct": 13.1,
    "low_pct": -15.9,
-   "value": 0.4374,
+   "value": 0.0418,
    "missing": 0,
-   "last_pct": 13.07
+   "last_pct": 8.79
   }
  ],
  "events": [],
  "seen_mints": {
-  "CM4cFGCYbhHv8vYHD6A9toPHnk875cr74MN8FVoipump": 1796978740,
   "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797006784,
   "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1797036293,
   "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": 1797140066,
@@ -38532,7 +38525,6 @@
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797040296,
   "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump": 1797010745,
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": 1797015880,
-  "ANYq8tELPCSTvEjWVpxzgvtHu2K5vXFZZEmnNJfQpump": 1796978740,
   "3PNVw1NEPbHCHuqXLGp75NavZAvSBET5GjVYqc9Lpump": 1796979727,
   "23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump": 1796979727,
   "B5VoAeKtjU7XYPjPKAiQR9AYf5FLGPk2okjuDQmgpump": 1796980576,
@@ -38944,10 +38936,10 @@
   "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797237135,
   "CV4VPbG8f9c3oTn2JifyNJN8UJrFPPJkVZh6mnwFHdXM": 1797237493
  },
- "last_dump_check": 1797237733,
+ "last_dump_check": 1797237942,
  "shield": {
-  "taken": 758,
-  "taken_pnl": 614995.2517,
+  "taken": 759,
+  "taken_pnl": 614994.2227,
   "blocked": 1682,
   "blocked_pnl": 513.3774,
   "cluster_n": 5,
