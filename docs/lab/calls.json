@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 557558.182228189,
+ "balance": 557556.6339417646,
  "positions": [
   {
    "id": 1401,
@@ -38,9 +38,9 @@
    "entry_liq": 40289,
    "peak_pct": 0.0,
    "low_pct": -11.4,
-   "value": -1.6039,
+   "value": -1.6346,
    "missing": 0,
-   "last_pct": -9.04
+   "last_pct": -9.38
   },
   {
    "id": 1411,
@@ -76,9 +76,9 @@
    "entry_liq": 43065,
    "peak_pct": 34.9,
    "low_pct": -8.8,
-   "value": 1.7091,
+   "value": 1.448,
    "missing": 0,
-   "last_pct": 26.85
+   "last_pct": 24.02
   },
   {
    "id": 1428,
@@ -95,9 +95,9 @@
    "entry_liq": 47242,
    "peak_pct": 21.9,
    "low_pct": -27.4,
-   "value": -2.6704,
+   "value": -3.0098,
    "missing": 0,
-   "last_pct": -20.6
+   "last_pct": -24.27
   },
   {
    "id": 1429,
@@ -114,28 +114,9 @@
    "entry_liq": 22522,
    "peak_pct": 3.8,
    "low_pct": -10.8,
-   "value": -1.7696,
+   "value": -1.615,
    "missing": 0,
-   "last_pct": -10.84
-  },
-  {
-   "id": 1431,
-   "mint": "2vBSf7rX8dRW5Rh5BDVfbexHfDVqkMrf5XvxBNcbpump",
-   "name": "Sophie",
-   "channel": "SpyDefiLive",
-   "msg": 50026,
-   "entry_market": 3.993e-05,
-   "entry": 4.15272e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T10:34:25Z",
-   "entry_ts": 1797244465,
-   "delay_min": 3.0,
-   "entry_liq": 12074,
-   "peak_pct": 76.9,
-   "low_pct": -8.4,
-   "value": 1.0686,
-   "missing": 0,
-   "last_pct": 19.91
+   "last_pct": -9.16
   }
  ],
  "closed": [
@@ -25770,6 +25751,24 @@
    "peak_pct": 17.2,
    "low_pct": -24.9,
    "reason": "12 ώρες"
+  },
+  {
+   "id": 1431,
+   "name": "Sophie",
+   "mint": "2vBSf7rX8dRW5Rh5BDVfbexHfDVqkMrf5XvxBNcbpump",
+   "channel": "SpyDefiLive",
+   "msg": 50026,
+   "entry_time": "2026-12-14T10:34:25Z",
+   "exit_time": "2026-12-14T10:50:24Z",
+   "delay_min": 3.0,
+   "entry_market": 3.993e-05,
+   "exit_market": 3.656e-05,
+   "hold_min": 16.0,
+   "pnl": -1.5483,
+   "pnl_pct": -15.48,
+   "peak_pct": 76.9,
+   "low_pct": -8.4,
+   "reason": "κλείδωμα κέρδους (κορυφή +77%)"
   }
  ],
  "seen": {},
@@ -25779,19 +25778,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22322,
+  "scans": 22324,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-10T21:12:08Z",
-   356562.6255
-  ],
-  [
-   "2026-12-10T21:12:40Z",
-   356562.0657
-  ],
   [
    "2026-12-10T21:14:33Z",
    356561.1877
@@ -45783,13 +45774,17 @@
   [
    "2026-12-14T10:49:03Z",
    557553.5764
+  ],
+  [
+   "2026-12-14T10:50:24Z",
+   557550.5445
+  ],
+  [
+   "2026-12-14T10:51:02Z",
+   557550.4829
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T16:10:48Z",
-   "msg": "ΚΛΕΙΣΙΜΟ PUMPMAS [SpyDefiLive] — SL -40% — -6.89$ (κορυφή +35%)"
-  },
   {
    "t": "2026-12-12T16:38:47Z",
    "msg": "ΚΛΕΙΣΙΜΟ QSD [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +87%) — -0.51$ (κορυφή +87%)"
@@ -46985,9 +46980,13 @@
   {
    "t": "2026-12-14T10:34:25Z",
    "msg": "ΑΓΟΡΑ Sophie — call από SpyDefiLive (πριν 3′) @ 3.993e-05, ρευστ. 12,074$"
+  },
+  {
+   "t": "2026-12-14T10:50:24Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Sophie [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +77%) — -1.55$ (κορυφή +77%)"
   }
  ],
- "last_run": "2026-12-14T10:49:03Z",
+ "last_run": "2026-12-14T10:51:02Z",
  "next_id": 1432,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -47023,8 +47022,8 @@
    "last_id": 50028,
    "posts": 4718,
    "calls": 3874,
-   "pnl": 513604.5173,
-   "trades": 1110,
+   "pnl": 513602.969,
+   "trades": 1111,
    "wins": 265,
    "dupes": 1026
   },
