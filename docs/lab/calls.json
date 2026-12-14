@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 653766.6171978031,
+ "balance": 653761.1466278872,
  "positions": [
   {
    "id": 1411,
@@ -38,9 +38,9 @@
    "entry_liq": 43065,
    "peak_pct": 34.9,
    "low_pct": -18.6,
-   "value": -0.9204,
+   "value": -0.2928,
    "missing": 0,
-   "last_pct": -1.64
+   "last_pct": 5.16
   },
   {
    "id": 1429,
@@ -57,9 +57,9 @@
    "entry_liq": 22522,
    "peak_pct": 3.8,
    "low_pct": -19.8,
-   "value": -2.4918,
+   "value": -2.5934,
    "missing": 0,
-   "last_pct": -18.66
+   "last_pct": -19.76
   },
   {
    "id": 1432,
@@ -114,28 +114,9 @@
    "entry_liq": 6525,
    "peak_pct": 54.6,
    "low_pct": -5.8,
-   "value": 0.3358,
+   "value": 0.3623,
    "missing": 0,
-   "last_pct": 11.97
-  },
-  {
-   "id": 1442,
-   "mint": "G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH",
-   "name": "BDOG",
-   "channel": "SpyDefiLive",
-   "msg": 50075,
-   "entry_market": 0.0001482,
-   "entry": 0.000154128,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T15:07:20Z",
-   "entry_ts": 1797260840,
-   "delay_min": 0.5,
-   "entry_liq": 32339,
-   "peak_pct": 13.4,
-   "low_pct": -34.8,
-   "value": -3.9801,
-   "missing": 0,
-   "last_pct": -34.78
+   "last_pct": 12.26
   },
   {
    "id": 1443,
@@ -151,10 +132,10 @@
    "delay_min": 1.7,
    "entry_liq": 35524,
    "peak_pct": 3.8,
-   "low_pct": -9.7,
-   "value": -1.6628,
+   "low_pct": -18.5,
+   "value": -2.4764,
    "missing": 0,
-   "last_pct": -9.68
+   "last_pct": -18.49
   }
  ],
  "closed": [
@@ -25987,6 +25968,24 @@
    "peak_pct": 21.9,
    "low_pct": -41.3,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1442,
+   "name": "BDOG",
+   "mint": "G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH",
+   "channel": "SpyDefiLive",
+   "msg": 50075,
+   "entry_time": "2026-12-14T15:07:20Z",
+   "exit_time": "2026-12-14T15:20:40Z",
+   "delay_min": 0.5,
+   "entry_market": 0.0001482,
+   "exit_market": 7.272e-05,
+   "hold_min": 13.3,
+   "pnl": -5.4706,
+   "pnl_pct": -54.71,
+   "peak_pct": 13.4,
+   "low_pct": -50.9,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -25996,15 +25995,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22576,
+  "scans": 22577,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-11T02:00:36Z",
-   356556.1049
-  ],
   [
    "2026-12-11T02:01:15Z",
    356555.1476
@@ -46000,13 +45995,13 @@
   [
    "2026-12-14T15:19:20Z",
    653758.0009
+  ],
+  [
+   "2026-12-14T15:20:40Z",
+   653756.2493
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T19:12:43Z",
-   "msg": "ΑΓΟΡΑ BINARY — call από SpyDefiLive (πριν 2′) @ 7.581e-05, ρευστ. 16,740$"
-  },
   {
    "t": "2026-12-12T19:20:03Z",
    "msg": "ΚΛΕΙΣΙΜΟ BINARY [SpyDefiLive] — SL -40% — -4.87$ (κορυφή +0%)"
@@ -47202,9 +47197,13 @@
   {
    "t": "2026-12-14T15:12:44Z",
    "msg": "ΚΛΕΙΣΙΜΟ Pikku [SpyDefiLiveSol] — SL -40% — -4.58$ (κορυφή +22%)"
+  },
+  {
+   "t": "2026-12-14T15:20:40Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BDOG [SpyDefiLive] — SL -40% — -5.47$ (κορυφή +13%)"
   }
  ],
- "last_run": "2026-12-14T15:19:20Z",
+ "last_run": "2026-12-14T15:20:40Z",
  "next_id": 1444,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -47243,8 +47242,8 @@
    "last_id": 50080,
    "posts": 4770,
    "calls": 3911,
-   "pnl": 513591.6336,
-   "trades": 1117,
+   "pnl": 513586.163,
+   "trades": 1118,
    "wins": 266,
    "dupes": 1038
   },
