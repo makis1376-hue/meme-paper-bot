@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615091.9447076016,
- "positions": [
-  {
-   "id": 2439,
-   "kind": "call",
-   "mint": "ErQ8M6yh3mTiGaHWHkNbFB9w28y5q3b2EcWwV4r9DPhs",
-   "name": "NostrFace",
-   "channel": "SpyDefiLive",
-   "entry_market": 1.793016686e-05,
-   "entry": 1.8647373534399998e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T07:53:12Z",
-   "entry_ts": 1797234792,
-   "pool": "8KFKxtCJwGZhZLZuL7T23jzupwUe6pB4rthaEhQL1d18",
-   "flags": [
-    "ρηχό pool"
-   ],
-   "insiders": {
-    "79qvRh5JZ2Zd5wwa4E3KhPSorituWGzGGawToipz8mko": 347.06,
-    "G2Djo16ECDKhDcNmk4kh6qfuLawgdmSZhVfzE6oLHAGt": 282.92,
-    "J7JCkfuv57vuefYkdBioNdo5YucjL5eSW1f8vAx7cieK": 273.77,
-    "8ZK9dU9KruPUKNf2WYDXsNq6AUpRGECsK7kmLH1e9nkx": 263.02,
-    "HfgWartqeHYNiR6ZkebsevMmG7yjRATkcsAPrnDbLWW1": 256.12
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 8.9,
-   "low_pct": -23.5,
-   "value": -2.3858,
-   "missing": 0,
-   "last_pct": -17.51
-  }
- ],
+ "balance": 615087.1237747674,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -17160,6 +17130,29 @@
    "pnl_pct": 3.47,
    "reason": "dump: οι insiders πούλησαν 52%",
    "hold_min": 119.6
+  },
+  {
+   "id": 2439,
+   "kind": "call",
+   "mint": "ErQ8M6yh3mTiGaHWHkNbFB9w28y5q3b2EcWwV4r9DPhs",
+   "name": "NostrFace",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-14T07:53:12Z",
+   "entry_market": 1.793016686e-05,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 8.9,
+   "low_pct": -43.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-14T08:06:02Z",
+   "exit_market": 1.006e-05,
+   "pnl": -4.8209,
+   "pnl_pct": -48.21,
+   "reason": "SL -40%",
+   "hold_min": 12.8
   }
  ],
  "seen": {},
@@ -17169,7 +17162,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22160,
+  "scans": 22162,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -17177,14 +17170,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-10T17:16:58Z",
-   375680.7474
-  ],
-  [
-   "2026-12-10T17:17:49Z",
-   375680.4232
-  ],
   [
    "2026-12-10T17:18:59Z",
    375679.5791
@@ -37176,13 +37161,17 @@
   [
    "2026-12-14T08:03:59Z",
    615089.5589
+  ],
+  [
+   "2026-12-14T08:04:04Z",
+   615089.5589
+  ],
+  [
+   "2026-12-14T08:06:02Z",
+   615087.1238
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T16:41:56Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Bye [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-12T16:47:15Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα GENESIS [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool"
@@ -38378,9 +38367,13 @@
   {
    "t": "2026-12-14T08:03:59Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CHIRIN [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-14T08:06:02Z",
+   "msg": "ΚΛΕΙΣΙΜΟ NostrFace — SL -40% — -4.82$ (κορυφή +9%)"
   }
  ],
- "last_run": "2026-12-14T08:03:59Z",
+ "last_run": "2026-12-14T08:06:02Z",
  "next_id": 2441,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -38444,7 +38437,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 16
+   "missing": 18
   },
   {
    "id": 2440,
@@ -38472,10 +38465,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 0.0,
-   "low_pct": -0.7,
-   "value": -0.8368,
+   "low_pct": -15.3,
+   "value": -2.18,
    "missing": 0,
-   "last_pct": -0.73
+   "last_pct": -15.28
   }
  ],
  "events": [],
@@ -38904,10 +38897,10 @@
   "ErQ8M6yh3mTiGaHWHkNbFB9w28y5q3b2EcWwV4r9DPhs": 1797234792,
   "EvmCEC1taA9uu5ns74RrExhwrNLChjN1Us8Weg1Spump": 1797235439
  },
- "last_dump_check": 1797235439,
+ "last_dump_check": 1797235562,
  "shield": {
-  "taken": 756,
-  "taken_pnl": 614991.5346,
+  "taken": 757,
+  "taken_pnl": 614986.7137,
   "blocked": 1679,
   "blocked_pnl": 534.5113,
   "cluster_n": 5,
