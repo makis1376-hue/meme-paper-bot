@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615095.363952171,
+ "balance": 615105.0325495747,
  "positions": [
   {
    "id": 2448,
@@ -21,38 +21,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 22.1,
    "low_pct": -38.2,
-   "value": -3.8969,
+   "value": -3.9284,
    "missing": 0,
-   "last_pct": -33.88
-  },
-  {
-   "id": 2470,
-   "kind": "call",
-   "mint": "GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw",
-   "name": "NIXY",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.49957208e-05,
-   "entry": 2.5995549632e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T14:50:59Z",
-   "entry_ts": 1797259859,
-   "pool": "FdjMMe9eJoom5EVi17HaFM4tYnc3faihEz5Tqq68BxME",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 285.28,
-    "CkcJNUNHcoiayLHGD9436Lz9QSUwqDTvREtsANAHLj6Y": 239.85,
-    "4M5mWUecEGKzAMH5AYrm8gg9zyK7MNbCdxwB1nMfFHVG": 226.32,
-    "EYqPB4AUmRBJL3WyssF36z6L16Q982c3vnwzt7q1FLAQ": 200.26,
-    "AE4MPGvpMeCA7MwUakAxAQZTzcijPAXcFsoAQmtLrL4V": 170.8
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 27.9,
-   "low_pct": -0.6,
-   "value": 1.8063,
-   "missing": 0,
-   "last_pct": 27.9
+   "last_pct": -34.22
   }
  ],
  "closed": [
@@ -17426,6 +17397,29 @@
    "pnl_pct": 5.47,
    "reason": "dump: οι insiders πούλησαν 75%",
    "hold_min": 222.2
+  },
+  {
+   "id": 2470,
+   "kind": "call",
+   "mint": "GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw",
+   "name": "NIXY",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-14T14:50:59Z",
+   "entry_market": 2.49957208e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 113.1,
+   "low_pct": -0.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-14T14:57:49Z",
+   "exit_market": 5.326e-05,
+   "pnl": 9.6686,
+   "pnl_pct": 96.69,
+   "reason": "TP +100%",
+   "hold_min": 6.8
   }
  ],
  "seen": {},
@@ -17435,7 +17429,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22552,
+  "scans": 22554,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -17443,14 +17437,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-11T01:36:07Z",
-   375609.1956
-  ],
-  [
-   "2026-12-11T01:37:07Z",
-   375609.8072
-  ],
   [
    "2026-12-11T01:38:08Z",
    375611.449
@@ -37442,13 +37428,17 @@
   [
    "2026-12-14T14:55:20Z",
    615093.2734
+  ],
+  [
+   "2026-12-14T14:56:39Z",
+   615097.1632
+  ],
+  [
+   "2026-12-14T14:57:49Z",
+   615101.1041
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T21:06:29Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MM [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
   {
    "t": "2026-12-12T21:06:29Z",
    "msg": "ΑΓΟΡΑ SNIFFCAT [SpyDefiLive] — call @ 4.2351e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -38644,9 +38634,13 @@
   {
    "t": "2026-12-14T14:53:10Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα DMC [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-14T14:57:49Z",
+   "msg": "ΚΛΕΙΣΙΜΟ NIXY — TP +100% — +9.67$ (κορυφή +113%)"
   }
  ],
- "last_run": "2026-12-14T14:55:20Z",
+ "last_run": "2026-12-14T14:57:49Z",
  "next_id": 2472,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -38707,9 +38701,9 @@
    "cluster_pct": null,
    "peak_pct": 46.6,
    "low_pct": -21.6,
-   "value": 0.9078,
+   "value": 0.482,
    "missing": 0,
-   "last_pct": 18.17
+   "last_pct": 13.55
   },
   {
    "id": 2468,
@@ -38770,7 +38764,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 4
+   "missing": 6
   }
  ],
  "events": [
@@ -39204,10 +39198,10 @@
   "GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw": 1797259859,
   "9khoRfzRfXN5ffNiMTS2Bh2DkdjGgCDGmjDiMnVBETCH": 1797259990
  },
- "last_dump_check": 1797260109,
+ "last_dump_check": 1797260269,
  "shield": {
-  "taken": 767,
-  "taken_pnl": 614994.954,
+  "taken": 768,
+  "taken_pnl": 615004.6226,
   "blocked": 1697,
   "blocked_pnl": 461.8086,
   "cluster_n": 5,
