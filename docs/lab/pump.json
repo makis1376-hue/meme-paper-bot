@@ -57,9 +57,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 2.7,
    "low_pct": -1.9,
-   "value": -0.932,
+   "value": -0.7314,
    "missing": 0,
-   "last_pct": -1.76
+   "last_pct": 0.41
   }
  ],
  "closed": [
@@ -16990,7 +16990,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 21898,
+  "scans": 21900,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -16998,14 +16998,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-10T12:31:04Z",
-   375701.0542
-  ],
-  [
-   "2026-12-10T12:32:22Z",
-   375701.0542
-  ],
   [
    "2026-12-10T12:33:03Z",
    375701.0542
@@ -36997,6 +36989,14 @@
   [
    "2026-12-14T03:34:52Z",
    615073.8015
+  ],
+  [
+   "2026-12-14T03:35:45Z",
+   615074.0021
+  ],
+  [
+   "2026-12-14T03:36:51Z",
+   615074.0021
   ]
  ],
  "log": [
@@ -38201,43 +38201,11 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα kitchen [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-14T03:34:52Z",
+ "last_run": "2026-12-14T03:36:51Z",
  "next_id": 2409,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [
-  {
-   "id": 2403,
-   "kind": "call",
-   "mint": "zE49eQAwaUUSddju9SEyT5XdH2aQRdTYce22JEKETCH",
-   "name": "BTC",
-   "channel": "SpyDefiLive",
-   "entry_market": 1.088444043e-05,
-   "entry": 1.1319818047200002e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T03:06:09Z",
-   "entry_ts": 1797217569,
-   "pool": "AQDcU2ywYMwmXjkJc4kC8xvyoP18prVmsUMF2YHDBKDh",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ρηχό pool",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "5yzVtM9eYzgRwQ3HkaJXpGqduhBv9c9VEq8JyUEDxjDh": 298.6,
-    "7LwDVaBAaniWoigLEuCKhwMjewudBGQrQT5LmQcA5yWU": 274.08,
-    "9CaQLdhZ8t4bzRVsqbA5kdB864zxYyvhp3yPBQvUHP71": 273.91,
-    "D9ED1et8A6dJzX8UryR2hurrb85VdPpnzV7nuegDamz4": 202.34,
-    "DCALMxccSQxTnxfwhWw8fDUAqp8Ekz4FtnZxfA6TKBLR": 201.83
-   },
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 29
-  }
- ],
+ "shadow": [],
  "events": [],
  "seen_mints": {
   "CM4cFGCYbhHv8vYHD6A9toPHnk875cr74MN8FVoipump": 1796978740,
@@ -38655,8 +38623,8 @@
  "shield": {
   "taken": 747,
   "taken_pnl": 614974.8506,
-  "blocked": 1657,
-  "blocked_pnl": 634.3198,
+  "blocked": 1658,
+  "blocked_pnl": 624.7813,
   "cluster_n": 5,
   "cluster_pnl": -13.3321
  },
@@ -79127,6 +79095,32 @@
    "pnl_pct": -53.94,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 2403,
+   "kind": "call",
+   "mint": "zE49eQAwaUUSddju9SEyT5XdH2aQRdTYce22JEKETCH",
+   "name": "BTC",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-14T03:06:09Z",
+   "entry_market": 1.088444043e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-14T03:35:45Z",
+   "exit_market": 5.442220215e-07,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "reason": "χάθηκε η τιμή (rug;)",
+   "hold_min": 29.6
   }
  ],
  "wallets": {
