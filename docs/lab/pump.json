@@ -2,36 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615094.6328021423,
- "positions": [
-  {
-   "id": 2443,
-   "kind": "call",
-   "mint": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
-   "name": "ADAM",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0002039896065,
-   "entry": 0.00021214919076000002,
-   "notional": 10.0,
-   "entry_time": "2026-12-14T08:30:10Z",
-   "entry_ts": 1797237010,
-   "pool": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
-   "flags": [],
-   "insiders": {
-    "ALVMJ9bny8tFT7AapoVbbzrgCYzrjy8iHw6EHFaehgZZ": 933.4,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 688.16,
-    "DaRrvwnQLLU193FxuyNZ1RTtW2WbzeS81W5tgRMcBMxD": 572.25,
-    "5tjRVhEFfv4Aj5wARWkYfVeNrFsomPfJ61ifxnYau1er": 550.14,
-    "kEFiAX3jo5NmemysQov342TZ9mGh6yp92GDRjhA8XDf": 436.42
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 29.8,
-   "low_pct": -9.9,
-   "value": 1.1725,
-   "missing": 0,
-   "last_pct": 21.04
-  }
- ],
+ "balance": 615095.6333626047,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -17225,6 +17197,27 @@
    "pnl_pct": -10.29,
    "reason": "κλείδωμα κέρδους (κορυφή +56%)",
    "hold_min": 13.5
+  },
+  {
+   "id": 2443,
+   "kind": "call",
+   "mint": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
+   "name": "ADAM",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-14T08:30:10Z",
+   "entry_market": 0.0002039896065,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 29.8,
+   "low_pct": -9.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-14T08:55:35Z",
+   "exit_market": 0.0002431,
+   "pnl": 1.0006,
+   "pnl_pct": 10.01,
+   "reason": "dump: οι insiders πούλησαν 54%",
+   "hold_min": 25.4
   }
  ],
  "seen": {},
@@ -17234,7 +17227,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 22208,
+  "scans": 22210,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -17242,14 +17235,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-10T18:31:37Z",
-   375673.0646
-  ],
-  [
-   "2026-12-10T18:33:10Z",
-   375671.4227
-  ],
   [
    "2026-12-10T18:33:53Z",
    375672.2781
@@ -37241,13 +37226,17 @@
   [
    "2026-12-14T08:53:23Z",
    615095.8053
+  ],
+  [
+   "2026-12-14T08:53:55Z",
+   615095.9682
+  ],
+  [
+   "2026-12-14T08:55:35Z",
+   615095.6334
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-12T17:44:06Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα HERTZLINE [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-12T17:49:25Z",
    "msg": "ΚΛΕΙΣΙΜΟ MERKLE — dump: οι insiders πούλησαν 56% — -2.42$ (κορυφή +22%)"
@@ -38443,9 +38432,13 @@
   {
    "t": "2026-12-14T08:47:47Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MARO [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-14T08:55:35Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ADAM — dump: οι insiders πούλησαν 54% — +1.00$ (κορυφή +30%)"
   }
  ],
- "last_run": "2026-12-14T08:53:23Z",
+ "last_run": "2026-12-14T08:55:35Z",
  "next_id": 2447,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -38508,9 +38501,9 @@
    "cluster_pct": null,
    "peak_pct": 13.1,
    "low_pct": -15.9,
-   "value": -0.0548,
+   "value": -0.8,
    "missing": 0,
-   "last_pct": 7.74
+   "last_pct": -0.33
   }
  ],
  "events": [],
@@ -38937,10 +38930,10 @@
   "CV4VPbG8f9c3oTn2JifyNJN8UJrFPPJkVZh6mnwFHdXM": 1797237493,
   "6VYyeNrL3Gqi9QQjTHNdmnhW5LsdtT824fQsSwNJEbe5": 1797238067
  },
- "last_dump_check": 1797238335,
+ "last_dump_check": 1797238535,
  "shield": {
-  "taken": 759,
-  "taken_pnl": 614994.2227,
+  "taken": 760,
+  "taken_pnl": 614995.2233,
   "blocked": 1683,
   "blocked_pnl": 508.0464,
   "cluster_n": 5,
