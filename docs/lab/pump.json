@@ -86,10 +86,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 43.8,
-   "low_pct": 0.0,
-   "value": 0.3496,
+   "low_pct": -24.5,
+   "value": -3.0267,
    "missing": 0,
-   "last_pct": 12.12
+   "last_pct": -24.46
   }
  ],
  "closed": [
@@ -18336,7 +18336,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 24108,
+  "scans": 24110,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -18344,14 +18344,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-12T04:29:57Z",
-   532827.5905
-  ],
-  [
-   "2026-12-12T04:30:18Z",
-   532827.5905
-  ],
   [
    "2026-12-12T04:32:00Z",
    532827.8566
@@ -38343,6 +38335,14 @@
   [
    "2026-12-15T17:48:35Z",
    615056.4421
+  ],
+  [
+   "2026-12-15T17:48:46Z",
+   615056.4421
+  ],
+  [
+   "2026-12-15T17:50:05Z",
+   615053.0658
   ]
  ],
  "log": [
@@ -39547,7 +39547,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BROK [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool"
   }
  ],
- "last_run": "2026-12-15T17:48:35Z",
+ "last_run": "2026-12-15T17:50:05Z",
  "next_id": 2635,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -39602,39 +39602,9 @@
    "cluster_pct": null,
    "peak_pct": 80.1,
    "low_pct": 0.0,
-   "value": 5.6845,
+   "value": 3.892,
    "missing": 0,
-   "last_pct": 69.92
-  },
-  {
-   "id": 2634,
-   "kind": "call",
-   "mint": "GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm",
-   "name": "BROK",
-   "channel": "SpyDefiLive",
-   "entry_market": 1.53839512e-05,
-   "entry": 1.5999309248e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-15T17:48:35Z",
-   "entry_ts": 1797356915,
-   "pool": "3TZLy3z4SuWx7pZyiEFSCKrk4gLiCe5mCyn97pE9j7kR",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call",
-    "ρηχό pool"
-   ],
-   "insiders": {
-    "8L2y55D11k63CAftvW7uMM2mBhtMxLoLnivG9uY2bt8j": 0.65,
-    "MoSteYX9cA88KzDukgxVTcbXcP18bMh6JzVsx3qXr6m": 0.24,
-    "GGEZ2xUH1LYH4WUgXNWoxTeUdeJt7iPRB5hdj9t4aDAY": 0.19,
-    "VNAMtnW9GwnmSTEjHmChFThn7zeaskqTJAQ4VKzo5xr": 0.17,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 0.06
-   },
-   "cluster_pct": null,
-   "peak_pct": 85.6,
-   "low_pct": 0.0,
-   "value": 7.1367,
-   "missing": 0,
-   "last_pct": 85.65
+   "last_pct": 50.5
   }
  ],
  "events": [
@@ -40062,12 +40032,12 @@
   "9NXWLoRWP4D5LhGbv8RiVaMGoU13tJmSm2XnAmdbfaj2": 1797356650,
   "GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm": 1797356915
  },
- "last_dump_check": 1797356797,
+ "last_dump_check": 1797356926,
  "shield": {
   "taken": 805,
   "taken_pnl": 614957.7115,
-  "blocked": 1822,
-  "blocked_pnl": 4258.1736,
+  "blocked": 1823,
+  "blocked_pnl": 4270.2906,
   "cluster_n": 6,
   "cluster_pnl": -17.996
  },
@@ -84598,6 +84568,30 @@
    "pnl_pct": -74.32,
    "reason": "SL -40%",
    "hold_min": 14.9
+  },
+  {
+   "id": 2634,
+   "kind": "call",
+   "mint": "GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm",
+   "name": "BROK",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-15T17:48:35Z",
+   "entry_market": 1.53839512e-05,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call",
+    "ρηχό pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 139.6,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-15T17:48:46Z",
+   "exit_market": 3.686e-05,
+   "pnl": 12.117,
+   "pnl_pct": 121.17,
+   "reason": "TP +100%",
+   "hold_min": 0.2
   }
  ],
  "wallets": {
