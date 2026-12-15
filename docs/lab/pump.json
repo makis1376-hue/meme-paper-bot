@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615085.8643158796,
+ "balance": 615085.4763237927,
  "positions": [
-  {
-   "id": 2584,
-   "kind": "call",
-   "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-   "name": "MoonBoy",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0002980886819,
-   "entry": 0.00031001222917600004,
-   "notional": 10.0,
-   "entry_time": "2026-12-15T08:18:16Z",
-   "entry_ts": 1797322696,
-   "pool": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "3Sq1zRPdidZFiE6dPdWPB5L4887eRF6KzGXfyoKXxSoo": 971.85,
-    "DUZsmnPbRBmhV2LFEz1A9CXdB7hWc5hsYESufgv7born": 587.72,
-    "5TQ2YMyZKDfQX479Mx9hQRGp2QwQGH8RwW5o2ZFq4Nar": 543.55,
-    "52LDDwLkGWxriAJE8HefzfASKA7Lu94CSbhUCMYf29yF": 143.63,
-    "DPqtN6pjnR34QEGPe6J3cuNYy9ye277wKmpXeKPRT6Y": 70.31
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 7.0,
-   "low_pct": -11.2,
-   "value": -0.165,
-   "missing": 0,
-   "last_pct": 6.55
-  },
   {
    "id": 2590,
    "kind": "call",
@@ -81,9 +52,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 43.9,
    "low_pct": -12.6,
-   "value": -1.4097,
+   "value": -1.6877,
    "missing": 0,
-   "last_pct": -6.94
+   "last_pct": -9.95
   }
  ],
  "closed": [
@@ -18139,6 +18110,29 @@
    "pnl_pct": 5.16,
    "reason": "χρόνος",
    "hold_min": 360.3
+  },
+  {
+   "id": 2584,
+   "kind": "call",
+   "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+   "name": "MoonBoy",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-15T08:18:16Z",
+   "entry_market": 0.0002980886819,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 7.0,
+   "low_pct": -11.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-15T14:19:07Z",
+   "exit_market": 0.0003104,
+   "pnl": -0.388,
+   "pnl_pct": -3.88,
+   "reason": "χρόνος",
+   "hold_min": 360.9
   }
  ],
  "seen": {},
@@ -18148,7 +18142,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 23912,
+  "scans": 23914,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -18156,14 +18150,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-12T01:07:36Z",
-   532823.7248
-  ],
-  [
-   "2026-12-12T01:08:33Z",
-   532824.3179
-  ],
   [
    "2026-12-12T01:09:38Z",
    532824.8378
@@ -38155,13 +38141,17 @@
   [
    "2026-12-15T14:17:50Z",
    615081.7449
+  ],
+  [
+   "2026-12-15T14:19:07Z",
+   615081.7679
+  ],
+  [
+   "2026-12-15T14:20:29Z",
+   615081.2439
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-13T21:23:03Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα AI [SpyDefiLive] — ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-13T21:31:16Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα snowball [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -39357,9 +39347,13 @@
   {
    "t": "2026-12-15T14:05:38Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BITCAT [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-15T14:19:07Z",
+   "msg": "ΚΛΕΙΣΙΜΟ MoonBoy — χρόνος — -0.39$ (κορυφή +7%)"
   }
  ],
- "last_run": "2026-12-15T14:17:50Z",
+ "last_run": "2026-12-15T14:20:29Z",
  "next_id": 2606,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -39780,10 +39774,10 @@
   "AbRGssUuyjuj1AUCQsyYwzroTRrfDd9iExHwNix3ETCH": 1797343039,
   "EDugVbw5S5JHrWYcHVMBztmLdAJ2G2NcW3RhhNKAETCH": 1797343538
  },
- "last_dump_check": 1797344262,
+ "last_dump_check": 1797344429,
  "shield": {
-  "taken": 797,
-  "taken_pnl": 614985.4544,
+  "taken": 798,
+  "taken_pnl": 614985.0664,
   "blocked": 1804,
   "blocked_pnl": 4306.1124,
   "cluster_n": 6,
