@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615085.4763237927,
+ "balance": 615087.4121312059,
  "positions": [
   {
    "id": 2590,
@@ -52,38 +52,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 43.9,
    "low_pct": -18.1,
-   "value": 0.2264,
+   "value": 0.2444,
    "missing": 0,
-   "last_pct": 10.79
-  },
-  {
-   "id": 2606,
-   "kind": "call",
-   "mint": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
-   "name": "ORIGAMI",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.259745316e-05,
-   "entry": 3.3901351286400006e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-15T14:35:48Z",
-   "entry_ts": 1797345348,
-   "pool": "8aivTpa8eJwoNM4TQCbeNmSuLSbhRFX3eCVCnvQt2uGc",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 666.94,
-    "Ddr4WBGFXg5gFJ3u6ZJdEGgoEBJEBZT45xpBm89VuLg9": 219.09,
-    "nnnBBfAqeTnJgxMjNgUGquNFSYnw5CbcpemU89tznUj": 125.37,
-    "G8Rg4ng4K9JsdWDZrx3vC3o2o5Xv2KNJgjBMVn5UES52": 109.96,
-    "743sASu9a8soWrEB9ruAjy7g1g5gpJuCSxKiLpVEyxoB": 109.55
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 15.2,
-   "low_pct": 0.0,
-   "value": 0.6304,
-   "missing": 0,
-   "last_pct": 15.16
+   "last_pct": 10.98
   }
  ],
  "closed": [
@@ -18162,6 +18133,29 @@
    "pnl_pct": -3.88,
    "reason": "χρόνος",
    "hold_min": 360.9
+  },
+  {
+   "id": 2606,
+   "kind": "call",
+   "mint": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
+   "name": "ORIGAMI",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-15T14:35:48Z",
+   "entry_market": 3.259745316e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 29.3,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-15T14:37:59Z",
+   "exit_market": 4.215e-05,
+   "pnl": 1.9358,
+   "pnl_pct": 19.36,
+   "reason": "dump: οι insiders πούλησαν 51%",
+   "hold_min": 2.2
   }
  ],
  "seen": {},
@@ -18171,7 +18165,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 23930,
+  "scans": 23932,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -18179,14 +18173,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-12T01:25:55Z",
-   532829.4502
-  ],
-  [
-   "2026-12-12T01:26:19Z",
-   532829.4502
-  ],
   [
    "2026-12-12T01:27:36Z",
    532827.5034
@@ -38178,13 +38164,17 @@
   [
    "2026-12-15T14:36:09Z",
    615083.8487
+  ],
+  [
+   "2026-12-15T14:37:59Z",
+   615085.3341
+  ],
+  [
+   "2026-12-15T14:38:09Z",
+   615085.1721
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-13T21:37:06Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CHESHIRE [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-13T21:39:33Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα COCOON [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -39380,9 +39370,13 @@
   {
    "t": "2026-12-15T14:35:48Z",
    "msg": "ΑΓΟΡΑ ORIGAMI [SpyDefiLive] — call @ 3.25975e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-15T14:37:59Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ORIGAMI — dump: οι insiders πούλησαν 51% — +1.94$ (κορυφή +29%)"
   }
  ],
- "last_run": "2026-12-15T14:36:09Z",
+ "last_run": "2026-12-15T14:38:09Z",
  "next_id": 2607,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -39804,10 +39798,10 @@
   "EDugVbw5S5JHrWYcHVMBztmLdAJ2G2NcW3RhhNKAETCH": 1797343538,
   "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump": 1797345348
  },
- "last_dump_check": 1797345348,
+ "last_dump_check": 1797345479,
  "shield": {
-  "taken": 798,
-  "taken_pnl": 614985.0664,
+  "taken": 799,
+  "taken_pnl": 614987.0022,
   "blocked": 1804,
   "blocked_pnl": 4306.1124,
   "cluster_n": 6,
