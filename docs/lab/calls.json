@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 653563.0021696987,
+ "balance": 653560.2512964959,
  "positions": [
   {
    "id": 1506,
@@ -57,9 +57,9 @@
    "entry_liq": 31618,
    "peak_pct": 11.3,
    "low_pct": -2.5,
-   "value": -0.1234,
+   "value": -0.1465,
    "missing": 0,
-   "last_pct": 7.0
+   "last_pct": 6.75
   },
   {
    "id": 1534,
@@ -76,9 +76,9 @@
    "entry_liq": 193100,
    "peak_pct": 7.1,
    "low_pct": -28.3,
-   "value": -2.1789,
+   "value": -2.1947,
    "missing": 0,
-   "last_pct": -15.27
+   "last_pct": -15.44
   },
   {
    "id": 1548,
@@ -95,28 +95,9 @@
    "entry_liq": 52120,
    "peak_pct": 28.3,
    "low_pct": -31.4,
-   "value": 0.4482,
+   "value": 0.4168,
    "missing": 0,
-   "last_pct": 13.19
-  },
-  {
-   "id": 1550,
-   "mint": "5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump",
-   "name": "MM",
-   "channel": "SpyDefiLive",
-   "msg": 50462,
-   "entry_market": 9.47e-05,
-   "entry": 9.8488e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-15T21:39:16Z",
-   "entry_ts": 1797370756,
-   "delay_min": 2.0,
-   "entry_liq": 18592,
-   "peak_pct": 69.5,
-   "low_pct": -7.0,
-   "value": 5.6445,
-   "missing": 0,
-   "last_pct": 69.48
+   "last_pct": 12.85
   },
   {
    "id": 1556,
@@ -133,9 +114,9 @@
    "entry_liq": 8461,
    "peak_pct": 93.9,
    "low_pct": 0.0,
-   "value": 3.8993,
+   "value": 1.7185,
    "missing": 0,
-   "last_pct": 50.58
+   "last_pct": 26.95
   }
  ],
  "closed": [
@@ -28056,6 +28037,24 @@
    "peak_pct": 16.6,
    "low_pct": -40.4,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1550,
+   "name": "MM",
+   "mint": "5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump",
+   "channel": "SpyDefiLive",
+   "msg": 50462,
+   "entry_time": "2026-12-15T21:39:16Z",
+   "exit_time": "2026-12-15T23:15:12Z",
+   "delay_min": 2.0,
+   "entry_market": 9.47e-05,
+   "exit_market": 7.437e-05,
+   "hold_min": 95.9,
+   "pnl": -2.7509,
+   "pnl_pct": -27.51,
+   "peak_pct": 69.5,
+   "low_pct": -21.5,
+   "reason": "κλείδωμα κέρδους (κορυφή +70%)"
   }
  ],
  "seen": {},
@@ -28065,19 +28064,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 24320,
+  "scans": 24322,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-12T08:04:39Z",
-   513599.4125
-  ],
-  [
-   "2026-12-12T08:06:12Z",
-   513598.1913
-  ],
   [
    "2026-12-12T08:07:29Z",
    513599.2073
@@ -48069,13 +48060,17 @@
   [
    "2026-12-15T23:13:43Z",
    653567.2482
+  ],
+  [
+   "2026-12-15T23:15:12Z",
+   653556.3335
+  ],
+  [
+   "2026-12-15T23:15:15Z",
+   653556.6017
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-14T04:25:52Z",
-   "msg": "ΑΓΟΡΑ Thingy-Bob — call από GemsmineEth (πριν 0′) @ 3.528e-05, ρευστ. 11,130$"
-  },
   {
    "t": "2026-12-14T04:30:32Z",
    "msg": "ΑΓΟΡΑ BTC — call από SpyDefiLive (πριν 2′) @ 7.728e-06, ρευστ. 5,883$"
@@ -49271,9 +49266,13 @@
   {
    "t": "2026-12-15T23:09:19Z",
    "msg": "ΚΛΕΙΣΙΜΟ ∅ [SpyDefiLive] — SL -40% — -4.50$ (κορυφή +17%)"
+  },
+  {
+   "t": "2026-12-15T23:15:12Z",
+   "msg": "ΚΛΕΙΣΙΜΟ MM [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +70%) — -2.75$ (κορυφή +70%)"
   }
  ],
- "last_run": "2026-12-15T23:13:43Z",
+ "last_run": "2026-12-15T23:15:15Z",
  "next_id": 1559,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -49312,8 +49311,8 @@
    "last_id": 50485,
    "posts": 5175,
    "calls": 4246,
-   "pnl": 513413.3856,
-   "trades": 1214,
+   "pnl": 513410.6347,
+   "trades": 1215,
    "wins": 289,
    "dupes": 1148
   },
