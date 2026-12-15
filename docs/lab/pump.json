@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 615093.3817338595,
+ "balance": 615093.1273867725,
  "positions": [
-  {
-   "id": 2557,
-   "kind": "call",
-   "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-   "name": "ZOGE",
-   "channel": "Doraemon_Call",
-   "entry_market": 0.001239842731,
-   "entry": 0.00128943644024,
-   "notional": 10.0,
-   "entry_time": "2026-12-15T02:08:29Z",
-   "entry_ts": 1797300509,
-   "pool": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "DsKSU37CpeRZ6gkG6z8nkqZ4xiG7LnMqwB6e2fcajNLY": 1335.98,
-    "9jBtJFcsM52L5uwwWcUf996xrZGuBKDBA8CAwKPF8rwF": 298.64,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 148.62,
-    "8MXK5WMU5ASW8UnL1wTUDWFwyNXx8gf2b58vQUXGcvDX": 94.38,
-    "6qUyVLPEngdkbzn97BCG1ZjcQdM6x5wLajhtd1cK7cY9": 49.71
-   },
-   "cluster_pct": 22.93,
-   "peak_pct": 11.6,
-   "low_pct": -20.9,
-   "value": -0.2692,
-   "missing": 0,
-   "last_pct": 5.42
-  },
   {
    "id": 2579,
    "kind": "call",
@@ -113,10 +84,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
-   "low_pct": -0.8,
-   "value": -0.8431,
+   "low_pct": -5.9,
+   "value": -1.3126,
    "missing": 0,
-   "last_pct": -0.8
+   "last_pct": -5.89
   }
  ],
  "closed": [
@@ -18036,6 +18007,29 @@
    "pnl_pct": -48.24,
    "reason": "SL -40%",
    "hold_min": 264.1
+  },
+  {
+   "id": 2557,
+   "kind": "call",
+   "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+   "name": "ZOGE",
+   "channel": "Doraemon_Call",
+   "entry_time": "2026-12-15T02:08:29Z",
+   "entry_market": 0.001239842731,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 22.93,
+   "peak_pct": 11.6,
+   "low_pct": -20.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-15T08:08:33Z",
+   "exit_market": 0.001309,
+   "pnl": -0.2543,
+   "pnl_pct": -2.54,
+   "reason": "χρόνος",
+   "hold_min": 360.1
   }
  ],
  "seen": {},
@@ -18045,7 +18039,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 23545,
+  "scans": 23547,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -18053,14 +18047,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-11T18:45:39Z",
-   532864.8643
-  ],
-  [
-   "2026-12-11T18:46:20Z",
-   532865.4434
-  ],
   [
    "2026-12-11T18:48:00Z",
    532864.7112
@@ -38052,13 +38038,17 @@
   [
    "2026-12-15T08:06:33Z",
    615090.8172
+  ],
+  [
+   "2026-12-15T08:08:19Z",
+   615090.3626
+  ],
+  [
+   "2026-12-15T08:08:33Z",
+   615090.3626
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-13T17:31:50Z",
-   "msg": "ΑΓΟΡΑ ETCHY [SpyDefiLive] — call @ 0.00456387 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
-  },
   {
    "t": "2026-12-13T17:38:06Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BEATCAT [SpyDefiLive] — φούσκωσε ήδη πριν το call, λίγα πορτοφόλια μάζεψαν πριν το call"
@@ -39254,9 +39244,13 @@
   {
    "t": "2026-12-15T08:03:57Z",
    "msg": "ΑΓΟΡΑ RUNE [GemsmineEth] — call @ 5.81956e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
+  },
+  {
+   "t": "2026-12-15T08:08:33Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ZOGE — χρόνος — -0.25$ (κορυφή +12%)"
   }
  ],
- "last_run": "2026-12-15T08:06:33Z",
+ "last_run": "2026-12-15T08:08:33Z",
  "next_id": 2584,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -39682,10 +39676,10 @@
   "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": 1797317034,
   "CgecLBTKUMeh76wVScwhEazuB9FDx8Tz8wVZNfVRpump": 1797317654
  },
- "last_dump_check": 1797321974,
+ "last_dump_check": 1797322099,
  "shield": {
-  "taken": 791,
-  "taken_pnl": 614992.9718,
+  "taken": 792,
+  "taken_pnl": 614992.7175,
   "blocked": 1787,
   "blocked_pnl": 4368.0316,
   "cluster_n": 6,
