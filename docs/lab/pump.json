@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843273.2873452883,
+ "balance": 1843276.545920045,
  "positions": [
   {
    "id": 2779,
@@ -56,9 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 4.4,
    "low_pct": -17.0,
-   "value": -0.9556,
+   "value": -1.2441,
    "missing": 0,
-   "last_pct": -2.02
+   "last_pct": -5.14
   },
   {
    "id": 2825,
@@ -83,36 +83,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 12.8,
    "low_pct": -3.6,
-   "value": -1.1061,
+   "value": -0.0731,
    "missing": 0,
-   "last_pct": -3.65
-  },
-  {
-   "id": 2827,
-   "kind": "call",
-   "mint": "9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump",
-   "name": "NEURON",
-   "channel": "SpyDefiLive",
-   "entry_market": 7.811490501e-05,
-   "entry": 8.12395012104e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T20:11:28Z",
-   "entry_ts": 1797451888,
-   "pool": "FENhrNDU25yzdGqBJMSkXoHniShyvsuXJ4xuCv9NGGUn",
-   "flags": [],
-   "insiders": {
-    "3CEXe7ZGZ7RKPi6ZhK13nRK2XfqmHWcwdKahugPxRXAF": 849.76,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 802.32,
-    "sssssVx7D5Rdpxc5sG9dScUpRpa7jvZfGVkGiQZWwFk": 372.07,
-    "EP5JD7VhCV7ddYA6XFyNa6MLtjb2odeg6RCY8vgZfB7g": 369.19,
-    "9Ps7owLEZH2b8xMAzrru12V2xZHJnkWou8kjLs62tWRt": 369.1
-   },
-   "cluster_pct": 10.65,
-   "peak_pct": 50.5,
-   "low_pct": 0.0,
-   "value": 3.554,
-   "missing": 0,
-   "last_pct": 46.83
+   "last_pct": 7.54
   },
   {
    "id": 2830,
@@ -139,9 +112,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.8,
    "low_pct": -4.9,
-   "value": -0.9827,
+   "value": -0.7567,
    "missing": 0,
-   "last_pct": -2.31
+   "last_pct": 0.14
   }
  ],
  "closed": [
@@ -19551,6 +19524,27 @@
    "pnl_pct": -98.5,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 2827,
+   "kind": "call",
+   "mint": "9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump",
+   "name": "NEURON",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-16T20:11:28Z",
+   "entry_market": 7.811490501e-05,
+   "flags": [],
+   "cluster_pct": 10.65,
+   "peak_pct": 50.5,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-16T20:23:35Z",
+   "exit_market": 0.0001122,
+   "pnl": 3.2586,
+   "pnl_pct": 32.59,
+   "reason": "dump: οι insiders πούλησαν 59%",
+   "hold_min": 12.1
   }
  ],
  "seen": {},
@@ -19560,7 +19554,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 25514,
+  "scans": 25516,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 57,
@@ -19568,14 +19562,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-13T04:13:31Z",
-   532766.6441
-  ],
-  [
-   "2026-12-13T04:13:46Z",
-   532766.6441
-  ],
   [
    "2026-12-13T04:15:32Z",
    532767.3626
@@ -39567,13 +39553,17 @@
   [
    "2026-12-16T20:22:32Z",
    1843276.6239
+  ],
+  [
+   "2026-12-16T20:23:35Z",
+   1843277.0322
+  ],
+  [
+   "2026-12-16T20:24:31Z",
+   1843277.299
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T11:27:47Z",
-   "msg": "ΑΓΟΡΑ MSANTA [SpyDefiLive] — call @ 6.93502e-06 · σημάδια: ρηχό pool"
-  },
   {
    "t": "2026-12-15T11:27:47Z",
    "msg": "ΚΛΕΙΣΙΜΟ MSANTA — rug (έφυγε η ρευστότητα) — -5.29$ (κορυφή +2%)"
@@ -40769,9 +40759,13 @@
   {
    "t": "2026-12-16T20:14:22Z",
    "msg": "ΑΓΟΡΑ MEMEVIRUS [SpyDefiLive] — call @ 9.80167e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
+  },
+  {
+   "t": "2026-12-16T20:23:35Z",
+   "msg": "ΚΛΕΙΣΙΜΟ NEURON — dump: οι insiders πούλησαν 59% — +3.26$ (κορυφή +50%)"
   }
  ],
- "last_run": "2026-12-16T20:22:32Z",
+ "last_run": "2026-12-16T20:24:31Z",
  "next_id": 2831,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -40864,9 +40858,9 @@
    "cluster_pct": 30.09,
    "peak_pct": 30.6,
    "low_pct": -19.3,
-   "value": -1.9597,
+   "value": -1.8297,
    "missing": 0,
-   "last_pct": -12.9
+   "last_pct": -11.49
   },
   {
    "id": 2814,
@@ -40894,9 +40888,9 @@
    "cluster_pct": null,
    "peak_pct": 37.7,
    "low_pct": 0.0,
-   "value": 1.8163,
+   "value": 0.7407,
    "missing": 0,
-   "last_pct": 28.01
+   "last_pct": 16.36
   },
   {
    "id": 2826,
@@ -40922,11 +40916,11 @@
     "3RVJL3qqVNZMsnzbk4H88LobQCzHBgHRmSAwi3peQozt": 148.39
    },
    "cluster_pct": null,
-   "peak_pct": 21.8,
+   "peak_pct": 22.6,
    "low_pct": -3.4,
-   "value": -0.5589,
+   "value": 1.3135,
    "missing": 0,
-   "last_pct": 2.28
+   "last_pct": 22.56
   },
   {
    "id": 2828,
@@ -40952,11 +40946,11 @@
     "HRV512AYkkxhHpcERBN2x8Xf2mGksPFavwfAr22XSrGb": 158.29
    },
    "cluster_pct": null,
-   "peak_pct": 65.6,
+   "peak_pct": 66.6,
    "low_pct": 0.0,
-   "value": 4.8992,
+   "value": 3.9581,
    "missing": 0,
-   "last_pct": 61.41
+   "last_pct": 51.21
   }
  ],
  "events": [
@@ -41432,10 +41426,10 @@
   "Ad8k9UfJ2Rujr7tWe7vAgWkvD6iedgZWfzvXc8kMpump": 1797452062,
   "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump": 1797452062
  },
- "last_dump_check": 1797452453,
+ "last_dump_check": 1797452615,
  "shield": {
-  "taken": 857,
-  "taken_pnl": 1843172.878,
+  "taken": 858,
+  "taken_pnl": 1843176.1366,
   "blocked": 1961,
   "blocked_pnl": 4314.9722,
   "cluster_n": 6,
