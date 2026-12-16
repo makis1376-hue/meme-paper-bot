@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843306.9738565555,
+ "balance": 1843302.380762119,
  "positions": [
   {
    "id": 2725,
@@ -57,35 +57,6 @@
    "value": -2.0391,
    "missing": 0,
    "last_pct": -13.76
-  },
-  {
-   "id": 2735,
-   "kind": "call",
-   "mint": "8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump",
-   "name": "YAPP",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.142989267e-05,
-   "entry": 3.26870883768e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T07:20:00Z",
-   "entry_ts": 1797405600,
-   "pool": "7tmitLC2EiXZh25Zyh1Q3Wtbuj6oKCZcdmcaxbMDkMQ3",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 953.0,
-    "9KtmKneJQ17uZ2YCut41wdnvBzKpBxHXewsmVGSPWAmW": 818.8,
-    "BZLyLe4mfhvvhWGvZKSikT4b3kBMvKAnnFDV2SgUZkS5": 296.15,
-    "74jZ92nAVmeEuG6MMoS4Xxgd1cpQkgFD4vS9aGni4hZc": 124.26,
-    "3m2afvcT4cxMEZc7GdwJLqB29R9PAnmyAixshZwnrp84": 119.94
-   },
-   "cluster_pct": 6.18,
-   "peak_pct": 1.7,
-   "low_pct": -28.3,
-   "value": -3.386,
-   "missing": 0,
-   "last_pct": -28.35
   }
  ],
  "closed": [
@@ -18976,6 +18947,29 @@
    "pnl_pct": -93.71,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 2735,
+   "kind": "call",
+   "mint": "8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump",
+   "name": "YAPP",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-16T07:20:00Z",
+   "entry_market": 3.142989267e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 6.18,
+   "peak_pct": 1.7,
+   "low_pct": -41.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-16T07:24:58Z",
+   "exit_market": 1.841e-05,
+   "pnl": -4.5931,
+   "pnl_pct": -45.93,
+   "reason": "SL -40%",
+   "hold_min": 5.0
   }
  ],
  "seen": {},
@@ -18985,7 +18979,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 24774,
+  "scans": 24776,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -18993,14 +18987,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-12T15:42:22Z",
-   532803.0909
-  ],
-  [
-   "2026-12-12T15:43:29Z",
-   532803.042
-  ],
   [
    "2026-12-12T15:44:22Z",
    532802.5614
@@ -38992,13 +38978,17 @@
   [
    "2026-12-16T07:22:56Z",
    1843300.6586
+  ],
+  [
+   "2026-12-16T07:24:02Z",
+   1843300.127
+  ],
+  [
+   "2026-12-16T07:24:58Z",
+   1843299.4515
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-14T17:40:02Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα LEECH [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-14T17:48:03Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BitBalls [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -40194,9 +40184,13 @@
   {
    "t": "2026-12-16T07:20:00Z",
    "msg": "ΑΓΟΡΑ YAPP [SpyDefiLive] — call @ 3.14299e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-16T07:24:58Z",
+   "msg": "ΚΛΕΙΣΙΜΟ YAPP — SL -40% — -4.59$ (κορυφή +2%)"
   }
  ],
- "last_run": "2026-12-16T07:22:56Z",
+ "last_run": "2026-12-16T07:24:58Z",
  "next_id": 2736,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -40227,9 +40221,9 @@
    "cluster_pct": null,
    "peak_pct": 0.6,
    "low_pct": -4.7,
-   "value": -0.9666,
+   "value": -0.9306,
    "missing": 0,
-   "last_pct": -2.14
+   "last_pct": -1.75
   }
  ],
  "events": [
@@ -40664,10 +40658,10 @@
   "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8": 1797404770,
   "8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump": 1797405600
  },
- "last_dump_check": 1797405720,
+ "last_dump_check": 1797405842,
  "shield": {
-  "taken": 834,
-  "taken_pnl": 1843206.5643,
+  "taken": 835,
+  "taken_pnl": 1843201.9712,
   "blocked": 1896,
   "blocked_pnl": 4191.847,
   "cluster_n": 6,
