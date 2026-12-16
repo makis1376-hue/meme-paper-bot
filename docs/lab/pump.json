@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843321.8036985605,
+ "balance": 1843318.7258744838,
  "positions": [
   {
    "id": 2690,
@@ -32,33 +32,6 @@
    "value": 1.1104,
    "missing": 0,
    "last_pct": 20.36
-  },
-  {
-   "id": 2722,
-   "kind": "call",
-   "mint": "AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump",
-   "name": "MIMI",
-   "channel": "GemsmineEth",
-   "entry_market": 4.275223063e-05,
-   "entry": 4.4462319855200007e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T04:34:39Z",
-   "entry_ts": 1797395679,
-   "pool": "6KCyMUGCQjXZkSjN4zPrQdeo7eV1yD1zYKw4Yq9tzxHk",
-   "flags": [],
-   "insiders": {
-    "A2B3iy6JiLKdyHB38D9YT8FrtyxhpmC4CjuAgYBN92SA": 91.69,
-    "CFMo27uCrPxx7voJF5PBRzzCCnVP8oDvBgvgVLrM56v": 75.03,
-    "C5Y844DMVgrux9jGHfiHPaVzrKLKMuywshpLNo2hSXmD": 70.28,
-    "EowfZLGtELUiiCC7WLq1pCb4PxwjhMLAohe5KJpBtx3X": 67.57,
-    "3vgNsQhDRDnUN3qj83bDFbgM28kaVGRTVkgKtzpZB4nb": 64.84
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 49.5,
-   "low_pct": 0.0,
-   "value": 3.799,
-   "missing": 0,
-   "last_pct": 49.49
   }
  ],
  "closed": [
@@ -18815,6 +18788,27 @@
    "pnl_pct": -12.4,
    "reason": "dump: οι insiders πούλησαν 51%",
    "hold_min": 161.0
+  },
+  {
+   "id": 2722,
+   "kind": "call",
+   "mint": "AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump",
+   "name": "MIMI",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-16T04:34:39Z",
+   "entry_market": 4.275223063e-05,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 56.3,
+   "low_pct": -25.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-16T04:37:56Z",
+   "exit_market": 3.206e-05,
+   "pnl": -3.0778,
+   "pnl_pct": -30.78,
+   "reason": "κλείδωμα κέρδους (κορυφή +56%)",
+   "hold_min": 3.3
   }
  ],
  "seen": {},
@@ -18824,7 +18818,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 24630,
+  "scans": 24632,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -18832,14 +18826,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-12T13:17:08Z",
-   532804.6649
-  ],
-  [
-   "2026-12-12T13:19:07Z",
-   532804.6649
-  ],
   [
    "2026-12-12T13:19:30Z",
    532804.6649
@@ -38831,13 +38817,17 @@
   [
    "2026-12-16T04:35:41Z",
    1843326.7131
+  ],
+  [
+   "2026-12-16T04:36:23Z",
+   1843327.3414
+  ],
+  [
+   "2026-12-16T04:37:56Z",
+   1843319.8363
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-14T16:19:11Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα STRAT [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-14T16:21:51Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα NOVA [GemsmineEth] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -40033,9 +40023,13 @@
   {
    "t": "2026-12-16T04:34:39Z",
    "msg": "ΑΓΟΡΑ MIMI [GemsmineEth] — call @ 4.27522e-05 · καθαρό"
+  },
+  {
+   "t": "2026-12-16T04:37:56Z",
+   "msg": "ΚΛΕΙΣΙΜΟ MIMI — κλείδωμα κέρδους (κορυφή +56%) — -3.08$ (κορυφή +56%)"
   }
  ],
- "last_run": "2026-12-16T04:35:41Z",
+ "last_run": "2026-12-16T04:37:56Z",
  "next_id": 2723,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -40095,9 +40089,9 @@
    "cluster_pct": null,
    "peak_pct": 41.0,
    "low_pct": -10.1,
-   "value": 1.361,
+   "value": 0.834,
    "missing": 0,
-   "last_pct": 23.08
+   "last_pct": 17.37
   },
   {
    "id": 2721,
@@ -40125,9 +40119,9 @@
    "cluster_pct": null,
    "peak_pct": 0.0,
    "low_pct": -1.9,
-   "value": -0.9469,
+   "value": -0.919,
    "missing": 0,
-   "last_pct": -1.92
+   "last_pct": -1.62
   }
  ],
  "events": [
@@ -40152,7 +40146,6 @@
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797166221,
   "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797237010,
   "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump": 1797384822,
-  "5coqqMnbnHQ8uKo4cEH31EvoGYYzgYVkB7pVhwkzpump": 1797136573,
   "EkWHGxo3xrZKrpxH7xjUnYnoKCrecwHrkWrdzLwXG7UP": 1797137894,
   "A3JwXNBH9zhKP5HM4VJHmfbkw1sHphULzPWpFnZ2pump": 1797138091,
   "EG8SmsqosX3Lbz75NpNouwtyzH9YubgFEUFy9e7Mpump": 1797138867,
@@ -40566,10 +40559,10 @@
   "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1797394959,
   "AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump": 1797395679
  },
- "last_dump_check": 1797395679,
+ "last_dump_check": 1797395876,
  "shield": {
-  "taken": 828,
-  "taken_pnl": 1843221.394,
+  "taken": 829,
+  "taken_pnl": 1843218.3162,
   "blocked": 1888,
   "blocked_pnl": 4221.452,
   "cluster_n": 6,
