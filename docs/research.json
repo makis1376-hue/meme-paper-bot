@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-16T19:14:05Z",
+ "updated": "2026-12-16T19:17:06Z",
  "now": {
-  "topic": "Πτωτική αγορά crypto: BTC MAX(10) νύχτας και short-term reversal",
-  "detail": "Δοκιμή ιδεών για BTC<SMA100: Quantpedia MAX/νύχτα Δευτ–Τετ, ουδέτερο long/short reversal σε 12 coins, και μετρητά+funding ως μέτρο σύγκρισης."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 ιδέες για πτωτική αγορά ΑΠΕΤΥΧΑΝ: short με υψηλό funding (ασταθές), pairs z-score 4h (IS PF<0,8), μετρητά+funding (~3%/έτος, πήχης). Κανένας νέος agent."
  },
- "next": "Αύριο: πτωτική αγορά crypto — BTC MAX(10) νύχτας Δευτ–Τετ (Quantpedia) σε πτωτική φάση, και short-term reversal μικρών coins (Finance Research Letters 2021) ως ουδέτερο long/short· αποτίμηση «μετρητά + funding».",
+ "next": "Αύριο: intraday time-series momentum στο BTC (1η ώρα → τελευταία ώρα ημέρας ΗΠΑ, Wen et al. 2022) με long ΚΑΙ short ώστε να δουλεύει σε πτώση· και επανέλεγχος ΟΡΙΑΚΗΣ «short αποτυχημένου rebound» με φίλτρο βάθους πτώσης στα 12 coins.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "bear_short_crowded_funding",
+   "date": "2026-12-16",
+   "name": "Πτωτική αγορά: short σε coin με «γεμάτα long» (funding στο πάνω 10–20% των 180 ημερών) όταν BTC<SMA100 και coin<SMA50",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Ιδέα από βιβλιογραφία funding/positioning (Coinbase Institutional, perpetual futures)· δική μας παραλλαγή",
+   "file": "",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.2,
+    "trades": 289,
+    "max_dd_pct": -17.8,
+    "cagr_pct": 4.8
+   },
+   "note": "11 coins Binance 1h, είσοδος 1h μετά την εκκαθάριση funding, κράτημα 8/24/48h, stop 0/2,5×ATR, κόστος 0,065%/πλευρά + funding. Με απαίτηση funding>0,01% (βάση Binance) μόνο 1–3 trades IS: στις πτώσεις το funding σπάνια ξεπερνά τη βάση. Με σχετικό κατώφλι: IS 2021–24 PF 0,70–1,28 (διάμεσος ~0,95), OOS εξαρτάται πλήρως από το κράτημα (24h: 1,20–1,54· 48h: 0,55–1,02· 8h: ~1,05). Ασταθές σε γειτονικές παραμέτρους, CAGR 1–8%. Σε ανοδική αγορά (BTC>SMA100) PF 1,0–1,57 με λίγα trades."
+  },
+  {
+   "id": "pairs_zscore_4h_neutral",
+   "date": "2026-12-16",
+   "name": "Ουδέτερη αγορά: mean reversion ζευγών (z-score log λόγου τιμών, 4h) σε 12 ζεύγη (ETH/BTC, SOL/ETH, LTC/BTC κ.ά.)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Κλασικό pairs trading (Gatev–Goetzmann–Rouwenhorst)· arXiv 2405.15461 (market-neutral crypto)",
+   "file": "",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.0,
+    "trades": 948,
+    "max_dd_pct": -12.6,
+    "cagr_pct": 3.3
+   },
+   "note": "24 ρυθμίσεις: παράθυρο 30/60/120 κεριά 4h, είσοδος |z|>2/2,5, έξοδος z=0 ή 12/30 κεριά, stop |z|>4 ή όχι· δύο σκέλη, κόστος 0,26% ανά γύρο + funding. IS 2021–24 PF 0,63–0,79 σε ΟΛΕΣ (DD −29% έως −64%). OOS 0,86–1,03. Μόνο στις πτωτικές περιόδους OOS PF 1,1–1,3, αλλά στις πτωτικές IS 0,76–1,01 → τυχαίο. Τα κόστη δύο σκελών τρώνε όλο το περιθώριο."
+  },
+  {
+   "id": "bear_cash_and_carry",
+   "date": "2026-12-16",
+   "name": "Πτωτική αγορά: μετρητά + funding (long spot / short perp) όταν BTC<SMA100 — πήχης σύγκρισης",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Coinbase Institutional: systematic perpetual futures strategy (cash-and-carry)",
+   "file": "",
+   "oos": {
+    "period": "2025-01 – 2026-10 (πτωτικές μέρες)",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": null,
+    "cagr_pct": 3.35
+   },
+   "note": "Ακαθάριστη απόδοση funding σε πτωτικές μέρες: BTC 3,8%/έτος (2022: 3,8%, 2026: 2,6%), ETH 2,6% (2022: 0,5%), με 21–25% των ημερών αρνητικό funding. Σε ανοδικές μέρες 16–19%/έτος. Μετά από κόστη εισόδου/εξόδου (~0,26%) κάτω από το επιτόκιο αγοράς χρήματος. Συμπέρασμα: σε πτωτική φάση τα σκέτα μετρητά (ή το HLP vault που ήδη τρέχει) είναι ο ρεαλιστικός πήχης· κάθε short στρατηγική πρέπει να τον ξεπερνά."
+  },
   {
    "id": "x_qqq_ibs5d",
    "date": "2026-12-15",
