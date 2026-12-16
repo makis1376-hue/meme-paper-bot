@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843278.4198695924,
+ "balance": 1843273.8689079075,
  "positions": [
   {
    "id": 2809,
@@ -29,36 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 4.4,
    "low_pct": -17.0,
-   "value": -0.7592,
+   "value": -0.9275,
    "missing": 0,
-   "last_pct": 0.11
-  },
-  {
-   "id": 2825,
-   "kind": "call",
-   "mint": "Doq1AFjvCAGMTUq448vebxQWktDmhrqSooawqZmipump",
-   "name": "ESLint",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.735309788e-05,
-   "entry": 3.8847221795200007e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T20:03:45Z",
-   "entry_ts": 1797451425,
-   "pool": "4MCS5EsnMsgKBA8XGocPM7637bzXiZiADpjoD2G4NJk1",
-   "flags": [],
-   "insiders": {
-    "G3gZWqrYkNmYFKYCyfRCNtGuxdyuE2wiYKkZpiZn4WSS": 527.2,
-    "5PCHYNUJgUSSyX5G6jKgL8hC73Edo2cbGY51vqGcrxKG": 315.08,
-    "9eZnCmcHSx4MN6o4eRjuhvQ542kJYnYyXniY7yVSvQZ1": 295.43,
-    "Dra8fXo9E3Gw4fE94tXuZ68MBXcEpyWnXtYn6ZxY8NYL": 293.97,
-    "GoLoSao449dLwo6YWjhR2A437XXQD5qGyFpWiw5JyRA2": 263.77
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 31.4,
-   "low_pct": -38.6,
-   "value": -4.3335,
-   "missing": 0,
-   "last_pct": -38.61
+   "last_pct": -1.72
   },
   {
    "id": 2839,
@@ -19562,6 +19535,27 @@
    "pnl_pct": -8.24,
    "reason": "dump: οι insiders πούλησαν 55%",
    "hold_min": 31.4
+  },
+  {
+   "id": 2825,
+   "kind": "call",
+   "mint": "Doq1AFjvCAGMTUq448vebxQWktDmhrqSooawqZmipump",
+   "name": "ESLint",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-16T20:03:45Z",
+   "entry_market": 3.735309788e-05,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 31.4,
+   "low_pct": -41.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-16T21:29:59Z",
+   "exit_market": 2.205e-05,
+   "pnl": -4.551,
+   "pnl_pct": -45.51,
+   "reason": "SL -40%",
+   "hold_min": 86.2
   }
  ],
  "seen": {},
@@ -19571,7 +19565,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 25578,
+  "scans": 25580,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 57,
@@ -19579,14 +19573,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-13T05:17:18Z",
-   532754.3945
-  ],
-  [
-   "2026-12-13T05:18:27Z",
-   532753.3348
-  ],
   [
    "2026-12-13T05:19:17Z",
    532754.3168
@@ -39578,13 +39564,17 @@
   [
    "2026-12-16T21:29:01Z",
    1843272.601
+  ],
+  [
+   "2026-12-16T21:29:59Z",
+   1843272.3714
+  ],
+  [
+   "2026-12-16T21:31:00Z",
+   1843272.2152
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T14:35:48Z",
-   "msg": "ΑΓΟΡΑ ORIGAMI [SpyDefiLive] — call @ 3.25975e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-15T14:37:59Z",
    "msg": "ΚΛΕΙΣΙΜΟ ORIGAMI — dump: οι insiders πούλησαν 51% — +1.94$ (κορυφή +29%)"
@@ -40780,9 +40770,13 @@
   {
    "t": "2026-12-16T21:15:26Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SNIBBU [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη"
+  },
+  {
+   "t": "2026-12-16T21:29:59Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ESLint — SL -40% — -4.55$ (κορυφή +31%)"
   }
  ],
- "last_run": "2026-12-16T21:29:01Z",
+ "last_run": "2026-12-16T21:31:00Z",
  "next_id": 2844,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -40875,9 +40869,9 @@
    "cluster_pct": null,
    "peak_pct": 65.8,
    "low_pct": 0.0,
-   "value": 4.1168,
+   "value": 4.2609,
    "missing": 0,
-   "last_pct": 52.93
+   "last_pct": 54.49
   },
   {
    "id": 2834,
@@ -40936,9 +40930,9 @@
    "cluster_pct": null,
    "peak_pct": 2.3,
    "low_pct": -11.8,
-   "value": -1.7014,
+   "value": -1.5399,
    "missing": 0,
-   "last_pct": -10.1
+   "last_pct": -8.35
   }
  ],
  "events": [
@@ -41423,8 +41417,8 @@
  },
  "last_dump_check": 1797456541,
  "shield": {
-  "taken": 860,
-  "taken_pnl": 1843178.0106,
+  "taken": 861,
+  "taken_pnl": 1843173.4596,
   "blocked": 1974,
   "blocked_pnl": 4283.63,
   "cluster_n": 7,
