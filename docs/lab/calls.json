@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 653710.7850281792,
+ "balance": 653705.9406678999,
  "positions": [
   {
    "id": 1597,
@@ -19,9 +19,9 @@
    "entry_liq": 41744,
    "peak_pct": 27.8,
    "low_pct": -29.0,
-   "value": 0.2955,
+   "value": 0.1437,
    "missing": 0,
-   "last_pct": 11.53
+   "last_pct": 9.89
   },
   {
    "id": 1608,
@@ -36,11 +36,11 @@
    "entry_ts": 1797432875,
    "delay_min": 1.2,
    "entry_liq": 10486,
-   "peak_pct": 72.7,
+   "peak_pct": 72.9,
    "low_pct": -12.9,
-   "value": 5.9406,
+   "value": 5.5209,
    "missing": 0,
-   "last_pct": 72.69
+   "last_pct": 68.14
   },
   {
    "id": 1614,
@@ -114,9 +114,9 @@
    "entry_liq": 111013,
    "peak_pct": 5.9,
    "low_pct": -17.0,
-   "value": -1.0655,
+   "value": -1.2353,
    "missing": 0,
-   "last_pct": -3.21
+   "last_pct": -5.05
   },
   {
    "id": 1632,
@@ -152,9 +152,9 @@
    "entry_liq": 35009,
    "peak_pct": 4.4,
    "low_pct": -13.8,
-   "value": -0.9608,
+   "value": -1.0784,
    "missing": 0,
-   "last_pct": -2.07
+   "last_pct": -3.35
   },
   {
    "id": 1636,
@@ -171,28 +171,9 @@
    "entry_liq": 25102,
    "peak_pct": 19.9,
    "low_pct": -29.1,
-   "value": 0.5518,
+   "value": -0.5192,
    "missing": 0,
-   "last_pct": 14.31
-  },
-  {
-   "id": 1638,
-   "mint": "21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump",
-   "name": "REVV",
-   "channel": "SpyDefiLive",
-   "msg": 50787,
-   "entry_market": 8.449e-05,
-   "entry": 8.78696e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T22:21:45Z",
-   "entry_ts": 1797459705,
-   "delay_min": 2.7,
-   "entry_liq": 18034,
-   "peak_pct": 0.0,
-   "low_pct": -29.4,
-   "value": -3.4295,
-   "missing": 0,
-   "last_pct": -28.82
+   "last_pct": 2.71
   }
  ],
  "closed": [
@@ -29499,6 +29480,24 @@
    "peak_pct": 102.5,
    "low_pct": -3.7,
    "reason": "TP +100%"
+  },
+  {
+   "id": 1638,
+   "name": "REVV",
+   "mint": "21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump",
+   "channel": "SpyDefiLive",
+   "msg": 50787,
+   "entry_time": "2026-12-16T22:21:45Z",
+   "exit_time": "2026-12-16T22:26:46Z",
+   "delay_min": 2.7,
+   "entry_market": 8.449e-05,
+   "exit_market": 4.719e-05,
+   "hold_min": 5.0,
+   "pnl": -4.8444,
+   "pnl_pct": -48.44,
+   "peak_pct": 0.0,
+   "low_pct": -44.1,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -29508,19 +29507,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 25632,
+  "scans": 25634,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-13T06:11:19Z",
-   513436.0858
-  ],
-  [
-   "2026-12-13T06:13:03Z",
-   513436.0204
-  ],
   [
    "2026-12-13T06:13:45Z",
    513433.2804
@@ -49512,13 +49503,17 @@
   [
    "2026-12-16T22:26:10Z",
    653701.6002
+  ],
+  [
+   "2026-12-16T22:26:46Z",
+   653699.404
+  ],
+  [
+   "2026-12-16T22:28:08Z",
+   653698.2555
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T02:50:02Z",
-   "msg": "ΚΛΕΙΣΙΜΟ CSC [uranusX100] — TP +100% — +10.28$ (κορυφή +120%)"
-  },
   {
    "t": "2026-12-15T02:54:38Z",
    "msg": "ΑΓΟΡΑ Zpepe — call από SpyDefiLive (πριν 1′) @ 0.000148, ρευστ. 22,752$"
@@ -50714,9 +50709,13 @@
   {
    "t": "2026-12-16T22:21:45Z",
    "msg": "ΑΓΟΡΑ REVV — call από SpyDefiLive (πριν 3′) @ 8.449e-05, ρευστ. 18,034$"
+  },
+  {
+   "t": "2026-12-16T22:26:46Z",
+   "msg": "ΚΛΕΙΣΙΜΟ REVV [SpyDefiLive] — SL -40% — -4.84$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-16T22:26:10Z",
+ "last_run": "2026-12-16T22:28:08Z",
  "next_id": 1639,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -50755,8 +50754,8 @@
    "last_id": 50788,
    "posts": 5478,
    "calls": 4517,
-   "pnl": 513605.2745,
-   "trades": 1276,
+   "pnl": 513600.4301,
+   "trades": 1277,
    "wins": 307,
    "dupes": 1203
   },
