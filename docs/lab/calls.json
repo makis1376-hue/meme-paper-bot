@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 653519.5550361275,
+ "balance": 653514.9617889876,
  "positions": [
   {
    "id": 1518,
@@ -57,9 +57,9 @@
    "entry_liq": 193100,
    "peak_pct": 7.1,
    "low_pct": -32.1,
-   "value": -1.2602,
+   "value": -1.1779,
    "missing": 0,
-   "last_pct": -5.32
+   "last_pct": -4.43
   },
   {
    "id": 1548,
@@ -76,9 +76,9 @@
    "entry_liq": 52120,
    "peak_pct": 28.3,
    "low_pct": -31.4,
-   "value": -0.1456,
+   "value": -0.7827,
    "missing": 0,
-   "last_pct": 6.76
+   "last_pct": -0.15
   },
   {
    "id": 1559,
@@ -114,9 +114,9 @@
    "entry_liq": 50154,
    "peak_pct": 25.5,
    "low_pct": -17.3,
-   "value": 0.1088,
+   "value": 0.078,
    "missing": 0,
-   "last_pct": 9.51
+   "last_pct": 9.18
   },
   {
    "id": 1567,
@@ -133,9 +133,9 @@
    "entry_liq": 32195,
    "peak_pct": 31.9,
    "low_pct": -26.0,
-   "value": -2.155,
+   "value": -2.1946,
    "missing": 0,
-   "last_pct": -15.01
+   "last_pct": -15.44
   },
   {
    "id": 1568,
@@ -152,9 +152,9 @@
    "entry_liq": 23136,
    "peak_pct": 94.5,
    "low_pct": -35.4,
-   "value": 3.8977,
+   "value": 5.5834,
    "missing": 0,
-   "last_pct": 50.56
+   "last_pct": 68.82
   },
   {
    "id": 1570,
@@ -171,28 +171,9 @@
    "entry_liq": 30966,
    "peak_pct": 26.7,
    "low_pct": -11.9,
-   "value": -1.6546,
+   "value": -1.608,
    "missing": 0,
-   "last_pct": -9.59
-  },
-  {
-   "id": 1572,
-   "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
-   "name": "Matrioshka",
-   "channel": "SpyDefiLive",
-   "msg": 50546,
-   "entry_market": 4.135e-05,
-   "entry": 4.3004000000000004e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T03:08:15Z",
-   "entry_ts": 1797390495,
-   "delay_min": 1.5,
-   "entry_liq": 11836,
-   "peak_pct": 1.1,
-   "low_pct": -39.6,
-   "value": -3.3699,
-   "missing": 0,
-   "last_pct": -28.17
+   "last_pct": -9.09
   }
  ],
  "closed": [
@@ -28311,6 +28292,24 @@
    "peak_pct": 5.1,
    "low_pct": -66.5,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1572,
+   "name": "Matrioshka",
+   "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+   "channel": "SpyDefiLive",
+   "msg": 50546,
+   "entry_time": "2026-12-16T03:08:15Z",
+   "exit_time": "2026-12-16T03:25:42Z",
+   "delay_min": 1.5,
+   "entry_market": 4.135e-05,
+   "exit_market": 2.422e-05,
+   "hold_min": 17.5,
+   "pnl": -4.5932,
+   "pnl_pct": -45.93,
+   "peak_pct": 1.1,
+   "low_pct": -41.4,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -28320,19 +28319,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 24558,
+  "scans": 24560,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-12T12:04:30Z",
-   513552.5737
-  ],
-  [
-   "2026-12-12T12:05:12Z",
-   513552.747
-  ],
   [
    "2026-12-12T12:06:38Z",
    513551.5401
@@ -48324,13 +48315,17 @@
   [
    "2026-12-16T03:23:43Z",
    653512.3798
+  ],
+  [
+   "2026-12-16T03:24:23Z",
+   653512.3373
+  ],
+  [
+   "2026-12-16T03:25:42Z",
+   653512.2636
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-14T07:55:14Z",
-   "msg": "ΚΛΕΙΣΙΜΟ SPCX6900 [SpyDefiLive] — rug (έφυγε η ρευστότητα) — -8.24$ (κορυφή +60%)"
-  },
   {
    "t": "2026-12-14T08:01:34Z",
    "msg": "ΚΛΕΙΣΙΜΟ RUNE [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +72%) — -1.70$ (κορυφή +72%)"
@@ -49526,9 +49521,13 @@
   {
    "t": "2026-12-16T03:08:15Z",
    "msg": "ΑΓΟΡΑ Matrioshka — call από SpyDefiLive (πριν 2′) @ 4.135e-05, ρευστ. 11,836$"
+  },
+  {
+   "t": "2026-12-16T03:25:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Matrioshka [SpyDefiLive] — SL -40% — -4.59$ (κορυφή +1%)"
   }
  ],
- "last_run": "2026-12-16T03:23:43Z",
+ "last_run": "2026-12-16T03:25:42Z",
  "next_id": 1573,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -49567,8 +49566,8 @@
    "last_id": 50548,
    "posts": 5238,
    "calls": 4299,
-   "pnl": 513397.3273,
-   "trades": 1220,
+   "pnl": 513392.7341,
+   "trades": 1221,
    "wins": 290,
    "dupes": 1155
   },
