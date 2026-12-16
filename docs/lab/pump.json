@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843293.1753564419,
+ "balance": 1843290.4692126557,
  "positions": [
   {
    "id": 2779,
@@ -27,38 +27,9 @@
    "cluster_pct": 15.38,
    "peak_pct": 13.3,
    "low_pct": -15.2,
-   "value": -1.83,
+   "value": -1.66,
    "missing": 0,
-   "last_pct": -11.49
-  },
-  {
-   "id": 2793,
-   "kind": "call",
-   "mint": "qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump",
-   "name": "RiskOn",
-   "channel": "SpyDefiLive",
-   "entry_market": 5.927855144e-05,
-   "entry": 6.16496934976e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T16:44:51Z",
-   "entry_ts": 1797439491,
-   "pool": "E71iNcdTAHRFEjHzhyyJH8J5K9i3z5j255Tjmi9LUQ3y",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "8vJzoxT3nkiytMnaRqh1W64mA9u2rjNWx2KvUViPNVb9": 1314.9,
-    "44ymA49whEPhLatD8ubG7HgjWoYN7MCXEMq3r8tNJ7fi": 368.16,
-    "6MNW2c7HxLHEkuFWn4V2uPAWWeiKeeDii3hftgievcgX": 315.92,
-    "ENc1PyovVuL5LSZhz5qeCQrwUP5FL7CH8QjEpCwtYtRs": 273.6,
-    "HgrrYWHLrjUTnMx4paRGvcmgDqAjbNqMUHiExfVuwMrP": 268.83
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 28.7,
-   "low_pct": -13.5,
-   "value": -2.0194,
-   "missing": 0,
-   "last_pct": -13.54
+   "last_pct": -9.65
   }
  ],
  "closed": [
@@ -19378,6 +19349,29 @@
    "pnl_pct": -64.63,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 2793,
+   "kind": "call",
+   "mint": "qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump",
+   "name": "RiskOn",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-16T16:44:51Z",
+   "entry_market": 5.927855144e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 28.7,
+   "low_pct": -21.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-16T16:57:39Z",
+   "exit_market": 4.684e-05,
+   "pnl": -2.7061,
+   "pnl_pct": -27.06,
+   "reason": "dump: οι insiders πούλησαν 73%",
+   "hold_min": 12.8
   }
  ],
  "seen": {},
@@ -19387,7 +19381,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 25330,
+  "scans": 25332,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 57,
@@ -19395,14 +19389,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-13T01:05:43Z",
-   532745.6454
-  ],
-  [
-   "2026-12-13T01:06:45Z",
-   532746.2187
-  ],
   [
    "2026-12-13T01:07:43Z",
    532745.715
@@ -39394,13 +39380,17 @@
   [
    "2026-12-16T16:55:35Z",
    1843289.326
+  ],
+  [
+   "2026-12-16T16:55:43Z",
+   1843289.326
+  ],
+  [
+   "2026-12-16T16:57:39Z",
+   1843288.8092
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T03:22:45Z",
-   "msg": "ΑΓΟΡΑ SOLCAT [SpyDefiLive] — call @ 5.0114e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
   {
    "t": "2026-12-15T03:29:45Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Moralfagging [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -40596,9 +40586,13 @@
   {
    "t": "2026-12-16T16:49:13Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα DOOMSDAY [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-16T16:57:39Z",
+   "msg": "ΚΛΕΙΣΙΜΟ RiskOn — dump: οι insiders πούλησαν 73% — -2.71$ (κορυφή +29%)"
   }
  ],
- "last_run": "2026-12-16T16:55:35Z",
+ "last_run": "2026-12-16T16:57:39Z",
  "next_id": 2796,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -40687,11 +40681,11 @@
     "JBS1WN1gsn4LwELp1wmEEXGCJ7Eb1YSPn3wCnfnSgtnG": 115.09
    },
    "cluster_pct": null,
-   "peak_pct": 56.9,
+   "peak_pct": 98.4,
    "low_pct": -12.6,
-   "value": 3.8205,
+   "value": 8.318,
    "missing": 0,
-   "last_pct": 49.72
+   "last_pct": 98.45
   }
  ],
  "events": [
@@ -41153,10 +41147,10 @@
   "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump": 1797439631,
   "FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump": 1797439753
  },
- "last_dump_check": 1797440135,
+ "last_dump_check": 1797440259,
  "shield": {
-  "taken": 853,
-  "taken_pnl": 1843192.7659,
+  "taken": 854,
+  "taken_pnl": 1843190.0598,
   "blocked": 1936,
   "blocked_pnl": 4387.6177,
   "cluster_n": 6,
