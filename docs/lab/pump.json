@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843323.0437480952,
+ "balance": 1843321.8036985605,
  "positions": [
   {
    "id": 2690,
@@ -32,35 +32,6 @@
    "value": 0.1247,
    "missing": 0,
    "last_pct": 9.68
-  },
-  {
-   "id": 2708,
-   "kind": "call",
-   "mint": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump",
-   "name": "JEWDOLPH",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.068510502e-05,
-   "entry": 3.19125092208e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T01:33:42Z",
-   "entry_ts": 1797384822,
-   "pool": "Hyc4ALxd8SuT2fvAYzRW4SpMi9azXtWqXjgV9LU3NAQL",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 849.66,
-    "46sch8hL13E3FV56E2CqELrwEs2cwNTQfyfeuafC5XEL": 474.87,
-    "4VxKRL6N72NWoiPxdMNyG3P4cibSF1YsP1bgVJSSDoUq": 247.78,
-    "EURG4LtFKjdkzUr5FdaVW7MLUWCQ5f3ZGvtALsurryma": 215.34,
-    "2VwLvk51WbsBvSxSgPCwqJshSBM24pXDfsqH5VGigAbM": 213.39
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 39.1,
-   "low_pct": -22.5,
-   "value": -1.1077,
-   "missing": 0,
-   "last_pct": -3.67
   }
  ],
  "closed": [
@@ -18794,6 +18765,29 @@
    "pnl_pct": -59.68,
    "reason": "SL -40%",
    "hold_min": 184.8
+  },
+  {
+   "id": 2708,
+   "kind": "call",
+   "mint": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump",
+   "name": "JEWDOLPH",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-16T01:33:42Z",
+   "entry_market": 3.068510502e-05,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 39.1,
+   "low_pct": -22.5,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-16T04:14:39Z",
+   "exit_market": 2.912e-05,
+   "pnl": -1.24,
+   "pnl_pct": -12.4,
+   "reason": "dump: οι insiders πούλησαν 51%",
+   "hold_min": 161.0
   }
  ],
  "seen": {},
@@ -18803,7 +18797,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 24608,
+  "scans": 24610,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 56,
@@ -18811,14 +18805,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-12T12:54:42Z",
-   532813.7192
-  ],
-  [
-   "2026-12-12T12:55:24Z",
-   532813.7468
-  ],
   [
    "2026-12-12T12:57:00Z",
    532813.7794
@@ -38810,13 +38796,17 @@
   [
    "2026-12-16T04:13:41Z",
    1843322.0607
+  ],
+  [
+   "2026-12-16T04:14:39Z",
+   1843321.9284
+  ],
+  [
+   "2026-12-16T04:15:42Z",
+   1843321.9284
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-14T15:51:44Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα 嵐 [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-14T15:55:48Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Rosa [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool"
@@ -40012,9 +40002,13 @@
   {
    "t": "2026-12-16T04:11:42Z",
    "msg": "ΚΛΕΙΣΙΜΟ HACK — SL -40% — -5.97$ (κορυφή +3%)"
+  },
+  {
+   "t": "2026-12-16T04:14:39Z",
+   "msg": "ΚΛΕΙΣΙΜΟ JEWDOLPH — dump: οι insiders πούλησαν 51% — -1.24$ (κορυφή +39%)"
   }
  ],
- "last_run": "2026-12-16T04:13:41Z",
+ "last_run": "2026-12-16T04:15:42Z",
  "next_id": 2721,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -40098,9 +40092,9 @@
    "cluster_pct": null,
    "peak_pct": 41.0,
    "low_pct": -10.1,
-   "value": 2.045,
+   "value": 2.0289,
    "missing": 0,
-   "last_pct": 30.49
+   "last_pct": 30.31
   }
  ],
  "events": [
@@ -40537,10 +40531,10 @@
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797392439,
   "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump": 1797393519
  },
- "last_dump_check": 1797394302,
+ "last_dump_check": 1797394479,
  "shield": {
-  "taken": 827,
-  "taken_pnl": 1843222.634,
+  "taken": 828,
+  "taken_pnl": 1843221.394,
   "blocked": 1887,
   "blocked_pnl": 4223.4838,
   "cluster_n": 6,
