@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843252.1710521767,
+ "balance": 1843251.1185372302,
  "positions": [
   {
    "id": 2883,
@@ -27,38 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 7.9,
    "low_pct": -18.2,
-   "value": -2.2534,
+   "value": -2.2442,
    "missing": 0,
-   "last_pct": -16.08
-  },
-  {
-   "id": 2889,
-   "kind": "call",
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "name": "CLAUDIA",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.01104908674,
-   "entry": 0.0114910502096,
-   "notional": 10.0,
-   "entry_time": "2026-12-17T04:29:39Z",
-   "entry_ts": 1797481779,
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 7181.95,
-    "HA93ggFaFQGMvCGB4sWuFoyuWGnc55rFA1FKUgNhsD2w": 1231.27,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 1085.0,
-    "Bidh1TzRfbNVGzHSb9qLXkuDR9yeLa2k7DhDcud7pHcP": 828.78,
-    "9VCyZYby9mnPXeRuKszXfAs2f3Qkxrr1MJ3j3qP2m7C2": 666.67
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 3.8,
-   "low_pct": -2.0,
-   "value": -0.9021,
-   "missing": 0,
-   "last_pct": -1.44
+   "last_pct": -15.98
   },
   {
    "id": 2892,
@@ -19970,6 +19941,29 @@
    "pnl_pct": -4.21,
    "reason": "κλείδωμα κέρδους (κορυφή +77%)",
    "hold_min": 13.0
+  },
+  {
+   "id": 2889,
+   "kind": "call",
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "name": "CLAUDIA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-17T04:29:39Z",
+   "entry_market": 0.01104908674,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 3.8,
+   "low_pct": -3.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-17T05:31:52Z",
+   "exit_market": 0.01071,
+   "pnl": -1.0525,
+   "pnl_pct": -10.53,
+   "reason": "dump: οι insiders πούλησαν 65%",
+   "hold_min": 62.2
   }
  ],
  "seen": {},
@@ -19979,7 +19973,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 26048,
+  "scans": 26050,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 57,
@@ -19987,14 +19981,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-13T13:12:00Z",
-   570529.6895
-  ],
-  [
-   "2026-12-13T13:13:46Z",
-   570531.2501
-  ],
   [
    "2026-12-13T13:14:01Z",
    570531.1209
@@ -39986,13 +39972,17 @@
   [
    "2026-12-17T05:30:49Z",
    1843248.045
+  ],
+  [
+   "2026-12-17T05:31:52Z",
+   1843247.8437
+  ],
+  [
+   "2026-12-17T05:32:48Z",
+   1843247.9037
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T20:43:53Z",
-   "msg": "ΚΛΕΙΣΙΜΟ ULTIMA — dump: οι insiders πούλησαν 74% — +8.44$ (κορυφή +100%)"
-  },
   {
    "t": "2026-12-15T20:56:20Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα JokeBear [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -41188,9 +41178,13 @@
   {
    "t": "2026-12-17T05:30:49Z",
    "msg": "ΚΛΕΙΣΙΜΟ NEMOCHONK — κλείδωμα κέρδους (κορυφή +77%) — -0.42$ (κορυφή +77%)"
+  },
+  {
+   "t": "2026-12-17T05:31:52Z",
+   "msg": "ΚΛΕΙΣΙΜΟ CLAUDIA — dump: οι insiders πούλησαν 65% — -1.05$ (κορυφή +4%)"
   }
  ],
- "last_run": "2026-12-17T05:30:49Z",
+ "last_run": "2026-12-17T05:32:48Z",
  "next_id": 2897,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -41221,9 +41215,9 @@
    "cluster_pct": null,
    "peak_pct": 22.0,
    "low_pct": -36.8,
-   "value": -3.7202,
+   "value": -3.7246,
    "missing": 0,
-   "last_pct": -31.97
+   "last_pct": -32.02
   }
  ],
  "events": [
@@ -41700,10 +41694,10 @@
   "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa": 1797484540,
   "6fPgJkFtfrAaA6YPdyGAgxfppxyjbSCmoY4Pi7cMpump": 1797484671
  },
- "last_dump_check": 1797485386,
+ "last_dump_check": 1797485512,
  "shield": {
-  "taken": 878,
-  "taken_pnl": 1843151.762,
+  "taken": 879,
+  "taken_pnl": 1843150.7095,
   "blocked": 2013,
   "blocked_pnl": 4175.3186,
   "cluster_n": 8,
