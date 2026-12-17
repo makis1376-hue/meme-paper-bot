@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 653581.4270053386,
+ "balance": 653576.9106158667,
  "positions": [
   {
    "id": 1632,
@@ -57,9 +57,9 @@
    "entry_liq": 33651,
    "peak_pct": 6.6,
    "low_pct": -36.9,
-   "value": -3.9062,
+   "value": -3.7399,
    "missing": 0,
-   "last_pct": -33.98
+   "last_pct": -32.18
   },
   {
    "id": 1658,
@@ -94,29 +94,10 @@
    "delay_min": 2.1,
    "entry_liq": 27314,
    "peak_pct": 6.7,
-   "low_pct": -8.8,
-   "value": -1.5839,
+   "low_pct": -9.5,
+   "value": -1.6477,
    "missing": 0,
-   "last_pct": -8.83
-  },
-  {
-   "id": 1667,
-   "mint": "GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
-   "name": "1nu",
-   "channel": "SpyDefiLive",
-   "msg": 50872,
-   "entry_market": 6.193e-05,
-   "entry": 6.44072e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-17T07:24:52Z",
-   "entry_ts": 1797492292,
-   "delay_min": 3.0,
-   "entry_liq": 20393,
-   "peak_pct": 26.0,
-   "low_pct": -19.1,
-   "value": -2.531,
-   "missing": 0,
-   "last_pct": -19.09
+   "last_pct": -9.52
   }
  ],
  "closed": [
@@ -30017,6 +29998,24 @@
    "peak_pct": 1.6,
    "low_pct": -41.3,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1667,
+   "name": "1nu",
+   "mint": "GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
+   "channel": "SpyDefiLive",
+   "msg": 50872,
+   "entry_time": "2026-12-17T07:24:52Z",
+   "exit_time": "2026-12-17T07:48:49Z",
+   "delay_min": 3.0,
+   "entry_market": 6.193e-05,
+   "exit_market": 3.679e-05,
+   "hold_min": 24.0,
+   "pnl": -4.5164,
+   "pnl_pct": -45.16,
+   "peak_pct": 26.0,
+   "low_pct": -40.6,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -30026,19 +30025,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 26184,
+  "scans": 26186,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-13T15:28:01Z",
-   557673.5667
-  ],
-  [
-   "2026-12-13T15:29:20Z",
-   557667.3567
-  ],
   [
    "2026-12-13T15:30:01Z",
    557666.6964
@@ -50030,13 +50021,17 @@
   [
    "2026-12-17T07:46:52Z",
    653572.2264
+  ],
+  [
+   "2026-12-17T07:47:31Z",
+   653571.089
+  ],
+  [
+   "2026-12-17T07:48:49Z",
+   653570.3435
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T15:51:57Z",
-   "msg": "ΚΛΕΙΣΙΜΟ Up [SpyDefiLive] — TP +100% — +14.23$ (κορυφή +162%)"
-  },
   {
    "t": "2026-12-15T15:54:37Z",
    "msg": "ΑΓΟΡΑ 2BEATS — call από SpyDefiLive (πριν 1′) @ 0.0001274, ρευστ. 21,839$"
@@ -51232,9 +51227,13 @@
   {
    "t": "2026-12-17T07:26:49Z",
    "msg": "ΚΛΕΙΣΙΜΟ swarmed [SpyDefiLive] — SL -40% — -4.58$ (κορυφή +2%)"
+  },
+  {
+   "t": "2026-12-17T07:48:49Z",
+   "msg": "ΚΛΕΙΣΙΜΟ 1nu [SpyDefiLive] — SL -40% — -4.52$ (κορυφή +26%)"
   }
  ],
- "last_run": "2026-12-17T07:46:52Z",
+ "last_run": "2026-12-17T07:48:49Z",
  "next_id": 1668,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -51273,8 +51272,8 @@
    "last_id": 50872,
    "posts": 5562,
    "calls": 4589,
-   "pnl": 513492.4863,
-   "trades": 1302,
+   "pnl": 513487.9699,
+   "trades": 1303,
    "wins": 311,
    "dupes": 1218
   },
