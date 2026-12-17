@@ -971,3 +971,23 @@ def test_rsi2etf_enters_dip_in_uptrend_and_exits_on_recovery():
     fn2 = lambda s: mk(prices.get(s, up + [up[-1]]), "2026-12-08")
     rsi2etf.cycle(st, t + timedelta(days=1), daily_fn=fn2)
     assert not st["positions"] and st["closed"][0]["pnl"] > 0
+
+
+def test_lev3_buys_3x_etf_on_index_dip_and_exits_on_recovery():
+    from datetime import datetime, timedelta, timezone
+    from bot import majors, lev3
+    t = datetime(2026, 12, 17, 20, 45, tzinfo=timezone.utc)         # 15:45 Νέα Υόρκη, Πέμπτη
+    up = [100 + i * 0.5 for i in range(240)]
+    dip = up[:-2] + [up[-3] - 6, up[-3] - 9]
+    def mk(series, day):
+        return [(f"d{i}", v) for i, v in enumerate(series[:-1])] + [(day, series[-1])]
+    prices = {"QQQ": dip, "TQQQ": [50.0] * 240}
+    fn = lambda s: mk(prices.get(s, up), "2026-12-17")
+    st = majors.new_state(t, lev3.EPOCH, "lev3")
+    lev3.cycle(st, t, daily_fn=fn)
+    assert [p["name"] for p in st["positions"]] == ["TQQQ"] and abs(majors.equity(st) - 100) < 0.1
+    prices["QQQ"] = dip + [dip[-1] + 12]
+    prices["TQQQ"] = [50.0] * 240 + [56.0]
+    fn2 = lambda s: mk(prices.get(s, up + [up[-1]]), "2026-12-18")
+    lev3.cycle(st, t + timedelta(days=1), daily_fn=fn2)
+    assert not st["positions"] and st["closed"][0]["pnl"] > 5
