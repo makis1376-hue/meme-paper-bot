@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-17T19:13:51Z",
+ "updated": "2026-12-17T19:21:11Z",
  "now": {
-  "topic": "Πτωτική αγορά: intraday momentum BTC (long+short) & short αποτυχημένου rebound",
-  "detail": "Τεστ: 1η ώρα ημέρας ΗΠΑ → τελευταία ώρα στο BTC/ETH (Wen et al. 2022, long και short) και επανέλεγχος short rebound με φίλτρο βάθους πτώσης. Έλεγχος OpenBB."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 ιδέες ΑΠΕΤΥΧΑΝ: intraday momentum BTC (OOS PF 0,37), short rebound σε 6–11 coins (2026 PF<0,8), ημέρα/νύχτα BTC/ETH (OOS PF ≤1,02). Κανένας νέος agent, καμία απόσυρση."
  },
- "next": "Αύριο: intraday time-series momentum στο BTC (1η ώρα → τελευταία ώρα ημέρας ΗΠΑ, Wen et al. 2022) με long ΚΑΙ short ώστε να δουλεύει σε πτώση· και επανέλεγχος ΟΡΙΑΚΗΣ «short αποτυχημένου rebound» με φίλτρο βάθους πτώσης στα 12 coins.",
+ "next": "Αύριο: πτωτική αγορά με ΧΑΜΗΛΟ κόστος — αντί για crypto, short/αντιστάθμιση σε ETF (π.χ. SH/PSQ ή TLT/GLD όταν SPY<SMA200) με Yahoo· και έλεγχος αν το «σπάσιμο εύρους εβδομάδας» σε BTC δουλεύει και προς τα πάνω και προς τα κάτω (long/short τάση εβδομαδιαία).",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "bear_deep_rebound_multi_4h",
+   "date": "2026-12-17",
+   "name": "Πτωτική αγορά: short αποτυχημένου rebound (4h) με φίλτρο «βαθιάς» πτώσης σε 2/6/11 coins (BTC<SMA100 και −15% σε 60 μέρες, προαιρετικά coin −20%/−30% σε 60 μέρες)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Συνέχεια bear_deep_rebound_btceth_4h· arXiv 2602.11708 (ορισμός πτωτικής φάσης)· Quantpedia «Revisiting Trend-following and Mean-reversion Strategies in Bitcoin»",
+   "file": "docs/bear4_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.2,
+    "trades": 269,
+    "max_dd_pct": -16.8,
+    "cagr_pct": 9.1
+   },
+   "note": "81 ρυθμίσεις (RSI(2) 85/90/95, stop 2/2,5/3×ATR, φίλτρο coin κανένα/−20%/−30%), έως 4 θέσεις, κόστος 0,075%/πλευρά + funding. Αναφερόμενο: TOP6 (BTC/ETH/SOL/XRP/DOGE/BNB) RSI90 stop 2,5: IS PF 1,06, OOS 1,20, αλλά 2026 PF 0,74 — όλο το κέρδος από το 2025. Με 11 coins OOS PF 0,73–1,00 (DD έως −49%). Το φίλτρο βάθους ανά coin ΧΕΙΡΟΤΕΡΕΥΕΙ τα αποτελέσματα. Ακόμη και BTC/ETH: 2026 PF ≈1,0 (2025: 1,8–2,0) — η ΟΡΙΑΚΗ bear_deep_rebound_btceth_4h μένει ΟΡΙΑΚΗ, δεν βελτιώνεται."
+  },
+  {
+   "id": "bear_itsmom_us_session_btc",
+   "date": "2026-12-17",
+   "name": "Intraday time-series momentum στο BTC/ETH: σήμα από το κλείσιμο ΗΠΑ ως την 1η ώρα, trade την τελευταία ώρα της ημέρας ΗΠΑ (long ΚΑΙ short)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Shen, Urquhart, Wang (2022) «Bitcoin intraday time-series momentum», Financial Review (centaur.reading.ac.uk/100181)· Gao et al. «Market intraday momentum» (JFE 2018)",
+   "file": "docs/bear4_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 0.37,
+    "trades": 496,
+    "max_dd_pct": -55.3,
+    "cagr_pct": -34.5
+   },
+   "note": "36 παραλλαγές (σήμα 16:00→10:00/11:00 NY ή 09:00→10:00, trade 15:00 ή 16:00 NY, αντιστροφή ώρας πριν το κλείσιμο, μόνο short, όλες/πτωτικές/ανοδικές μέρες), κόστος 0,065%/πλευρά. ΟΛΕΣ PF<0,8 εντός και εκτός δείγματος· μόνο short σε πτώση OOS PF 0,50 (163 trades, DD −19%). Ακαθάριστο ±4 bp/trade έναντι κόστους 13 bp — όπως λέει και το paper (break-even 3–10 bp χωρίς μόχλευση). Το φαινόμενο του 2013–2020 δεν υπάρχει μετά το 2021."
+  },
+  {
+   "id": "session_daynight_btceth",
+   "date": "2026-12-17",
+   "name": "Ημέρα/νύχτα 12 ωρών στο BTC/ETH: long/short/momentum/αντιστροφή ανά συνεδρία, 12 ώρες εναλλαγής (300 συνδυασμοί)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Wu & Pinsky (2026) «Lagged Momentum and Reversal Strategies Across Daytime and Overnight Sessions in Bitcoin and Ethereum», JRFM 19(9) 692· Quantpedia «Intraday seasonality in Bitcoin» (Padyšák–Vojtko, SSRN 4081000)",
+   "file": "docs/bear4_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 0.91,
+    "trades": 1388,
+    "max_dd_pct": -75.0,
+    "cagr_pct": -37.6
+   },
+   "note": "Επιλογή στο 2021–24 με κόστος 0,075%/πλευρά: ο καλύτερος συνδυασμός είναι απλώς long-long (= buy&hold). Καλύτερος μη τετριμμένος: BTC αντιστροφή/αντιστροφή (ώρα 7) IS Sharpe 0,63 → OOS PF 0,91, CAGR −37,6%. Οι κανόνες του paper: BTC rev/rev 08:00 OOS PF 0,92 (−36%/έτος), ETH νύχτα long/ημέρα rev 05:00 OOS PF 1,02 (−11%/έτος, DD −72%). Στις πτωτικές μέρες OOS PF 0,86–0,99. Και οι ίδιοι οι συγγραφείς βρίσκουν μη σημαντικό αποτέλεσμα (SPA)."
+  },
   {
    "id": "bear_short_crowded_funding",
    "date": "2026-12-16",
@@ -1101,6 +1149,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-17",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Χωρίς αλλαγή από 8/12 και 11/12: χωρίς κλειδί δίνει μόνο ό,τι ήδη παίρνουμε από Yahoo/FRED — δεν χρησιμοποιήθηκε απόψε."
+  },
   {
    "date": "2026-12-11",
    "name": "OpenBB (επανέλεγχος αιτήματος 2)",
