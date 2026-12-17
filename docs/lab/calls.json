@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 653641.0538055298,
+ "balance": 653650.7307718219,
  "positions": [
   {
    "id": 1614,
@@ -76,9 +76,9 @@
    "entry_liq": 111013,
    "peak_pct": 24.6,
    "low_pct": -17.0,
-   "value": 0.6093,
+   "value": 0.3209,
    "missing": 0,
-   "last_pct": 14.93
+   "last_pct": 11.81
   },
   {
    "id": 1632,
@@ -138,25 +138,6 @@
    "last_pct": 5.69
   },
   {
-   "id": 1652,
-   "mint": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
-   "name": "FUMI",
-   "channel": "SpyDefiLive",
-   "msg": 50838,
-   "entry_market": 2.848e-05,
-   "entry": 2.96192e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-17T03:38:24Z",
-   "entry_ts": 1797478704,
-   "delay_min": 2.0,
-   "entry_liq": 9643,
-   "peak_pct": 98.8,
-   "low_pct": 0.0,
-   "value": 8.3513,
-   "missing": 0,
-   "last_pct": 98.81
-  },
-  {
    "id": 1653,
    "mint": "13pNZ8cqYYFkAe1QZw3KQVANCrrLRkMV4FqEuembpump",
    "name": "Pablito",
@@ -171,9 +152,9 @@
    "entry_liq": 9163,
    "peak_pct": 0.0,
    "low_pct": -24.4,
-   "value": -2.4268,
+   "value": -2.3954,
    "missing": 0,
-   "last_pct": -17.96
+   "last_pct": -17.62
   }
  ],
  "closed": [
@@ -29768,6 +29749,24 @@
    "peak_pct": 9.7,
    "low_pct": -41.4,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1652,
+   "name": "FUMI",
+   "mint": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
+   "channel": "SpyDefiLive",
+   "msg": 50838,
+   "entry_time": "2026-12-17T03:38:24Z",
+   "exit_time": "2026-12-17T03:54:03Z",
+   "delay_min": 2.0,
+   "entry_market": 2.848e-05,
+   "exit_market": 6.071e-05,
+   "hold_min": 15.7,
+   "pnl": 9.677,
+   "pnl_pct": 96.77,
+   "peak_pct": 113.2,
+   "low_pct": 0.0,
+   "reason": "TP +100%"
   }
  ],
  "seen": {},
@@ -29777,19 +29776,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 25950,
+  "scans": 25952,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-13T11:33:44Z",
-   513427.1588
-  ],
-  [
-   "2026-12-13T11:34:26Z",
-   513426.8903
-  ],
   [
    "2026-12-13T11:35:45Z",
    513428.7275
@@ -49781,13 +49772,17 @@
   [
    "2026-12-17T03:52:05Z",
    653633.8524
+  ],
+  [
+   "2026-12-17T03:52:46Z",
+   653634.0519
+  ],
+  [
+   "2026-12-17T03:54:03Z",
+   653634.9211
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T10:43:13Z",
-   "msg": "ΑΠΟΣΥΡΣΗ ΚΑΝΑΛΙΟΥ BrownGemsCalls — κανένα ποστ για 14+ μέρες"
-  },
   {
    "t": "2026-12-15T10:43:13Z",
    "msg": "ΑΓΟΡΑ edgekit — call από reapergamble (πριν -0′) @ 1.265e-05, ρευστ. 6,115$"
@@ -50983,9 +50978,13 @@
   {
    "t": "2026-12-17T03:40:55Z",
    "msg": "ΑΓΟΡΑ Pablito — call από SpyDefiLive (πριν 2′) @ 2.35e-05, ρευστ. 9,163$"
+  },
+  {
+   "t": "2026-12-17T03:54:03Z",
+   "msg": "ΚΛΕΙΣΙΜΟ FUMI [SpyDefiLive] — TP +100% — +9.68$ (κορυφή +113%)"
   }
  ],
- "last_run": "2026-12-17T03:52:05Z",
+ "last_run": "2026-12-17T03:54:03Z",
  "next_id": 1654,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -51024,9 +51023,9 @@
    "last_id": 50842,
    "posts": 5532,
    "calls": 4563,
-   "pnl": 513546.6176,
-   "trades": 1287,
-   "wins": 309,
+   "pnl": 513556.2946,
+   "trades": 1288,
+   "wins": 310,
    "dupes": 1215
   },
   "Doraemon_Call": {
