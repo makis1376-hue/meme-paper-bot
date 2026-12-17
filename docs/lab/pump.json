@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843204.7286228896,
+ "balance": 1843199.335099034,
  "positions": [
   {
    "id": 2917,
@@ -58,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.5,
    "low_pct": -5.9,
-   "value": -1.1979,
+   "value": -1.0705,
    "missing": 0,
-   "last_pct": -4.64
+   "last_pct": -3.26
   },
   {
    "id": 2949,
@@ -87,9 +87,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.6,
    "low_pct": -15.9,
-   "value": -1.5545,
+   "value": -1.8654,
    "missing": 0,
-   "last_pct": -8.51
+   "last_pct": -11.87
   },
   {
    "id": 2952,
@@ -116,9 +116,9 @@
    "cluster_pct": null,
    "peak_pct": 0.0,
    "low_pct": -6.2,
-   "value": -1.3428,
+   "value": -1.1285,
    "missing": 0,
-   "last_pct": -6.21
+   "last_pct": -3.89
   }
  ],
  "closed": [
@@ -20407,6 +20407,29 @@
    "pnl_pct": 3.93,
    "reason": "χρόνος",
    "hold_min": 360.3
+  },
+  {
+   "id": 2953,
+   "kind": "call",
+   "mint": "8esWAjqg9Afdh4aPVMFJ21cLdnppboC72hDxcBDBpump",
+   "name": "DRUNKSANTA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-17T18:07:30Z",
+   "entry_market": 3.080946747e-06,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": -0.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-17T18:07:30Z",
+   "exit_market": 1.5375e-06,
+   "pnl": -5.3935,
+   "pnl_pct": -53.94,
+   "reason": "rug (έφυγε η ρευστότητα)",
+   "hold_min": 0.0
   }
  ],
  "seen": {},
@@ -20416,22 +20439,14 @@
   "entries": 0
  },
  "stats": {
-  "scans": 26744,
+  "scans": 26746,
   "pools_checked": 0,
   "rejects": {},
-  "bubbles_fail": 58,
+  "bubbles_fail": 59,
   "bubbles_ok": 721,
-  "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
+  "bubbles_err": "getTransaction @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-14T00:59:06Z",
-   615085.356
-  ],
-  [
-   "2026-12-14T01:00:13Z",
-   615085.3194
-  ],
   [
    "2026-12-14T01:01:43Z",
    615085.5224
@@ -40423,17 +40438,17 @@
   [
    "2026-12-17T18:04:57Z",
    1843200.298
+  ],
+  [
+   "2026-12-17T18:05:50Z",
+   1843200.5538
+  ],
+  [
+   "2026-12-17T18:07:30Z",
+   1843194.9353
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-16T04:22:39Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ACT [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
-  {
-   "t": "2026-12-16T04:34:39Z",
-   "msg": "ΑΓΟΡΑ MIMI [GemsmineEth] — call @ 4.27522e-05 · καθαρό"
-  },
   {
    "t": "2026-12-16T04:37:56Z",
    "msg": "ΚΛΕΙΣΙΜΟ MIMI — κλείδωμα κέρδους (κορυφή +56%) — -3.08$ (κορυφή +56%)"
@@ -41625,10 +41640,18 @@
   {
    "t": "2026-12-17T18:04:57Z",
    "msg": "ΑΓΟΡΑ BITCAT [GemsmineEth] — call @ 0.000155033 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
+  },
+  {
+   "t": "2026-12-17T18:07:30Z",
+   "msg": "ΑΓΟΡΑ DRUNKSANTA [SpyDefiLive] — call @ 3.08095e-06 · σημάδια: ρηχό pool"
+  },
+  {
+   "t": "2026-12-17T18:07:30Z",
+   "msg": "ΚΛΕΙΣΙΜΟ DRUNKSANTA — rug (έφυγε η ρευστότητα) — -5.39$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-17T18:04:57Z",
- "next_id": 2953,
+ "last_run": "2026-12-17T18:07:30Z",
+ "next_id": 2954,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -41688,9 +41711,9 @@
    "cluster_pct": null,
    "peak_pct": 82.0,
    "low_pct": -39.7,
-   "value": 3.2599,
+   "value": 5.5975,
    "missing": 0,
-   "last_pct": 43.65
+   "last_pct": 68.97
   },
   {
    "id": 2936,
@@ -41734,7 +41757,6 @@
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797360469,
   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797321837,
   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797500157,
-  "7WeP1TmMJqhod7NLYWrNQHfUzMzhxegxuF2j7qdapump": 1797271648,
   "9rVe8vQre3a5qm1kDWzGs2dADNxbArRzMhf5vEY3pump": 1797271791,
   "4nnAw6tec8VMdrb7fdpcP2sxZLTXfuHdMiqTVd37pump": 1797271917,
   "6Ya4ZgWBhvtCUu8UphuUufMefUpz2cQDSitmQ7JDpump": 1797272028,
@@ -42163,12 +42185,13 @@
   "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump": 1797528045,
   "DXQAYifRgHmmqe6kJBxEuTovfftRVTxTjhTCmwZWpump": 1797528964,
   "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump": 1797530018,
-  "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": 1797530697
+  "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": 1797530697,
+  "8esWAjqg9Afdh4aPVMFJ21cLdnppboC72hDxcBDBpump": 1797530850
  },
- "last_dump_check": 1797530697,
+ "last_dump_check": 1797530850,
  "shield": {
-  "taken": 896,
-  "taken_pnl": 1843104.3196,
+  "taken": 897,
+  "taken_pnl": 1843098.9261,
   "blocked": 2048,
   "blocked_pnl": 91616.5867,
   "cluster_n": 8,
