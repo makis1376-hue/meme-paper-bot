@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843222.9260295695,
+ "balance": 1843221.912479015,
  "positions": [
   {
    "id": 2909,
@@ -27,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.9,
    "low_pct": -20.8,
-   "value": -0.4133,
+   "value": -0.5996,
    "missing": 0,
-   "last_pct": 3.86
+   "last_pct": 1.84
   },
   {
    "id": 2913,
@@ -86,35 +86,6 @@
    "value": -0.9975,
    "missing": 0,
    "last_pct": -2.47
-  },
-  {
-   "id": 2920,
-   "kind": "call",
-   "mint": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump",
-   "name": "Binu",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.966517722e-05,
-   "entry": 3.08517843088e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-17T13:22:51Z",
-   "entry_ts": 1797513771,
-   "pool": "8NGfJvKjA3J8xDVg61Nr5ndUnzQEdpp9yWprxwYgGQcW",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 853.53,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 450.14,
-    "MAJhJuqgEwFn9paUL3xzDzAeLk7KCm1UgBG6EGdMbwb": 111.94,
-    "C1G5CBP4GVUQwtSiaCxSVs5ndwY8oPDccGq9ChysgPW2": 111.93,
-    "7XGfxiummJGRn3Vw37qmvewGcZ82YTZ9PjHqGGHpwL4t": 98.77
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 34.3,
-   "low_pct": -1.5,
-   "value": 1.2953,
-   "missing": 0,
-   "last_pct": 22.37
   }
  ],
  "closed": [
@@ -20223,6 +20194,29 @@
    "pnl_pct": -56.6,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 2920,
+   "kind": "call",
+   "mint": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump",
+   "name": "Binu",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-17T13:22:51Z",
+   "entry_market": 2.966517722e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 34.3,
+   "low_pct": -2.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-17T13:35:48Z",
+   "exit_market": 2.888e-05,
+   "pnl": -1.0136,
+   "pnl_pct": -10.14,
+   "reason": "dump: οι insiders πούλησαν 66%",
+   "hold_min": 13.0
   }
  ],
  "seen": {},
@@ -20232,7 +20226,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 26526,
+  "scans": 26528,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 57,
@@ -20240,14 +20234,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-13T21:14:32Z",
-   615087.8983
-  ],
-  [
-   "2026-12-13T21:15:30Z",
-   615087.8983
-  ],
   [
    "2026-12-13T21:16:32Z",
    615087.8983
@@ -40239,13 +40225,17 @@
   [
    "2026-12-17T13:33:24Z",
    1843220.2086
+  ],
+  [
+   "2026-12-17T13:34:40Z",
+   1843219.9784
+  ],
+  [
+   "2026-12-17T13:35:48Z",
+   1843217.7135
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T23:44:03Z",
-   "msg": "ΑΓΟΡΑ Albert [SpyDefiLive] — call @ 0.000210782 · καθαρό"
-  },
   {
    "t": "2026-12-15T23:48:03Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Brokv2 [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, ρηχό pool"
@@ -41441,9 +41431,13 @@
   {
    "t": "2026-12-17T13:33:24Z",
    "msg": "ΚΛΕΙΣΙΜΟ eepy — rug (έφυγε η ρευστότητα) — -5.66$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-12-17T13:35:48Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Binu — dump: οι insiders πούλησαν 66% — -1.01$ (κορυφή +34%)"
   }
  ],
- "last_run": "2026-12-17T13:33:24Z",
+ "last_run": "2026-12-17T13:35:48Z",
  "next_id": 2922,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -41935,10 +41929,10 @@
   "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump": 1797513771,
   "3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump": 1797514404
  },
- "last_dump_check": 1797514404,
+ "last_dump_check": 1797514548,
  "shield": {
-  "taken": 888,
-  "taken_pnl": 1843122.517,
+  "taken": 889,
+  "taken_pnl": 1843121.5034,
   "blocked": 2027,
   "blocked_pnl": 74950.0543,
   "cluster_n": 8,
