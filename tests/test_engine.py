@@ -991,3 +991,31 @@ def test_lev3_buys_3x_etf_on_index_dip_and_exits_on_recovery():
     fn2 = lambda s: mk(prices.get(s, up + [up[-1]]), "2026-12-18")
     lev3.cycle(st, t + timedelta(days=1), daily_fn=fn2)
     assert not st["positions"] and st["closed"][0]["pnl"] > 5
+
+
+def test_fast15_long_breakout_then_closes_after_3h():
+    from datetime import datetime, timedelta, timezone
+    from bot import majors, fast15
+    t = datetime(2026, 12, 17, 21, 0, tzinfo=timezone.utc)
+    base = [(i * 900, 100 + i * 0.01) for i in range(230)]
+    up = base + [(230 * 900, 110.0)]                         # σπάσιμο υψηλού σε ανοδική τάση
+    data = {"BTC": up}
+    st = majors.new_state(t, fast15.EPOCH, "fast15")
+    fast15.cycle(st, t, candles_fn=lambda c: data.get(c))
+    assert [(p["name"], p["side"]) for p in st["positions"]] == [("BTC", 1)]
+    for k in range(1, 13):
+        data["BTC"] = up + [((230 + j) * 900, 112.0) for j in range(1, k + 1)]
+        fast15.cycle(st, t + timedelta(minutes=15 * k), candles_fn=lambda c: data.get(c))
+    assert not st["positions"] and st["closed"][0]["pnl"] > 0 and st["closed"][0]["side"] == "long"
+
+
+def test_fast15_short_breakdown_profits_when_price_falls():
+    from datetime import datetime, timezone
+    from bot import majors, fast15
+    t = datetime(2026, 12, 17, 21, 0, tzinfo=timezone.utc)
+    down = [(i * 900, 200 - i * 0.01) for i in range(230)] + [(230 * 900, 190.0)]
+    st = majors.new_state(t, fast15.EPOCH, "fast15")
+    fast15.cycle(st, t, candles_fn=lambda c: down if c == "ETH" else None)
+    p = st["positions"][0]
+    assert p["side"] == -1
+    assert fast15._value(p, 180.0) > p["cost"]
