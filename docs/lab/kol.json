@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -952.2578329433895,
+ "balance": -942.0289484154396,
  "positions": [
   {
    "id": 547,
@@ -22,25 +22,6 @@
    "last_px": 0.000151,
    "missing": 0,
    "last_pct": -9.8
-  },
-  {
-   "id": 561,
-   "mint": "CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump",
-   "name": "meme",
-   "kol": "rambo",
-   "kols": 1,
-   "entry_market": 3.959e-05,
-   "entry": 4.11736e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-16T23:55:29Z",
-   "entry_ts": 1797465329,
-   "peak_pct": 70.3,
-   "low_pct": 0.0,
-   "value": 4.9945,
-   "bad_ticks": 0,
-   "last_px": 6.431e-05,
-   "missing": 0,
-   "last_pct": 62.44
   }
  ],
  "closed": [
@@ -9552,6 +9533,23 @@
    "low_pct": -0.3,
    "reason": "12 ώρες",
    "hold_min": 720.9
+  },
+  {
+   "id": 561,
+   "name": "meme",
+   "mint": "CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump",
+   "kol": "rambo",
+   "kols": 1,
+   "entry_time": "2026-12-16T23:55:29Z",
+   "exit_time": "2026-12-17T00:02:29Z",
+   "entry_market": 3.959e-05,
+   "exit_market": 8.676e-05,
+   "pnl": 10.2289,
+   "pnl_pct": 102.29,
+   "peak_pct": 119.1,
+   "low_pct": 0.0,
+   "reason": "TP +100%",
+   "hold_min": 7.0
   }
  ],
  "seen": {},
@@ -9561,21 +9559,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 15161,
+  "scans": 15163,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 11570,
+  "kol_buys": 11571,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-13T07:41:35Z",
-   -790.1249
-  ],
-  [
-   "2026-12-13T07:42:35Z",
-   -790.1249
-  ],
   [
    "2026-12-13T07:43:35Z",
    -790.1249
@@ -29567,13 +29557,17 @@
   [
    "2026-12-17T00:00:29Z",
    -948.9369
+  ],
+  [
+   "2026-12-17T00:01:29Z",
+   -948.0952
+  ],
+  [
+   "2026-12-17T00:02:29Z",
+   -943.7025
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-13T04:36:45Z",
-   "msg": "ΚΛΕΙΣΙΜΟ ZK256 [rambo] — πούλησε ο rambo — -1.04$"
-  },
   {
    "t": "2026-12-13T04:52:45Z",
    "msg": "ΚΛΕΙΣΙΜΟ PUMP [Sheep] — 12 ώρες — -0.62$"
@@ -30769,33 +30763,37 @@
   {
    "t": "2026-12-16T23:55:29Z",
    "msg": "ΑΓΟΡΑ meme — αγόρασε ο rambo @ 3.959e-05, ρευστ. 12,171$"
+  },
+  {
+   "t": "2026-12-17T00:02:29Z",
+   "msg": "ΚΛΕΙΣΙΜΟ meme [rambo] — TP +100% — +10.23$"
   }
  ],
- "last_run": "2026-12-17T00:00:29Z",
+ "last_run": "2026-12-17T00:02:29Z",
  "next_id": 562,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1797465569,
+ "last_poll": 1797465689,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5pNQXhe9jsqo1kyieXU748adnfY3iLPEEbUoeTebwwaHXwkM8sn1e9a1R5ffku8pjs9voiuU98s2taks613sWpzV",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "3Xqb1xtfHDCoCnwq2GTY2stPCQq3r7LzzQkAXTUiMhBRiY4Wi6FCPZFtx9tTwnYoLV56fxYFG6HS4PHfdpP8J6Wd",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3EiYaxqWweQMpqfdR7A1sMgm2reKCwpy91m25oTRkZ32xWQuHB9qL1nsEVYcMJUWzWJ24TvhbDC3S3ohVsNc8446",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "4Xr8GUMjZwFwcK7Zs6zMcoobd119fPtsCt1VqnJtv8W1DpZWUQfwLJFrXaGbb2DwwwepnJTJpqw5Q358wkhpZ12c",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "5axDvfZge84pu45MXUAbzkSFfMoPL6SRzeybtfoU5PtYexSZajaT9ZaQwKoBykCkSsRb4Y9Jv34mf5oRZ8j59KmF",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3vQLA4gPDRjbP9n8ccHzxUsSCafwZfGA2spuSkjFSHuTs2McJhUMPuxzVvAxEJ2BNExVhWDDZMsRbSm4u2wq3Hc",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4n4K7zn8LNwsnyZBnPdgLYGxK4wSdMabhb9LvaQky13iPtEJXmKGiuSKh9QLoykBb3SKYwvNiRJebbW6UQgwfEUm",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "4Jd7hGXQgsWeQvMR6mMvCiCfFvDhvUCKyw33Vu4JKr1w8Kd6zjxnmhNaMESVc18srKWDAN36E8hNxUrpRrt1Uic4",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "t2woXfaLdGEUktgb5hPqYCrxBsumpAJqok1FYodZ6x5Qk1dgnaRkbDMSqke8rL2aBBR374TNK7kttuukaESY7gS",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "DrZKgL1gLhfRBggTjyxwdH1szvLbsNC3GmXjrNDw5P1T8Peu2dAoNShvghYDBxgzLSEkDWhgqihn6iREc7xpev7",
-  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "abkmNCTuWvwvVuKq956fNYYgDmRYQuYE7wX7vod54qMhegCYsx4M1Fotdp1cMgZtZy6LmNjGztVHZG9dAdXKXdr",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "CzrgsYJwcNUcWVtwKKSpHGM2s1ZGjdjpBaa7uFyjs4XzcCsFHVrmcSpD8FsATFFxQ2xAiKf6m7Ny1xYWyFuDSPd",
+  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "2e6zeZCEq9aUugnVwTmZRE6t98osjUCRozgnTgubkCTBRw8ZtD5RgjusnsBbKKzTTZRzmjEdYfGzhJ1mTUEqrUas",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "2aXBvBmaqfyt9SDrx8dvssS5TPxcNDgmiJftFEj9R8YFcFRmTeNDV13xEPEjwJF7h5x6fJyQao58kUnR8JJUg5BJ",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "3B6Ha9TweiDqh6fAzy2BxqRZDFWqz6tLbk5gnuWkQVM3vb1HtvE4JVinbSD2c3tU6Ea9SJAQNAxHunr3G6aybpFH",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "4vTQJP14WJvgag7RE8bo5sMisQ1LpC6n76iChbmK11RSCUxwQDNfiajecEP48DhMzGcbJ4o7TZXhmtkyXkFxXb8B",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "5tgXZrwMtm7N1Apj2FcvBaNRxjy81KFLCYjYa3j6torhqGvthWdSu4YNgrx9Z341uLCSUvk26Q9jVtK6o8veGgmK",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "2WoXNp1MFUkdjgA7LjrjKn6c9YfS4bbZCDygJ9P8HfbbtDzrYiH94nYXTpD4RbSR3yUVGJQA2wu3CgUTbjwGTgKr",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "65Ve46SsoC9ZGGa6orqcTmRurvC8wWTLF1eJLiXfL2k8USqnbhcSY2CLdVWYrCuj3kjURufojdqmjn3RurZz4tM6",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "2H1XnhWB9y6qZHZ4FaMb5BwYPv8k3wxUg1pPi28uoGAYyCh4yoW19BXUkQWjYULt1P4komt53WxedEVwY7NqF5Yf",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2SoRayEfwacavyf4aD1HrsppF8YS2L8Qf2BiY5nuLdvcTSVDdKbRENamSiAaGJF4pkFrGFjiCpQPDZsseHcVYsgt",
-  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "4ejpYAnyUF995Ss6UXXvauD4LUb9ynMW6XFfcz5eymMd3CXZGbyXHTaqMNZs5uQXmCwxTcnGt6MZLXQ3tQNbMCuE",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "436bELkBuo3HSxrNiLbUHpkH2VSUtMBSW3TYZTtJT5GBumYQMB3gKSJEvXSgaqW9RrZ2eLZtpDnWsNargFErMah8",
+  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "5sFXoYukzio8NVEik27LmDvzxpvYz81YYN9qzj2Sn22UJ3mrdkHsXYpJzvVnXex44zeoM21PDdrjoz3rWp3Tiyxk",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "cgYFBrd9BA6vADo8MxuEbxEDZss9nRAqTvZ79dRbguiD7odAy5cSjLCWbmjeuyYpEmMp32uEK6h6dSbF7BLzkEp",
-  "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "3oJB5mKtyTs42jp2s6yqdQJFexqopmYLu9bsJh5TeBw2CZbHv6yJQaKUS4uGXWvUbMuKnchy8sAFnK5KCTRjWf7o",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "33Ao63W519bBXEuxopz3BeTkui5fopPo8yeKPFUJchiWSbAkd4ZFUiGoLNKGCHddaaCU9LYCBxo16AqrKMwpCTTH",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "4WKUAJszHHHKGK1o5749Suh23nwYBPiWw6UjC7RmLM1Kn4Ur7x1MwigC1aB2GkMqMmCugw4HLuh7YQzc9wV5E74v"
+  "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "52QESzVi225g839pNdezn118Ggp2GodFH8C34dxKaGJZdktWJKFupBXkijV4zN34bYWzgR3UPe3tw8TW3oDgEo5n",
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5FkL9v5Bm1SXtdhNrpHUzUf3JNoU15ekx949ZGpZSPNMoBCgz86h4YGfS2ViozcwxEQjGaVseSFvmpf1AiWAKGS6",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "64V4RXKZ9TiUweKcoEz8uENHzMaNPkJiMFaZd6xYmaBKzc3fS3PB7brD2P1BkTzpDQXHe7uFHdudhW9w9znJdYai"
  },
  "bought": {
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": 1797332532,
@@ -33366,9 +33364,9 @@
    "pnl": -26.5649
   },
   "rambo": {
-   "trades": 66,
-   "wins": 16,
-   "pnl": -70.2901
+   "trades": 67,
+   "wins": 17,
+   "pnl": -60.0612
   },
   "cap": {
    "trades": 29,
