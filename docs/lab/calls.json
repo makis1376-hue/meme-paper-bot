@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 653660.3576559006,
+ "balance": 653650.3970706052,
  "positions": [
   {
    "id": 1614,
@@ -76,9 +76,9 @@
    "entry_liq": 111013,
    "peak_pct": 24.6,
    "low_pct": -17.0,
-   "value": 0.5066,
+   "value": -0.2637,
    "missing": 0,
-   "last_pct": 13.82
+   "last_pct": 5.48
   },
   {
    "id": 1632,
@@ -119,25 +119,6 @@
    "last_pct": -4.19
   },
   {
-   "id": 1646,
-   "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
-   "name": "AgenTWO",
-   "channel": "SpyDefiLive",
-   "msg": 50812,
-   "entry_market": 0.0002986,
-   "entry": 0.000310544,
-   "notional": 10.0,
-   "entry_time": "2026-12-17T00:23:37Z",
-   "entry_ts": 1797467017,
-   "delay_min": 1.0,
-   "entry_liq": 33401,
-   "peak_pct": 29.4,
-   "low_pct": -24.2,
-   "value": -1.8821,
-   "missing": 0,
-   "last_pct": -12.06
-  },
-  {
    "id": 1647,
    "mint": "CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko",
    "name": "SHARKI",
@@ -150,11 +131,11 @@
    "entry_ts": 1797470741,
    "delay_min": 0.2,
    "entry_liq": 22770,
-   "peak_pct": 11.2,
+   "peak_pct": 11.4,
    "low_pct": -0.7,
-   "value": 0.2673,
+   "value": 0.287,
    "missing": 0,
-   "last_pct": 11.23
+   "last_pct": 11.44
   },
   {
    "id": 1650,
@@ -170,10 +151,10 @@
    "delay_min": 1.2,
    "entry_liq": 11339,
    "peak_pct": 29.8,
-   "low_pct": -34.1,
-   "value": -3.9194,
+   "low_pct": -35.4,
+   "value": -2.7431,
    "missing": 0,
-   "last_pct": -34.13
+   "last_pct": -21.38
   }
  ],
  "closed": [
@@ -29714,6 +29695,24 @@
    "peak_pct": 15.3,
    "low_pct": -43.5,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1646,
+   "name": "AgenTWO",
+   "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
+   "channel": "SpyDefiLive",
+   "msg": 50812,
+   "entry_time": "2026-12-17T00:23:37Z",
+   "exit_time": "2026-12-17T03:08:13Z",
+   "delay_min": 1.0,
+   "entry_market": 0.0002986,
+   "exit_market": 1.275e-06,
+   "hold_min": 164.6,
+   "pnl": -9.9606,
+   "pnl_pct": -99.61,
+   "peak_pct": 29.4,
+   "low_pct": -99.6,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -29723,19 +29722,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 25904,
+  "scans": 25906,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-13T10:45:43Z",
-   513423.8953
-  ],
-  [
-   "2026-12-13T10:47:44Z",
-   513423.1383
-  ],
   [
    "2026-12-13T10:48:38Z",
    513425.3563
@@ -49727,13 +49718,17 @@
   [
    "2026-12-17T03:06:16Z",
    653642.4255
+  ],
+  [
+   "2026-12-17T03:06:54Z",
+   653642.5674
+  ],
+  [
+   "2026-12-17T03:08:13Z",
+   653634.7727
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T08:03:31Z",
-   "msg": "ΑΓΟΡΑ RUNE — call από GemsmineEth (πριν 3′) @ 5.809e-05, ρευστ. 19,587$"
-  },
   {
    "t": "2026-12-15T08:17:52Z",
    "msg": "ΑΓΟΡΑ MoonBoy — call από SpyDefiLive (πριν 0′) @ 0.0002895, ρευστ. 67,922$"
@@ -50929,9 +50924,13 @@
   {
    "t": "2026-12-17T03:02:19Z",
    "msg": "ΚΛΕΙΣΙΜΟ ROUTR [SpyDefiLive] — SL -40% — -4.79$ (κορυφή +15%)"
+  },
+  {
+   "t": "2026-12-17T03:08:13Z",
+   "msg": "ΚΛΕΙΣΙΜΟ AgenTWO [SpyDefiLive] — SL -40% — -9.96$ (κορυφή +29%)"
   }
  ],
- "last_run": "2026-12-17T03:06:16Z",
+ "last_run": "2026-12-17T03:08:13Z",
  "next_id": 1651,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -50970,8 +50969,8 @@
    "last_id": 50835,
    "posts": 5525,
    "calls": 4558,
-   "pnl": 513561.333,
-   "trades": 1285,
+   "pnl": 513551.3724,
+   "trades": 1286,
    "wins": 309,
    "dupes": 1214
   },
