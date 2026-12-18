@@ -20847,7 +20847,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 27397,
+  "scans": 27399,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 78,
@@ -20855,14 +20855,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-14T12:13:55Z",
-   615099.6754
-  ],
-  [
-   "2026-12-14T12:15:05Z",
-   615099.6173
-  ],
   [
    "2026-12-14T12:15:55Z",
    615099.3718
@@ -40854,13 +40846,17 @@
   [
    "2026-12-18T07:39:41Z",
    1843167.6296
+  ],
+  [
+   "2026-12-18T07:40:44Z",
+   1843167.6296
+  ],
+  [
+   "2026-12-18T07:41:41Z",
+   1843167.6296
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-16T19:27:03Z",
-   "msg": "ΚΛΕΙΣΙΜΟ NOAH — SL -40% — -4.46$ (κορυφή +17%)"
-  },
   {
    "t": "2026-12-16T19:29:12Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα deg [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -42056,13 +42052,49 @@
   {
    "t": "2026-12-18T07:32:45Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Niko [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-18T07:40:44Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SEND [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-18T07:39:41Z",
- "next_id": 3051,
+ "last_run": "2026-12-18T07:41:41Z",
+ "next_id": 3052,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [],
+ "shadow": [
+  {
+   "id": 3051,
+   "kind": "call",
+   "mint": "BuZEregWkqnijBc5h5beCaKv14WqBT1vaMjefea376m",
+   "name": "SEND",
+   "channel": "SpyDefiLive",
+   "entry_market": 1.575743865e-05,
+   "entry": 1.6387736196e-05,
+   "notional": 10.0,
+   "entry_time": "2026-12-18T07:40:44Z",
+   "entry_ts": 1797579644,
+   "pool": "7D3KY1ZUfDwHQn7zdmvcNZLwYVF9Ecg4AJG6N6Chhys7",
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "insiders": {
+    "CVPhbRHpz4QTyBj3kNakxqXfLJGVX6y3NvVh5zv1wibW": 3195.4,
+    "8pGFU4LFuCV23Pm1oPExMeC9AyMKJe8oeZ7q93G7Xv6V": 2401.43,
+    "J2wmNpBicpjpNXvpBzrN3GpBnemFGsfZCdjwWBRchUmL": 2006.1,
+    "93b8iaciA7r5g4dWNAVXcqv4YVaRX8UX1KmxztKa976o": 1990.92,
+    "AQdxHxEwSkcbrmu3Df1AdYzDQCGWPU6o4Jkp3JFW3DCG": 1939.85
+   },
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": -36.2,
+   "value": -4.1068,
+   "missing": 0,
+   "last_pct": -36.16
+  }
+ ],
  "events": [],
  "seen_mints": {
   "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111": 1797510322,
@@ -42528,7 +42560,8 @@
   "9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump": 1797574858,
   "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump": 1797574978,
   "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump": 1797578922,
-  "EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump": 1797579165
+  "EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump": 1797579165,
+  "BuZEregWkqnijBc5h5beCaKv14WqBT1vaMjefea376m": 1797579644
  },
  "last_dump_check": 1797574500,
  "shield": {
@@ -107866,30 +107899,6 @@
    "first": "2026-12-13T06:11:46Z",
    "last": "2026-12-16T12:04:05Z"
   },
-  "649ot18fccD6Mc9V4aHWTdoSVCuqAEtg9aWuxBA9cRoU": {
-   "n": 1,
-   "usd": 171.51,
-   "mints": [
-    "5Mv8AyAFvaEJwypHWdCwxDJ6PJb3rCFsZHcXciRFjvwj"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:53:12Z",
-   "last": "2026-12-13T06:53:12Z"
-  },
-  "2SEHZgVV4qSyn2DnKZzY6WBACrxztunufZ8LSfMLZuFc": {
-   "n": 1,
-   "usd": 170.58,
-   "mints": [
-    "5Mv8AyAFvaEJwypHWdCwxDJ6PJb3rCFsZHcXciRFjvwj"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:53:12Z",
-   "last": "2026-12-13T06:53:12Z"
-  },
   "4cktBDSPQjBvDXm3iDgNmHkCjxL7DvH8hSv2f7pyJeTd": {
    "n": 2,
    "usd": 528.75,
@@ -107902,42 +107911,6 @@
    ],
    "first": "2026-12-13T06:55:53Z",
    "last": "2026-12-13T07:55:53Z"
-  },
-  "Eq1kGbxp8eEniajY1DtVbTxQYQbP7cAQ1wSYDw6jiuzY": {
-   "n": 1,
-   "usd": 370.77,
-   "mints": [
-    "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:55:53Z",
-   "last": "2026-12-13T06:55:53Z"
-  },
-  "8opkeqgLwN73ywvSxEoMJ52YprtkzVtr6jUngvwpik2w": {
-   "n": 1,
-   "usd": 272.35,
-   "mints": [
-    "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:55:53Z",
-   "last": "2026-12-13T06:55:53Z"
-  },
-  "BFKmzkyWS29cziDJus5yhV3sckcnwueYNuzYcUxpA7G3": {
-   "n": 1,
-   "usd": 287.26,
-   "mints": [
-    "C2mUbvpCzevvorCs1vQX2dvTYUnxddGQ8LQGLxzQpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T07:01:52Z",
-   "last": "2026-12-13T07:01:52Z"
   },
   "1bMC48CTQUC5SHBLNdyyYM8ziesU25KPHzBeq7gcCrK": {
    "n": 1,
@@ -133592,6 +133565,66 @@
    ],
    "first": "2026-12-18T07:32:45Z",
    "last": "2026-12-18T07:32:45Z"
+  },
+  "CVPhbRHpz4QTyBj3kNakxqXfLJGVX6y3NvVh5zv1wibW": {
+   "n": 1,
+   "usd": 3195.4,
+   "mints": [
+    "BuZEregWkqnijBc5h5beCaKv14WqBT1vaMjefea376m"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-18T07:40:44Z",
+   "last": "2026-12-18T07:40:44Z"
+  },
+  "8pGFU4LFuCV23Pm1oPExMeC9AyMKJe8oeZ7q93G7Xv6V": {
+   "n": 1,
+   "usd": 2401.43,
+   "mints": [
+    "BuZEregWkqnijBc5h5beCaKv14WqBT1vaMjefea376m"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-18T07:40:44Z",
+   "last": "2026-12-18T07:40:44Z"
+  },
+  "J2wmNpBicpjpNXvpBzrN3GpBnemFGsfZCdjwWBRchUmL": {
+   "n": 1,
+   "usd": 2006.1,
+   "mints": [
+    "BuZEregWkqnijBc5h5beCaKv14WqBT1vaMjefea376m"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-18T07:40:44Z",
+   "last": "2026-12-18T07:40:44Z"
+  },
+  "93b8iaciA7r5g4dWNAVXcqv4YVaRX8UX1KmxztKa976o": {
+   "n": 1,
+   "usd": 1990.92,
+   "mints": [
+    "BuZEregWkqnijBc5h5beCaKv14WqBT1vaMjefea376m"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-18T07:40:44Z",
+   "last": "2026-12-18T07:40:44Z"
+  },
+  "AQdxHxEwSkcbrmu3Df1AdYzDQCGWPU6o4Jkp3JFW3DCG": {
+   "n": 1,
+   "usd": 1939.85,
+   "mints": [
+    "BuZEregWkqnijBc5h5beCaKv14WqBT1vaMjefea376m"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-18T07:40:44Z",
+   "last": "2026-12-18T07:40:44Z"
   }
  },
  "repeat_wallets": 466,
