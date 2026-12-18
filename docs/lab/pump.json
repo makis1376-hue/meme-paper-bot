@@ -20847,7 +20847,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 27409,
+  "scans": 27411,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 78,
@@ -20855,14 +20855,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-14T12:26:00Z",
-   615098.0729
-  ],
-  [
-   "2026-12-14T12:27:04Z",
-   615098.3897
-  ],
   [
    "2026-12-14T12:27:56Z",
    615098.0508
@@ -40854,6 +40846,14 @@
   [
    "2026-12-18T07:52:37Z",
    1843167.6296
+  ],
+  [
+   "2026-12-18T07:53:31Z",
+   1843167.6296
+  ],
+  [
+   "2026-12-18T07:54:12Z",
+   1843167.6296
   ]
  ],
  "log": [
@@ -42058,7 +42058,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Underdog [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-18T07:52:37Z",
+ "last_run": "2026-12-18T07:54:12Z",
  "next_id": 3054,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -42088,42 +42088,11 @@
     "AQdxHxEwSkcbrmu3Df1AdYzDQCGWPU6o4Jkp3JFW3DCG": 1939.85
    },
    "cluster_pct": null,
-   "peak_pct": 0.0,
+   "peak_pct": 7.8,
    "low_pct": -37.3,
-   "value": -1.4355,
+   "value": -0.053,
    "missing": 0,
-   "last_pct": -7.22
-  },
-  {
-   "id": 3052,
-   "kind": "call",
-   "mint": "GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs",
-   "name": "PEERSWAP",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 2.566955517e-05,
-   "entry": 2.66963373768e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-18T07:50:06Z",
-   "entry_ts": 1797580206,
-   "pool": "FGsyWAFM493yNZB98EoHh4pFySwktdEMYKxnNgeNLdTK",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ρηχό pool",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 752.09,
-    "6p7vb4gzyafptBJeS7wRNoCZQkGApZrDYYfAaVXpcHJu": 278.71,
-    "5tW3c45UoB2zjchZbhRp7WRc6yyJX2fUHSgqAtLXzRjZ": 218.71,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 202.23,
-    "7ZyvHRoK1pdgchs2C3i5fBTgatfQaeCUMETHHqjLUVKU": 119.45
-   },
-   "cluster_pct": null,
-   "peak_pct": 53.4,
-   "low_pct": 0.0,
-   "value": 3.2153,
-   "missing": 0,
-   "last_pct": 43.17
+   "last_pct": 7.76
   }
  ],
  "events": [],
@@ -42600,8 +42569,8 @@
  "shield": {
   "taken": 920,
   "taken_pnl": 1843067.2206,
-  "blocked": 2130,
-  "blocked_pnl": 91359.5529,
+  "blocked": 2131,
+  "blocked_pnl": 91371.6179,
   "cluster_n": 9,
   "cluster_pnl": -24.5217
  },
@@ -94709,6 +94678,31 @@
    "pnl_pct": -64.22,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3052,
+   "kind": "call",
+   "mint": "GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs",
+   "name": "PEERSWAP",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-12-18T07:50:06Z",
+   "entry_market": 2.566955517e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 139.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-18T07:54:12Z",
+   "exit_market": 6.136e-05,
+   "pnl": 12.065,
+   "pnl_pct": 120.65,
+   "reason": "TP +100%",
+   "hold_min": 4.1
   }
  ],
  "wallets": {
