@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="el"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Γραφείο">
+<meta name="theme-color" content="#EEF1F5">
+<title>Το γραφείο του εργαστηρίου</title>
+<meta name="description" content="Ισομετρικό γραφείο paper trading: το αφεντικό και το ταμείο στο κέντρο, οι agents ως μικρά ρομπότ γύρω του.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{
+  --bg:#EEF1F5; --card:#FFFFFF; --card2:#F3F6F9; --ink:#17212B; --muted:#6A7885; --line:#DDE4EB;
+  --gain:#1E9A62; --loss:#D8483E; --flat:#9AA7B4; --gold:#D79A1E; --gold2:#F2C14E;
+  --floor:#F8FAFC; --grid:#E1E8EE; --wallL:#FFFFFF; --wallR:#EDF1F5; --edge:#CBD5DE; --board:#FFFFFF; --shadow:rgba(40,60,80,.14);
+  --term:#121A22; --termink:#C9E6D6; --head:#F7FAFC; --visor:#1B2A38;
+  --f-head:"Space Grotesk","Segoe UI",system-ui,sans-serif; --f-body:"Inter",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0D141A; --card:#16212B; --card2:#1D2B37; --ink:#E8EEF3; --muted:#93A3B2; --line:#2A3947;
+  --gain:#42C58A; --loss:#F0716A; --flat:#6B7B8A; --gold:#E7B04A; --gold2:#F2C14E;
+  --floor:#1A2733; --grid:#243443; --wallL:#223142; --wallR:#1B2836; --edge:#34485B; --board:#16212B; --shadow:rgba(0,0,0,.4);
+  --term:#0A1015; --termink:#BFE3CF; --head:#DDE7EF; --visor:#0C141B; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D141A; --card:#16212B; --card2:#1D2B37; --ink:#E8EEF3; --muted:#93A3B2; --line:#2A3947;
+  --gain:#42C58A; --loss:#F0716A; --flat:#6B7B8A; --gold:#E7B04A; --gold2:#F2C14E;
+  --floor:#1A2733; --grid:#243443; --wallL:#223142; --wallR:#1B2836; --edge:#34485B; --board:#16212B; --shadow:rgba(0,0,0,.4);
+  --term:#0A1015; --termink:#BFE3CF; --head:#DDE7EF; --visor:#0C141B; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--f-body);padding-block:12px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h2{font-family:var(--f-head);margin:0;font-size:16px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.top b{font-family:var(--f-head);color:var(--ink);letter-spacing:.08em}
+.num{font-variant-numeric:tabular-nums}
+.pos{color:var(--gain)}.neg{color:var(--loss)}.zero{color:var(--muted)}
+.card{background:var(--card);border-radius:16px;padding:14px;box-shadow:0 6px 20px -10px var(--shadow)}
+.scene{padding:6px 4px 10px;position:relative}
+.scene .cap{display:flex;justify-content:space-between;gap:8px;padding:6px 10px 0;font-size:12px;color:var(--muted)}
+svg.office{display:block;width:100%;height:auto;touch-action:manipulation}
+.office text{font-family:var(--f-body)}
+.office .nm{font:600 8.5px var(--f-body);fill:var(--ink)}
+.office .pl{font:600 8px var(--f-body);font-variant-numeric:tabular-nums}
+.office .wl{font:600 7px var(--f-body);fill:var(--muted);letter-spacing:.08em}
+.office .wn{font:700 11px var(--f-head);fill:var(--ink)}
+.office .wv{font:700 13px var(--f-head);font-variant-numeric:tabular-nums}
+.office .amt{font:700 13px var(--f-head);fill:var(--ink);font-variant-numeric:tabular-nums}
+.office .amtl{font:700 6.5px var(--f-head);fill:var(--muted);letter-spacing:.12em}
+.office .bub{font:500 7.5px var(--f-body);fill:var(--ink)}
+.node{cursor:pointer;outline:none}
+.node:focus-visible .sel{stroke:var(--ink);stroke-width:1.5}
+.bob{animation:bob 2.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
+@media (prefers-reduced-motion: reduce){.bob{animation:none}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:380px){.duo{grid-template-columns:1fr}}
+.call{border:0;border-radius:16px;padding:12px 14px;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--card);box-shadow:0 6px 20px -10px var(--shadow);min-width:0}
+.call .k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.call .n{font-family:var(--f-head);font-weight:700;font-size:17px;margin-top:2px;overflow-wrap:anywhere}
+.call .v{font-size:20px;font-weight:600}
+.call.best .v{color:var(--gain)}.call.worst .v{color:var(--loss)}
+.sub{color:var(--muted);font-size:13px;margin-top:2px}
+.say{background:var(--card2);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14px;overflow-wrap:anywhere}
+.who{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.who .pl2{font-family:var(--f-head);font-size:24px;font-weight:700;white-space:nowrap}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.kv div{background:var(--card2);border-radius:10px;padding:8px 10px;min-width:0}
+.kv small,.sec small,.strat small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.sec{margin-top:12px}.strat{margin-top:12px;font-size:14px}
+.row2{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:5px 0;border-top:1px solid var(--line)}
+.row2 span:first-child{min-width:0;overflow-wrap:anywhere}
+.spark{display:block;width:100%;height:46px;margin-top:12px}
+.track{margin-top:8px;display:flex;flex-direction:column}
+.tr{display:grid;grid-template-columns:12px minmax(0,1fr) 64px;gap:10px;align-items:center;padding:8px 0;border:0;border-top:1px solid var(--line);background:none;font:inherit;color:inherit;text-align:left;width:100%;cursor:pointer}
+.tr:first-child{border-top:0}
+.dot{width:10px;height:10px;border-radius:50%}
+.tr .n{font-size:14px;font-weight:500;overflow-wrap:anywhere}
+.tr .m{font-size:12px;color:var(--muted)}
+.tr .v{text-align:right;font-weight:600;font-size:14px}
+.bar{position:relative;height:5px;background:var(--card2);border-radius:3px;margin-top:5px}
+.bar:after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--line)}
+.bar i{position:absolute;top:0;bottom:0;border-radius:3px}
+.stat{display:grid;grid-template-columns:1fr auto;gap:6px 12px;margin-top:8px;font-size:14px}
+.stat span:nth-child(odd){color:var(--muted)}.stat span:nth-child(even){text-align:right;font-weight:500}
+.okbar{height:6px;border-radius:3px;background:var(--card2);margin-top:10px;overflow:hidden}.okbar i{display:block;height:100%;background:var(--gain)}
+.term{background:var(--term);color:var(--termink);border-radius:16px;padding:12px 14px;font:12px/1.55 ui-monospace,Menlo,Consolas,monospace}
+.term h2{color:#8FA3B3;font:600 11px var(--f-body);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.term div.l{overflow-wrap:anywhere}.term .t{color:#6F8596}.term .a{color:#F2C14E}
+.foot{color:var(--muted);font-size:12px;text-align:center}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style></head><body>
+<div class="wrap">
+  <div class="top"><b>ΓΡΑΦΕΙΟ</b><span id="snap">φορτώνει…</span></div>
+  <section class="card scene" aria-label="Το γραφείο">
+    <svg class="office" id="office" viewBox="0 62 460 376" role="img" aria-label="Ισομετρικό γραφείο με τους agents γύρω από το αφεντικό"></svg>
+    <div class="cap"><span id="cap1"></span><span id="cap2"></span></div>
+  </section>
+  <div class="duo" id="duo"></div>
+  <section class="card" id="detail" aria-live="polite"></section>
+  <section class="card"><h2>Παρακολούθηση agents</h2><div class="sub">Κέρδος ή ζημιά από το αρχικό 100$. Λίγα trades δεν αποδεικνύουν τίποτα ακόμα.</div><div class="track" id="track"></div></section>
+  <section class="card"><h2>Κατάσταση συστήματος</h2><div class="stat" id="stat"></div><div class="okbar"><i id="okbar" style="width:0"></i></div></section>
+  <section class="term"><h2>Μηνύματα προς το αφεντικό</h2><div id="feed"></div></section>
+  <div class="foot">Paper trading. Δεν υπάρχουν πραγματικά λεφτά. Το live είναι κλειστό.</div>
+</div>
+<script>
+const META=[{"k":"compress_calm_t2","n":"Compression · ήρεμη + trail 2","d":"Compression μόνο όταν η αγορά του BTC είναι ήρεμη, με πιο γρήγορη έξοδο (trailing 2×ATR). Η πιο σταθερή: θετική 4/5 χρόνια, πτώση έως −22%.","act":true,"start":"2026-11-27"},{"k":"compress_vol2","n":"Compression · όγκος 2×","d":"Compression με αυστηρότερο όγκο (2× αντί 1,5×). Backtest 2022–2026: ~35%/χρόνο, πτώση έως −26%.","act":true,"start":"2026-11-27"},{"k":"down4","n":"4 πτώσεις στις 5 (13 ETF)","d":"Κανόνας του Connors σε 13 ETF (μετοχές ΗΠΑ, κλάδοι, χώρες, ομόλογα, χρυσός). Όταν ένα ETF έχει ανοδική μεγάλη τάση (πάνω από τον μέσο 200 ημερών) αλλά έκλεισε πτωτικά σε τουλάχιστον 4 από τις 5 τελευταίες μέρες και είναι κάτω από τον μέσο 5 ημερών, το αγοράζει στο κλείσιμο. Πουλά μόλις κλείσει πάνω από τον μέσο 5 ημερών. Χωρίς stop, έως 5 θέσεις των 20%. Εκτός δείγματος 2021–2026: PF 1,70 σε 558 trades, 69% κερδισμένα, χειρότερη πτώση −10,5%, ~1–2 trades την εβδομάδα.","act":true,"start":"2026-12-12"},{"k":"fast15","n":"Γρήγορο breakout 15′ (crypto)","d":"ΠΕΙΡΑΜΑ ΣΥΧΝΩΝ TRADES. Κάθε 15 λεπτά κοιτάει BTC, ETH, SOL: αν η τιμή σπάσει το υψηλό των τελευταίων 5 ωρών σε ανοδική τάση, αγοράζει (long)· αν σπάσει το χαμηλό σε πτωτική τάση, πουλάει ανοιχτά (short). Κλείνει πάντα μετά από 3 ώρες, χωρίς stop. 1/3 του κεφαλαίου ανά coin, κόστος 0,06% σε κάθε πλευρά. Το backtest λέει ότι μετά τα κόστη βγαίνει γύρω στο μηδέν — εδώ το ελέγχουμε σε λίγες μέρες (~5–10 trades τη μέρα).","act":true,"start":"2026-12-18"},{"k":"hlp","n":"HLP vault","d":"Δεν κάνει trades: δείχνει τι θα έβγαζαν 100$ κατατεθειμένα στο HLP, τον market maker του Hyperliquid (κερδίζει από spreads και liquidations, χάνει σε κακές μέρες). Ενημερώνεται κάθε ώρα. Στην πραγματικότητα τα χρήματα κλειδώνουν 4 μέρες.","act":true,"start":"2026-11-28"},{"k":"ibs","n":"IBS Nasdaq (QQQ)","d":"Nasdaq (QQQ), Internal Bar Strength. Λίγο πριν το κλείσιμο (22:40–23:00) αγοράζει όταν η τιμή είναι στο κάτω 20% του εύρους της ημέρας. Πουλάει όταν κλείσει στο πάνω 20% του εύρους ή μετά από 10 μέρες. Χωρίς φίλτρο τάσης. Backtest 2022–2026: PF 1,42, 138 trades, πτώση έως −18%.","act":true,"start":"2026-12-03"},{"k":"ibs5","n":"IBS 5 ημερών (QQQ+SPY)","d":"Μετράει πού κλείνει η τιμή μέσα στο εύρος των 5 τελευταίων ημερών (0 = στο χαμηλότερο σημείο, 1 = στο υψηλότερο). Όταν το QQQ ή το SPY έχει ανοδική μεγάλη τάση (πάνω από τον μέσο 200 ημερών) και κλείνει στο κάτω 15% του εύρους 5 ημερών, το αγοράζει στο κλείσιμο. Πουλά μόλις κλείσει πάνω από το χθεσινό υψηλό. Χωρίς stop, 50% του κεφαλαίου ανά ETF. Εκτός δείγματος 2018–2026: PF 2,05 σε 203 trades, 77% κερδισμένα, χειρότερη πτώση −10,9%, ~0,5 trades την εβδομάδα.","act":true,"start":"2026-12-16"},{"k":"lev3","n":"RSI(2) με μόχλευση 3x","d":"ΠΕΙΡΑΜΑ ΥΨΗΛΟΥ ΡΙΣΚΟΥ. Ίδια λογική με το RSI(2): όταν το Nasdaq (QQQ), τα τσιπ (SOXX) ή το S&P (SPY) πέσουν απότομα για 1–2 μέρες ενώ η μεγάλη τάση είναι ανοδική, αγοράζει το αντίστοιχο ETF με 3x μόχλευση (TQQQ, SOXL, UPRO). Πουλά μόλις ο δείκτης ανακάμψει ή σε 10 μέρες. Έως 2 θέσεις των 50%, χωρίς stop. Backtest εκτός δείγματος 2021–2026: PF 2,48, 130 trades, 70% κερδισμένα· αλλά στο 2011–2020 είχε πτώση −45%. ~2 trades τον μήνα.","act":true,"start":"2026-12-18"},{"k":"ndxmr","n":"Βουτιές μετοχών Nasdaq-100","d":"Από τις μετοχές του Nasdaq-100 κοιτάει μόνο τις πιο «νευρικές» (πάνω μισό σε διακύμανση). Όταν μία πέσει απότομα (RSI 3 ημερών κάτω από 10), βάζει εντολή αγοράς 1% κάτω από το χαμηλό της ημέρας για την επόμενη μέρα. Πουλά μόλις η τιμή ανέβει 1,75% πάνω από το χθεσινό κλείσιμο. Χωρίς stop, έως 10 θέσεις των 10%. Δουλεύει και σε πτωτική αγορά: εκτός δείγματος 2022–2026 PF 1,85 σε 865 trades, χειρότερη πτώση −9%, ~3 trades την εβδομάδα.","act":true,"start":"2026-12-08"},{"k":"newhigh","n":"Νέο υψηλό 20 ημερών (crypto)","d":"Momentum σε 11 coins του Hyperliquid. Κάθε μέρα μετά τις 02:05 (ώρα Ελλάδας) κρατά 1/11 του κεφαλαίου σε όποιο coin έκλεισε στο υψηλότερο σημείο των τελευταίων 20 ημερών, μόνο όταν το BTC είναι πάνω από τον μέσο 100 ημερών. Πουλάει την πρώτη μέρα που το coin δεν κλείνει σε νέο υψηλό ή το BTC πέσει κάτω από τον μέσο. Backtest 2025–2026: PF 1,5, 232 trades, πτώση έως −15%. Κερδίζει σε λίγους μήνες με δυνατή τάση.","act":true,"start":"2026-12-05"},{"k":"orb","n":"ORB Nasdaq (QQQ)","d":"Nasdaq (QQQ). Στις 16:30 κοιτάει το πρώτο κερί 5 λεπτών: αν ανέβηκε αγοράζει, αν έπεσε κάνει short. Stop στο άλλο άκρο, στόχος 10× το ρίσκο, αλλιώς κλείνει στις 22:55. Έρευνα Zarattini & Aziz.","act":true,"start":"2026-11-27"},{"k":"rsi2","n":"RSI(2) Nasdaq (QQQ)","d":"Nasdaq (QQQ), στρατηγική Larry Connors. Λίγο πριν το κλείσιμο (22:40–23:00) αγοράζει όταν το RSI 2 ημερών πέσει κάτω από 20 και η αγορά είναι πάνω από τον μέσο 200 ημερών. Πουλάει όταν κλείσει πάνω από τον μέσο 5 ημερών ή μετά από 10 μέρες. Backtest 2022–2026: PF 2,0, 69 trades, πτώση έως −7%.","act":true,"start":"2026-12-02"},{"k":"rsi2c","n":"RSI(2) crypto","d":"RSI(2) του Connors σε 11 coins του Hyperliquid. Κάθε μέρα μετά τις 02:05 (ώρα Ελλάδας) αγοράζει 1/11 του κεφαλαίου σε όποιο coin έχει RSI 2 ημερών κάτω από 10, είναι πάνω από τον μέσο 200 ημερών, και μόνο όταν και το BTC είναι πάνω από τον μέσο 200. Πουλάει όταν κλείσει πάνω από τον μέσο 5 ημερών ή μετά από 10 μέρες. Backtest 2025–2026: PF 1,66, 112 trades, πτώση έως −7,5%.","act":true,"start":"2026-12-05"},{"k":"rsi2etf","n":"RSI(2) σε 25 αγορές","d":"Η στρατηγική RSI(2) του Connors σε 25 αγορές: μετοχές ΗΠΑ, κλάδοι, χώρες, χρυσός, ασήμι, πετρέλαιο, ομόλογα, ακίνητα. Αγοράζει μια αγορά που έπεσε απότομα για 1–2 μέρες ενώ η μεγάλη τάση της είναι ανοδική, και πουλά μόλις ανακάμψει (ή σε 10 μέρες). Έως 5 θέσεις των 20%. Εκτός δείγματος 2022–2026: PF 1,65 σε 913 trades, 68% κερδισμένα, ~3–4 trades την εβδομάδα.","act":true,"start":"2026-12-07"},{"k":"surge","n":"Ακραία άνοδος 2 ημερών (crypto)","d":"Momentum 2 ημερών σε 11 coins του Hyperliquid. Κάθε μέρα μετά τις 02:05 (ώρα Ελλάδας) αγοράζει 1/11 του κεφαλαίου σε όποιο coin ανέβηκε χθες πάνω από 2 τυπικές αποκλίσεις σε σχέση με τις 30 προηγούμενες μέρες, μόνο όταν το BTC είναι πάνω από τον μέσο 100 ημερών. Πουλάει ακριβώς 2 μέρες μετά. Backtest 2025–2026: PF 1,79, 165 trades, πτώση έως −11%. Χάνει σε πτωτικές αγορές με ψεύτικες ανακάμψεις (2022).","act":true,"start":"2026-12-06"},{"k":"tsmom","n":"Τάση ανά coin","d":"Κάθε μέρα κοιτάει 11 μεγάλα coins: όσα έχουν ανοδική τάση (μέσος όρος 20 ημερών πάνω από 100 ημερών) τα κρατάει, τα υπόλοιπα όχι. Τα ήρεμα coins παίρνουν μεγαλύτερο κομμάτι, τα νευρικά μικρότερο. Όταν όλα πέφτουν, μένει σε μετρητά. Backtest 2021–2026: +6,6%/χρόνο, χειρότερη πτώση −27%.","act":true,"start":"2026-11-28"},{"k":"fx_rsi2","n":"Forex RSI(2) (πείραμα)","d":"ΠΕΙΡΑΜΑ ΜΕ ΠΡΟΒΛΕΨΗ ΓΡΑΜΜΕΝΗ ΕΞ ΑΡΧΗΣ. Έξι major ζεύγη forex σε ημερήσια κεριά. Αγοράζει μετά από απότομη πτώση μέσα σε ανοδική τάση (και το αντίστροφο), και βγαίνει όταν η τιμή γυρίσει. Το backtest βγήκε στο μηδέν μετά τα κόστη, οπότε περιμένουμε περίπου 0 ή ελαφρώς αρνητικό αποτέλεσμα. Τρέχει στο repo forex-paper-bo.","act":true,"start":"2026-12-18","u":"https://raw.githubusercontent.com/makis1376-hue/forex-paper-bo/main/docs/lab/fx_rsi2.json","ttl":18000}];
+const SHORT={fx_rsi2:"Forex",orb:"ORB",rsi2etf:"RSI 25",rsi2:"RSI2",ibs:"IBS",ibs5:"IBS5",rsi2c:"RSI-C",newhigh:"Υψηλό",surge:"Surge",ndxmr:"NDX",down4:"4 στις 5",lev3:"3x",fast15:"Fast15",tsmom:"Τάση",hlp:"HLP",compress_vol2:"Cmp-Όγκος",compress_calm_t2:"Cmp-Ήρεμη"};
+const EPS=0.05,START=100,NS="http://www.w3.org/2000/svg";
+const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fmt=(x,d=2)=>x.toLocaleString("el-GR",{minimumFractionDigits:d,maximumFractionDigits:d});
+const sgn=x=>(x>0?"+":x<0?"−":"")+fmt(Math.abs(x));
+const cls=x=>x>EPS?"pos":x<-EPS?"neg":"zero";
+const col=x=>x>EPS?"var(--gain)":x<-EPS?"var(--loss)":"var(--flat)";
+function h(tag,c,txt,ch){const e=document.createElement(tag);if(c)e.className=c;if(txt!=null)e.textContent=txt;(ch||[]).forEach(x=>e.append(x));return e}
+function s(tag,a,txt){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e}
+const sh=a=>SHORT[a.k]||a.n, pl=a=>a.eq-START, traded=a=>a.nc>0||a.pos.length>0;
+function when(t){try{return new Date("2026-"+t+":00Z").toLocaleString("el-GR",{timeZone:"Europe/Athens",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}catch(e){return t}}
+function ago(sec){if(sec<90)return "πριν "+Math.round(sec)+" δλ";if(sec<5400)return "πριν "+Math.round(sec/60)+" λεπτά";return "πριν "+Math.round(sec/3600)+" ώρες"}
+
+// ρομπότ: σώμα στο χρώμα της κατάστασης, κεφάλι με visor, μάτια στο χρώμα της κατάστασης
+function robot(c,k,boss){
+  const g=s("g",{transform:`scale(${k||1})`});
+  g.append(s("ellipse",{cx:0,cy:13,rx:10,ry:3.6,fill:"var(--shadow)"}));
+  g.append(s("rect",{x:-6.5,y:-3,width:13,height:15,rx:5,fill:c}));
+  g.append(s("circle",{cx:-8.5,cy:4,r:2.6,fill:c}));g.append(s("circle",{cx:8.5,cy:4,r:2.6,fill:c}));
+  g.append(s("rect",{x:-8.5,y:-19,width:17,height:15,rx:6,fill:"var(--head)",stroke:"var(--edge)","stroke-width":.8}));
+  g.append(s("rect",{x:-6.5,y:-15.5,width:13,height:8,rx:3.5,fill:"var(--visor)"}));
+  g.append(s("circle",{cx:-2.6,cy:-11.5,r:1.5,fill:c==="var(--flat)"?"#9FB4C6":c}));g.append(s("circle",{cx:2.6,cy:-11.5,r:1.5,fill:c==="var(--flat)"?"#9FB4C6":c}));
+  g.append(s("line",{x1:0,y1:-19,x2:0,y2:-23,stroke:"var(--edge)","stroke-width":1}));g.append(s("circle",{cx:0,cy:-24,r:1.7,fill:boss?"var(--gold2)":c}));
+  if(boss)g.append(s("path",{d:"M-6 -20 L-6 -27 L-3 -23 L0 -29 L3 -23 L6 -27 L6 -20 Z",fill:"var(--gold2)",stroke:"var(--gold)","stroke-width":.8,"stroke-linejoin":"round"}));
+  return g}
+
+let curKey=null,SNAP="",lastD=[];
+function draw(D){
+  lastD=D;
+  const act=D,ranked=[...act].sort((a,b)=>pl(b)-pl(a)),best=ranked[0],worst=ranked[ranked.length-1];
+  const hasBest=pl(best)>EPS,hasWorst=pl(worst)<-EPS;
+  const total=act.reduce((t,a)=>t+a.eq,0),base=act.length*START,dpl=total-base;
+  document.getElementById("snap").textContent=SNAP;
+  const o=document.getElementById("office");o.replaceChildren();
+  const CX=230,CY=300,HW=222,HH=122,WH=100;
+  // τοίχοι
+  o.append(s("polygon",{points:`${CX-HW},${CY} ${CX},${CY-HH} ${CX},${CY-HH-WH} ${CX-HW},${CY-WH}`,fill:"var(--wallL)",stroke:"var(--edge)","stroke-width":1}));
+  o.append(s("polygon",{points:`${CX},${CY-HH} ${CX+HW},${CY} ${CX+HW},${CY-WH} ${CX},${CY-HH-WH}`,fill:"var(--wallR)",stroke:"var(--edge)","stroke-width":1}));
+  // πάτωμα + πλέγμα
+  o.append(s("polygon",{points:`${CX-HW},${CY} ${CX},${CY-HH} ${CX+HW},${CY} ${CX},${CY+HH}`,fill:"var(--floor)",stroke:"var(--edge)","stroke-width":1.2}));
+  o.append(s("polygon",{points:`${CX-HW},${CY} ${CX},${CY+HH} ${CX},${CY+HH+7} ${CX-HW},${CY+7}`,fill:"var(--wallR)",stroke:"var(--edge)","stroke-width":1}));
+  o.append(s("polygon",{points:`${CX},${CY+HH} ${CX+HW},${CY} ${CX+HW},${CY+7} ${CX},${CY+HH+7}`,fill:"var(--wallL)",stroke:"var(--edge)","stroke-width":1}));
+  for(let i=1;i<8;i++){const f=i/8;
+    o.append(s("line",{x1:CX-HW+f*HW,y1:CY-f*HH,x2:CX+f*HW,y2:CY+HH-f*HH,stroke:"var(--grid)","stroke-width":.8}));
+    o.append(s("line",{x1:CX-f*HW,y1:CY-f*HH,x2:CX+HW-f*HW,y2:CY+HH-f*HH,stroke:"var(--grid)","stroke-width":.8}));}
+  // πίνακες στους τοίχους
+  function wallBoard(side,label,a,ok,kind){
+    const w=92,hh=46;
+        const slope=side==="L"?-0.55:0.55;
+    // y στην αρχή του τοίχου: αριστερός τοίχος ξεκινά (CX-HW, CY-WH) και ανεβαίνει, δεξιός ξεκινά (CX, CY-HH-WH) και κατεβαίνει
+    const baseX=side==="L"?CX-HW:CX, baseY=side==="L"?CY-WH:CY-HH-WH;
+    const lx=side==="L"?26:26, ly=14;
+    const g=s("g",{transform:`matrix(1 ${slope} 0 1 ${baseX} ${baseY})`});
+    g.append(s("rect",{x:lx,y:ly,width:w,height:hh,rx:4,fill:"var(--board)",stroke:"var(--edge)","stroke-width":1}));
+    g.append(s("rect",{x:lx,y:ly,width:w,height:5,rx:2.5,fill:kind==="best"?"var(--gain)":"var(--loss)"}));
+    g.append(s("text",{x:lx+7,y:ly+17,class:"wl"},label));
+    g.append(s("text",{x:lx+7,y:ly+30,class:"wn"},ok?sh(a):"Κανένας"));
+    const v=s("text",{x:lx+7,y:ly+43,class:"wv",fill:ok?(kind==="best"?"var(--gain)":"var(--loss)"):"var(--muted)"},ok?sgn(pl(a))+"$":"—");g.append(v);
+    o.append(g)}
+  wallBoard("L","ΠΙΟ ΚΕΡΔΟΦΟΡΟΣ",best,hasBest,"best");
+  wallBoard("R","ΧΑΝΕΙ ΠΕΡΙΣΣΟΤΕΡΟ",worst,hasWorst,"worst");
+  // πλωτή ένδειξη "ζωντανά" στον τοίχο
+  // γραμμές δεδομένων προς το αφεντικό
+  const RX=140,RY=72,n=act.length,P={};
+  act.forEach((a,i)=>{const t=-Math.PI/2+i*2*Math.PI/n;P[a.k]={x:CX+RX*Math.cos(t),y:CY+RY*Math.sin(t),c:Math.cos(t),s:Math.sin(t)}});
+  act.forEach(a=>{const p=P[a.k];o.append(s("line",{x1:p.x,y1:p.y+8,x2:CX,y2:CY+8,stroke:"var(--grid)","stroke-width":1.2,"stroke-dasharray":"2 3"}))});
+  function packet(x1,y1,x2,y2,c,dur,delay,r){
+    const g=s("g",{transform:`translate(${x1} ${y1})`}),d=s("circle",{r:r||2.3,fill:c,cx:0,cy:0});g.append(d);
+    if(!calm)d.append(s("animateMotion",{dur:dur+"s",repeatCount:"indefinite",begin:"-"+delay+"s",path:`M0 0 L${x2-x1} ${y2-y1}`}));
+    return g}
+  act.forEach((a,i)=>{const p=P[a.k],busy=traded(a),c=col(pl(a));
+    o.append(packet(p.x,p.y+8,CX,CY+8,busy?c:"var(--flat)",busy?2.6+(i%4)*.3:6,(i*.7)%5));
+    if(busy)o.append(packet(p.x,p.y+8,CX,CY+8,c,2.6+(i%4)*.3,((i*.7)%5)+1.3))});
+  // επικοινωνία agent με agent
+  for(let i=0;i<n;i+=3){const A=P[act[i].k],B=P[act[(i+1)%n].k];
+    o.append(packet(A.x,A.y+8,B.x,B.y+8,"var(--gold)",3.4,i*.5,1.6));o.append(packet(B.x,B.y+8,A.x,A.y+8,"var(--gold)",3.4,i*.5+1.7,1.6))}
+  // το αφεντικό: πλατφόρμα, νομίσματα, ρομπότ με στέμμα
+  o.append(s("polygon",{points:`${CX-58},${CY+6} ${CX},${CY-24} ${CX+58},${CY+6} ${CX},${CY+36}`,fill:"var(--gold2)",opacity:.35,stroke:"var(--gold)","stroke-width":1.2}));
+  function coins(x,y,k){const g=s("g",{});for(let i=0;i<k;i++){const yy=y-i*4;g.append(s("ellipse",{cx:x,cy:yy+3,rx:7,ry:3,fill:"var(--gold)"}));g.append(s("rect",{x:x-7,y:yy-1,width:14,height:4,fill:"var(--gold)"}));g.append(s("ellipse",{cx:x,cy:yy-1,rx:7,ry:3,fill:"var(--gold2)",stroke:"var(--gold)","stroke-width":.6}))}return g}
+  o.append(coins(CX-36,CY+10,Math.max(2,Math.min(6,Math.round(total/300)))));o.append(coins(CX+36,CY+10,Math.max(2,Math.min(5,Math.round(total/350)))));
+  const bg=s("g",{transform:`translate(${CX} ${CY-4})`}),bb=s("g",{class:"bob"});bb.append(robot("var(--gold)",1.25,true));bg.append(bb);o.append(bg);
+  const pill=s("g",{});pill.append(s("rect",{x:CX-48,y:CY+20,width:96,height:30,rx:9,fill:"var(--card)",stroke:"var(--gold)","stroke-width":1.2}));
+  pill.append(s("text",{x:CX,y:CY+30,"text-anchor":"middle",class:"amtl"},"ΤΑΜΕΙΟ"));
+  pill.append(s("text",{x:CX,y:CY+44,"text-anchor":"middle",class:"amt"},fmt(total)+"$"));o.append(pill);
+  // οι agents
+  const nodes={},order=[...act].sort((a,b)=>P[a.k].y-P[b.k].y);
+  order.forEach((a,idx)=>{
+    const p=P[a.k],c=col(pl(a));
+    const g=s("g",{class:"node",tabindex:0,role:"button","aria-label":sh(a)+" "+sgn(pl(a))+" δολάρια",transform:`translate(${p.x} ${p.y})`});
+    g.append(s("polygon",{points:"-15,9 0,2 15,9 0,16",fill:"var(--card)",stroke:"var(--edge)","stroke-width":.8}));
+    g.append(s("polygon",{class:"sel",points:"-17,9 0,1 17,9 0,17",fill:"none",stroke:"none"}));
+    if(hasBest&&a===best)g.append(s("polygon",{points:"-17,9 0,1 17,9 0,17",fill:"none",stroke:"var(--gold)","stroke-width":2}));
+    if(hasWorst&&a===worst)g.append(s("polygon",{points:"-17,9 0,1 17,9 0,17",fill:"none",stroke:"var(--loss)","stroke-width":1.6,"stroke-dasharray":"3 2"}));
+    const bob=s("g",{class:"bob",style:`--d:-${(idx*.37).toFixed(2)}s`});bob.append(robot(c,.85));g.append(bob);
+    if(a.pos.length){g.append(s("circle",{cx:10,cy:-17,r:5.5,fill:"var(--gold)"}));g.append(s("text",{x:10,y:-14.5,"text-anchor":"middle",fill:"#fff",style:"font:700 7.5px var(--f-body)"},String(a.pos.length)))}
+    const side=p.c>0.35?1:p.c<-0.35?-1:0,anc=side>0?"start":side<0?"end":"middle";
+    const lx=side*17,ly=side===0?(p.s>0?30:-34):-3;
+    g.append(s("text",{x:lx,y:ly,"text-anchor":anc,class:"nm"},sh(a)));
+    g.append(s("text",{x:lx,y:ly+9.5,"text-anchor":anc,class:"pl",fill:c},sgn(pl(a))+"$"));
+    g.addEventListener("click",()=>select(a.k,true));
+    g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select(a.k,true)}});
+    o.append(g);nodes[a.k]=g});
+  window.__P=P;window.__nodes=nodes;
+  const bubL=s("g",{});o.append(bubL);window.__bub=bubL;
+  document.getElementById("cap1").textContent=act.length+" agents στη δουλειά";
+  document.getElementById("cap2").textContent=(dpl>=0?"+":"−")+fmt(Math.abs(dpl))+"$ ("+(dpl>=0?"+":"−")+fmt(Math.abs(dpl/base*100))+"%) από "+fmt(base,0)+"$";
+  // πιο κερδοφόρος / χάνει
+  const duo=document.getElementById("duo");duo.replaceChildren();
+  function callBox(kind,a,ok,label){const b=h("button","call "+kind);b.type="button";b.append(h("div","k",label),h("div","n",ok?sh(a):"Κανένας"),h("div","v num",ok?sgn(pl(a))+"$":"—"));if(ok)b.addEventListener("click",()=>select(a.k,true));return b}
+  duo.append(callBox("best",best,hasBest,"Πιο κερδοφόρος"),callBox("worst",worst,hasWorst,"Χάνει περισσότερο"));
+  // παρακολούθηση
+  const tk=document.getElementById("track");tk.replaceChildren();
+  const mx=Math.max(.5,...act.map(a=>Math.abs(pl(a))));
+  ranked.forEach(a=>{const p=pl(a),w=Math.min(50,Math.abs(p)/mx*50);
+    const b=h("button","tr");b.type="button";const d=h("div","dot");d.style.background=col(p);
+    const bar=h("div","bar"),f=document.createElement("i");f.style.cssText=`background:${col(p)};width:${w}%;${p>=0?"left:50%":"right:50%"}`;bar.append(f);
+    b.append(d,h("div",null,null,[h("div","n",(hasBest&&a===best?"★ ":"")+a.n),h("div","m",traded(a)?a.nc+" trades"+(a.pos.length?" · "+a.pos.length+" ανοιχτά":""):"χωρίς trade ακόμα"),bar]),h("div","v num "+cls(p),sgn(p)+"$"));
+    b.addEventListener("click",()=>select(a.k,true));tk.append(b)});
+  // κατάσταση συστήματος
+  const now=Date.now()/1000,online=act.filter(a=>a.lr&&now-a.lr<(a.ttl||900)).length;
+  const lastRun=Math.max(0,...act.map(a=>a.lr||0)),closed=act.reduce((t,a)=>t+a.nc,0),wins=act.reduce((t,a)=>t+a.w,0),openN=act.reduce((t,a)=>t+a.pos.length,0);
+  const st=document.getElementById("stat");st.replaceChildren();
+  [["Τελευταίος παλμός",lastRun?ago(now-lastRun):"—"],["Γύρος bot","κάθε ~5,5 ώρες"],["Forex agent","κάθε 4 ώρες"],["Agents σε λειτουργία",online+" / "+act.length],["Ανοιχτές θέσεις",String(openN)],["Κλειστά trades",closed+" ("+wins+" νίκες)"],["Live trading","ΚΛΕΙΣΤΟ"]].forEach(r=>{st.append(h("span",null,r[0]),h("span","num",r[1]))});
+  document.getElementById("okbar").style.width=(act.length?online/act.length*100:0)+"%";
+  // τερματικό
+  const fd=document.getElementById("feed");fd.replaceChildren();
+  const msgs=[];act.forEach(a=>(a.lg||[]).forEach(l=>msgs.push({a,t:l[0],m:l[1]})));
+  msgs.sort((x,y)=>y.t<x.t?-1:y.t>x.t?1:0);window.__msgs=msgs;
+  msgs.slice(0,12).forEach(m=>{const d=h("div","l");d.append(h("span","t",when(m.t)+" "),h("span","a","["+sh(m.a)+"] "),document.createTextNode(m.m));fd.append(d)});
+  if(!msgs.length)fd.append(h("div","l","Κανείς δεν έχει στείλει μήνυμα ακόμα."));
+  select(act.some(x=>x.k===curKey)?curKey:(hasBest?best.k:ranked[0].k));
+}
+function spark(hist,c){const W=300,H=46,v=hist.length>1?hist:[100,100],mn=Math.min(...v,99.9),mx=Math.max(...v,100.1),r=mx-mn||1;
+  const X=i=>i/(v.length-1)*(W-6)+3,Y=x=>H-4-(x-mn)/r*(H-8),sv=s("svg",{viewBox:`0 0 ${W} ${H}`,class:"spark",preserveAspectRatio:"none","aria-hidden":"true"});
+  sv.append(s("line",{x1:0,x2:W,y1:Y(100),y2:Y(100),stroke:"var(--line)","stroke-width":1,"stroke-dasharray":"3 3"}));
+  sv.append(s("polyline",{points:v.map((x,i)=>X(i).toFixed(1)+","+Y(x).toFixed(1)).join(" "),fill:"none",stroke:c,"stroke-width":2,"stroke-linejoin":"round","vector-effect":"non-scaling-stroke"}));return sv}
+function select(k,scroll){
+  const a=lastD.find(x=>x.k===k);if(!a)return;curKey=k;
+  document.querySelectorAll(".node .sel").forEach(r=>r.setAttribute("stroke","none"));
+  if(window.__nodes&&__nodes[k])__nodes[k].querySelector(".sel").setAttribute("stroke","var(--ink)");
+  const d=document.getElementById("detail");d.replaceChildren();const p=pl(a),last=a.lg&&a.lg[0];
+  d.append(h("div","who",null,[h("div",null,null,[h("h2",null,a.n),h("div","sub",(a.act?"Δουλεύει από ":"Σταματημένος από ")+a.start)]),h("div","pl2 num "+cls(p),sgn(p)+"$")]));
+  d.append(h("div","say",last?last[1]:"Δεν έχει στείλει αναφορά ακόμα."));if(last)d.lastChild.append(h("div","sub",when(last[0])));
+  const rate=a.nc?Math.round(a.w/a.nc*100)+"%":"—";
+  d.append(h("div","kv",null,[h("div",null,null,[h("small",null,"Αξία"),h("b","num",fmt(a.eq)+"$")]),h("div",null,null,[h("small",null,"Trades"),h("b","num",String(a.nc))]),h("div",null,null,[h("small",null,"Νίκες"),h("b","num",a.nc?a.w+" ("+rate+")":"—")])]));
+  if(a.h&&a.h.length>2)d.append(spark(a.h,col(p)));
+  if(a.d)d.append(h("div","strat",null,[h("small",null,"Τι κάνει"),h("span",null,a.d)]));
+  if(a.pos.length){const sec=h("div","sec",null,[h("small",null,"Ανοιχτές θέσεις")]);a.pos.forEach(x=>{const g=x.v-x.c;sec.append(h("div","row2",null,[h("span",null,x.n+(x.s>0?" · long":x.s<0?" · short":"")),h("span","num "+cls(g),sgn(g)+"$")]))});d.append(sec)}
+  if(a.tr.length){const sec=h("div","sec",null,[h("small",null,"Τελευταία trades")]);a.tr.slice(0,5).forEach(x=>sec.append(h("div","row2",null,[h("span",null,x.n+" · "+x.r),h("span","num "+cls(x.p),sgn(x.p)+"$")])));d.append(sec)}
+  else if(!a.pos.length)d.append(h("div","sub","Δεν έχει κάνει ακόμα κανένα trade."));
+  if(scroll)d.scrollIntoView({behavior:calm?"auto":"smooth",block:"start"})}
+
+// φούσκες ομιλίας: ένας agent «μιλάει» στο αφεντικό κάθε λίγα δευτερόλεπτα
+function talk(){
+  if(calm||!window.__msgs||!window.__msgs.length||document.hidden)return;
+  const m=__msgs[Math.floor(Math.random()*Math.min(__msgs.length,20))],p=__P[m.a.k];if(!p)return;
+  let txt=m.m.replace(/\s+/g," ");if(txt.length>34)txt=txt.slice(0,33)+"…";
+  const w=txt.length*3.9+12,x=Math.max(4,Math.min(460-w-4,p.x-w/2)),y=p.y-52;
+  const g=s("g",{});g.append(s("rect",{x,y,width:w,height:16,rx:6,fill:"var(--card)",stroke:"var(--edge)","stroke-width":.8}));
+  g.append(s("path",{d:`M${p.x-3} ${y+16} L${p.x} ${y+21} L${p.x+3} ${y+16}Z`,fill:"var(--card)",stroke:"var(--edge)","stroke-width":.8}));
+  g.append(s("rect",{x:p.x-4,y:y+14.5,width:8,height:3,fill:"var(--card)"}));
+  g.append(s("text",{x:x+6,y:y+11,class:"bub"},txt));
+  __bub.replaceChildren(g);setTimeout(()=>{if(g.parentNode)g.remove()},3600)}
+setInterval(talk,4200);
+
+const cost=x=>x.cost!=null?x.cost:x.notional!=null?x.notional:(x.last_pct>-99?x.value/(1+(x.last_pct||0)/100):x.value);
+function build(r,m){
+  const eq=r.balance+r.positions.reduce((t,x)=>t+x.value,0),cl=r.closed||[],hh=(r.equity_history||[]).map(x=>x[1]),step=Math.max(1,Math.floor(hh.length/72));
+  let hs=hh.filter((_,i)=>i%step===0).slice(-72).map(v=>Math.round(v*100)/100);if(hh.length)hs[hs.length-1]=Math.round(hh[hh.length-1]*100)/100;
+  return {k:m.k,n:m.n,d:m.d,act:m.act,start:m.start,ttl:m.ttl,lr:r.last_run?Date.parse(r.last_run)/1000:0,eq:Math.round(eq*100)/100,nc:cl.length,w:cl.filter(x=>x.pnl>0).length,h:hs,
+    pos:r.positions.map(x=>({n:String(x.name),s:(x.side===-1||x.side==="short")?-1:1,c:cost(x),v:x.value,t:String(x.entry_time).slice(5,16)})),
+    tr:cl.slice(-60).reverse().map(x=>({n:String(x.name),s:String(x.side||""),t:String(x.exit_time).slice(5,16),p:x.pnl,q:x.pnl_pct,r:String(x.reason)})),
+    lg:(r.log||[]).slice(-4).reverse().map(x=>[String(x.t).slice(5,16),String(x.msg)])}}
+async function load(){
+  const out=await Promise.all(META.map(async m=>{try{const res=await fetch((m.u||("lab/"+m.k+".json"))+"?t="+Date.now(),{cache:"no-store"});if(!res.ok)return null;return build(await res.json(),m)}catch(e){return null}}));
+  const D2=out.filter(Boolean),t=new Date().toLocaleTimeString("el-GR",{timeZone:"Europe/Athens",hour:"2-digit",minute:"2-digit"});
+  if(D2.length){SNAP="ζωντανά "+t;draw(D2)}else document.getElementById("snap").textContent="δεν φορτώνει, ξαναδοκίμασε"}
+load();setInterval(load,120000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
+</script></body></html>
