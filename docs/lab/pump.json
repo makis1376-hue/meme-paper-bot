@@ -20847,7 +20847,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 27314,
+  "scans": 27316,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 78,
@@ -20855,14 +20855,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-14T10:42:48Z",
-   615101.2768
-  ],
-  [
-   "2026-12-14T10:43:03Z",
-   615101.1079
-  ],
   [
    "2026-12-14T10:44:53Z",
    615101.3106
@@ -40854,13 +40846,17 @@
   [
    "2026-12-18T06:16:58Z",
    1843167.6296
+  ],
+  [
+   "2026-12-18T06:17:56Z",
+   1843167.6296
+  ],
+  [
+   "2026-12-18T06:18:58Z",
+   1843167.6296
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-16T19:01:59Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SANTA [GemsmineEth] — λίγα πορτοφόλια μάζεψαν πριν το call, συνδεδεμένα πορτοφόλια 30%"
-  },
   {
    "t": "2026-12-16T19:04:27Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα AI [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -42056,10 +42052,14 @@
   {
    "t": "2026-12-18T06:16:58Z",
    "msg": "ΚΛΕΙΣΙΜΟ NETWORK — κλείδωμα κέρδους (κορυφή +78%) — -0.03$ (κορυφή +78%)"
+  },
+  {
+   "t": "2026-12-18T06:18:58Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα e/opt [GemsmineEth] — φούσκωσε ήδη πριν το call, λίγα πορτοφόλια μάζεψαν πριν το call"
   }
  ],
- "last_run": "2026-12-18T06:16:58Z",
- "next_id": 3046,
+ "last_run": "2026-12-18T06:18:58Z",
+ "next_id": 3047,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -42120,9 +42120,39 @@
    "cluster_pct": null,
    "peak_pct": 86.5,
    "low_pct": -34.9,
-   "value": 6.1621,
+   "value": 4.7042,
    "missing": 0,
-   "last_pct": 75.09
+   "last_pct": 59.3
+  },
+  {
+   "id": 3046,
+   "kind": "call",
+   "mint": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
+   "name": "e/opt",
+   "channel": "GemsmineEth",
+   "entry_market": 9.335886529e-05,
+   "entry": 9.70932199016e-05,
+   "notional": 10.0,
+   "entry_time": "2026-12-18T06:18:58Z",
+   "entry_ts": 1797574738,
+   "pool": "2bvAvSgzeyPhDHcANU4bqWXhQyDkeUBfsKNysqMRLybz",
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "insiders": {
+    "HQrBSkh8VRqXWktpxDHjpHEdyqEz4GXy87tjemjWetVQ": 5528.86,
+    "3fjWRNd2Fkx7ze8fCfncYhDnQk9Eco54GAZcrYWnfnuS": 2763.02,
+    "HKLQ7dhcrsHcPbKN2Yc54n7jsXrnjGpAKBCD6mHhrNLe": 2762.29,
+    "6YfYfGfsaWffp4c74hxezXY56MAdtP5JXktkRcy17gSo": 2761.91,
+    "FLbD9DaWKNzG65VwYVy5JerqGdicNuYoVJTDNuMofpNM": 2761.91
+   },
+   "cluster_pct": null,
+   "peak_pct": 3.3,
+   "low_pct": 0.0,
+   "value": -0.4676,
+   "missing": 0,
+   "last_pct": 3.27
   }
  ],
  "events": [],
@@ -42589,7 +42619,8 @@
   "HhsCkw2t2kg1WMEsx9ubBmn6DXqoYZ8HUC91MHyGpump": 1797569576,
   "41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump": 1797570061,
   "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump": 1797572696,
-  "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump": 1797573782
+  "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump": 1797573782,
+  "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797574738
  },
  "last_dump_check": 1797574500,
  "shield": {
@@ -107749,66 +107780,6 @@
    "first": "2026-12-13T06:11:46Z",
    "last": "2026-12-16T12:04:05Z"
   },
-  "DsJfrmnGe7dCHTJw6jnPBBtv4nwunNt9nJMEB27bcajE": {
-   "n": 1,
-   "usd": 171.32,
-   "mints": [
-    "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:11:46Z",
-   "last": "2026-12-13T06:11:46Z"
-  },
-  "26PC8Vzj337iNoTKggPss2U95WgkxCDiGu1YfKdhqF9f": {
-   "n": 1,
-   "usd": 147.89,
-   "mints": [
-    "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:11:46Z",
-   "last": "2026-12-13T06:11:46Z"
-  },
-  "4nB4oW3kK2HUAWgfeipRfXqjH8poo3GZXuBLeTUXjK5W": {
-   "n": 1,
-   "usd": 172.24,
-   "mints": [
-    "FAmqa9a8wR22sTBzsrmgGahdoC9Vyc51myJnzJcEpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:11:46Z",
-   "last": "2026-12-13T06:11:46Z"
-  },
-  "91T7GLdJV8WTKHpTwuUKQkEudTcrJnZQhuUJtufh9Ezg": {
-   "n": 1,
-   "usd": 143.04,
-   "mints": [
-    "FAmqa9a8wR22sTBzsrmgGahdoC9Vyc51myJnzJcEpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:11:46Z",
-   "last": "2026-12-13T06:11:46Z"
-  },
-  "6j7YuVT3U8u3hnfZJSZKPXtwN8YTtfrew1rqGs8NWLf1": {
-   "n": 1,
-   "usd": 114.48,
-   "mints": [
-    "FAmqa9a8wR22sTBzsrmgGahdoC9Vyc51myJnzJcEpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-13T06:11:46Z",
-   "last": "2026-12-13T06:11:46Z"
-  },
   "5rJYTSfr7m66uq6fYsUXtV1Hf6G8fJKG5AXyuNg3xg4u": {
    "n": 1,
    "usd": 48.55,
@@ -133473,6 +133444,66 @@
    ],
    "first": "2026-12-18T06:03:02Z",
    "last": "2026-12-18T06:03:02Z"
+  },
+  "HQrBSkh8VRqXWktpxDHjpHEdyqEz4GXy87tjemjWetVQ": {
+   "n": 1,
+   "usd": 5528.86,
+   "mints": [
+    "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-18T06:18:58Z",
+   "last": "2026-12-18T06:18:58Z"
+  },
+  "3fjWRNd2Fkx7ze8fCfncYhDnQk9Eco54GAZcrYWnfnuS": {
+   "n": 1,
+   "usd": 2763.02,
+   "mints": [
+    "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-18T06:18:58Z",
+   "last": "2026-12-18T06:18:58Z"
+  },
+  "HKLQ7dhcrsHcPbKN2Yc54n7jsXrnjGpAKBCD6mHhrNLe": {
+   "n": 1,
+   "usd": 2762.29,
+   "mints": [
+    "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-18T06:18:58Z",
+   "last": "2026-12-18T06:18:58Z"
+  },
+  "6YfYfGfsaWffp4c74hxezXY56MAdtP5JXktkRcy17gSo": {
+   "n": 1,
+   "usd": 2761.91,
+   "mints": [
+    "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-18T06:18:58Z",
+   "last": "2026-12-18T06:18:58Z"
+  },
+  "FLbD9DaWKNzG65VwYVy5JerqGdicNuYoVJTDNuMofpNM": {
+   "n": 1,
+   "usd": 2761.91,
+   "mints": [
+    "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-18T06:18:58Z",
+   "last": "2026-12-18T06:18:58Z"
   }
  },
  "repeat_wallets": 466,
