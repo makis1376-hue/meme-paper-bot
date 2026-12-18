@@ -1019,3 +1019,19 @@ def test_fast15_short_breakdown_profits_when_price_falls():
     p = st["positions"][0]
     assert p["side"] == -1
     assert fast15._value(p, 180.0) > p["cost"]
+
+
+def test_nftdata_records_every_6h_and_survives_failed_source():
+    from datetime import datetime, timedelta, timezone
+    from bot import majors, nftdata
+    t = datetime(2026, 12, 18, 12, 0, tzinfo=timezone.utc)
+    st = majors.new_state(t, nftdata.EPOCH, "nftdata")
+    ok = lambda c: {"id": c, "floor_eth": 2.4, "floor_usd": 4300, "vol_usd": 1000, "sales_24h": 3, "holders": 10}
+    nftdata.cycle(st, t, coll_fn=ok, tok_fn=lambda: {"apecoin": 0.1})
+    assert len(st["data"]) == 1 and len(st["data"][0]["c"]) == 5
+    nftdata.cycle(st, t + timedelta(hours=1), coll_fn=ok, tok_fn=lambda: None)      # πολύ νωρίς
+    assert len(st["data"]) == 1
+    nftdata.cycle(st, t + timedelta(hours=7), coll_fn=lambda c: None, tok_fn=lambda: None)  # πηγή νεκρή
+    assert len(st["data"]) == 1 and st["balance"] == 100
+    nftdata.cycle(st, t + timedelta(hours=8), coll_fn=ok, tok_fn=lambda: None)
+    assert len(st["data"]) == 2

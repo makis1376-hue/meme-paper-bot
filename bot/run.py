@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import down4, ibs5, lev3, fast15, ndxmr, rsi2etf, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
+from . import down4, ibs5, lev3, fast15, nftdata, ndxmr, rsi2etf, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -258,12 +258,14 @@ MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           # 17/12/2026: πείραμα συχνών trades (breakout 15′ long/short, 3 ώρες· backtest ≈ 0 μετά τα κόστη)
           "fast15": ("Γρήγορο breakout 15′ (crypto)", fast15.EPOCH, fast15.cycle),
           "tsmom": ("Τάση ανά coin", tsmom.EPOCH, tsmom.cycle),
+          # 18/12/2026: κρυφός agent μόνο για δεδομένα NFT (floor, όγκος, tokens), χωρίς trades
+          "nftdata": ("NFT δεδομένα", nftdata.EPOCH, nftdata.cycle),
           "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
           "calls": ("Telegram calls", calls.EPOCH, calls.cycle),
           "pump": ("Pump & Dump", pump.EPOCH, pump.cycle)}
 # 28/11 βράδυ: τα meme bots σταμάτησαν να «μετράνε» — calls και pump τρέχουν κρυφά μόνο για δεδομένα
 # (στατιστικά καναλιών, ασπίδα, πορτοφόλια insiders)· calls_half/calls_tp50 και trench σταμάτησαν τελείως.
-HIDDEN = {"calls", "pump", "kol"}   # kol: 6/12 κρυφό — −144$ σε 42 trades· μένει για στατιστικά ανά KOL
+HIDDEN = {"calls", "pump", "kol", "nftdata"}   # kol: 6/12 κρυφό — −144$ σε 42 trades· μένει για στατιστικά ανά KOL
 for _k, _lbl in (("compress_vol2", "Compression · όγκος 2×"), ("compress_calm_t2", "Compression · ήρεμη αγορά + trail 2")):
     MAJORS[_k] = (_lbl, "2026-11-27-" + _k,
                   (lambda P: (lambda st: compress.cycle(st, P=P, shared=_CSH)))(compress.VARIANTS[_k]))
