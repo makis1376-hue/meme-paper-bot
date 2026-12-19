@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843046.1083775952,
+ "balance": 1843047.8676950415,
  "positions": [
   {
    "id": 3175,
@@ -29,38 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 6.6,
    "low_pct": -12.1,
-   "value": -0.6633,
+   "value": -0.572,
    "missing": 0,
-   "last_pct": 1.15
-  },
-  {
-   "id": 3178,
-   "kind": "call",
-   "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
-   "name": "NOVA",
-   "channel": "GemsmineEth",
-   "entry_market": 0.0005820589006,
-   "entry": 0.000605341256624,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T02:16:42Z",
-   "entry_ts": 1797646602,
-   "pool": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "8hZ9V8ZCv9MgNwW2XBhvXt2HDnrU19BnjAzbzFJ3XkDq": 1279.04,
-    "M3FziqUYEqqaqRpnvdgD6osWQjV31TFbzz6EfP8m4ks": 884.18,
-    "A9fm4CfZmT3JxrcH4ZcuyzGns26E8r7EZ8Fuy1cZNc2m": 792.9,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 573.52,
-    "6pRNLqEdhCFSFMCu3KnEjxBHTRydf87VBDKahLQPwsSz": 491.91
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 36.5,
-   "low_pct": 0.0,
-   "value": 1.7339,
-   "missing": 0,
-   "last_pct": 27.12
+   "last_pct": 2.14
   },
   {
    "id": 3181,
@@ -87,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 61.7,
    "low_pct": -29.0,
-   "value": 3.1637,
+   "value": 2.6713,
    "missing": 0,
-   "last_pct": 42.61
+   "last_pct": 37.27
   }
  ],
  "closed": [
@@ -21853,6 +21824,29 @@
    "pnl_pct": -47.16,
    "reason": "SL -40%",
    "hold_min": 18.0
+  },
+  {
+   "id": 3178,
+   "kind": "call",
+   "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+   "name": "NOVA",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-19T02:16:42Z",
+   "entry_market": 0.0005820589006,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 36.5,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T04:44:57Z",
+   "exit_market": 0.0007415,
+   "pnl": 1.7593,
+   "pnl_pct": 17.59,
+   "reason": "dump: οι insiders πούλησαν 51%",
+   "hold_min": 148.3
   }
  ],
  "seen": {},
@@ -21862,7 +21856,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28522,
+  "scans": 28524,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -21870,14 +21864,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T07:44:46Z",
-   615092.6992
-  ],
-  [
-   "2026-12-15T07:45:42Z",
-   615092.7413
-  ],
   [
    "2026-12-15T07:46:48Z",
    615092.5533
@@ -41869,13 +41855,17 @@
   [
    "2026-12-19T04:43:18Z",
    1843050.3427
+  ],
+  [
+   "2026-12-19T04:44:57Z",
+   1843050.5633
+  ],
+  [
+   "2026-12-19T04:45:17Z",
+   1843049.967
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T18:00:40Z",
-   "msg": "ΚΛΕΙΣΙΜΟ LAURA — χρόνος — +0.39$ (κορυφή +32%)"
-  },
   {
    "t": "2026-12-17T18:04:57Z",
    "msg": "ΑΓΟΡΑ BITCAT [GemsmineEth] — call @ 0.000155033 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
@@ -43071,9 +43061,13 @@
   {
    "t": "2026-12-19T04:17:12Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Quinn [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
+  },
+  {
+   "t": "2026-12-19T04:44:57Z",
+   "msg": "ΚΛΕΙΣΙΜΟ NOVA — dump: οι insiders πούλησαν 51% — +1.76$ (κορυφή +36%)"
   }
  ],
- "last_run": "2026-12-19T04:43:18Z",
+ "last_run": "2026-12-19T04:45:17Z",
  "next_id": 3186,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43134,9 +43128,9 @@
    "cluster_pct": null,
    "peak_pct": 86.9,
    "low_pct": -13.6,
-   "value": 4.1996,
+   "value": 4.2036,
    "missing": 0,
-   "last_pct": 53.83
+   "last_pct": 53.87
   },
   {
    "id": 3183,
@@ -43165,9 +43159,9 @@
    "cluster_pct": null,
    "peak_pct": 23.3,
    "low_pct": -13.0,
-   "value": 0.8844,
+   "value": 0.9044,
    "missing": 0,
-   "last_pct": 17.91
+   "last_pct": 18.13
   }
  ],
  "events": [],
@@ -43633,10 +43627,10 @@
   "88dJCtsYuGreUqhC4K4J3yZBhvNSwr1esHLkxZbhBAGS": 1797652594,
   "EUcTTDMKreEzEnWjspPZVMZn8UepoG8jsqsCx5dEpump": 1797653832
  },
- "last_dump_check": 1797655299,
+ "last_dump_check": 1797655497,
  "shield": {
-  "taken": 961,
-  "taken_pnl": 1842945.6989,
+  "taken": 962,
+  "taken_pnl": 1842947.4582,
   "blocked": 2217,
   "blocked_pnl": 232085619.7516,
   "cluster_n": 9,
