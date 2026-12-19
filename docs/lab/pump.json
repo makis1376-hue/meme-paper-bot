@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843047.8676950415,
+ "balance": 1843047.5888262915,
  "positions": [
   {
    "id": 3175,
@@ -29,38 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 6.6,
    "low_pct": -12.1,
-   "value": -1.4263,
+   "value": -1.3279,
    "missing": 0,
-   "last_pct": -7.12
-  },
-  {
-   "id": 3181,
-   "kind": "call",
-   "mint": "3JHrZ3jacqEnqHk5joNAdHo5fqz87dkAgjwPfF8ipump",
-   "name": "SANTA",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.687013862e-05,
-   "entry": 4.87449441648e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T03:19:11Z",
-   "entry_ts": 1797650351,
-   "pool": "HeFJ2oNzquZjiHGvNcMZRMWoaomUMUy4KXsx1pecA7ws",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 1236.11,
-    "Bm5t7UhPKq4Kc5tQxLMcxxgpTGaUZF4tmXE81XS2u1x4": 494.9,
-    "9CKg7znASG3hvoRvipyJM2PP9F2XAWggyUDNQ8MBmX5N": 350.27,
-    "AxWirsFCs3RnGWjznVTNz1eAf3hjq5csrHC1e6o6DBrX": 218.41,
-    "kEFiAX3jo5NmemysQov342TZ9mGh6yp92GDRjhA8XDf": 202.81
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 61.7,
-   "low_pct": -29.0,
-   "value": 1.0978,
-   "missing": 0,
-   "last_pct": 20.23
+   "last_pct": -6.05
   },
   {
    "id": 3186,
@@ -21870,6 +21841,29 @@
    "pnl_pct": 17.59,
    "reason": "dump: οι insiders πούλησαν 51%",
    "hold_min": 148.3
+  },
+  {
+   "id": 3181,
+   "kind": "call",
+   "mint": "3JHrZ3jacqEnqHk5joNAdHo5fqz87dkAgjwPfF8ipump",
+   "name": "SANTA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T03:19:11Z",
+   "entry_market": 4.687013862e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 61.7,
+   "low_pct": -29.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T05:12:38Z",
+   "exit_market": 4.936e-05,
+   "pnl": -0.2789,
+   "pnl_pct": -2.79,
+   "reason": "κλείδωμα κέρδους (κορυφή +62%)",
+   "hold_min": 113.5
   }
  ],
  "seen": {},
@@ -21879,7 +21873,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28546,
+  "scans": 28548,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -21887,14 +21881,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T08:08:33Z",
-   615090.3626
-  ],
-  [
-   "2026-12-15T08:09:54Z",
-   615090.8757
-  ],
   [
    "2026-12-15T08:10:58Z",
    615090.8757
@@ -41886,13 +41872,17 @@
   [
    "2026-12-19T05:10:38Z",
    1843046.8346
+  ],
+  [
+   "2026-12-19T05:11:40Z",
+   1843046.482
+  ],
+  [
+   "2026-12-19T05:12:38Z",
+   1843045.5563
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T18:07:30Z",
-   "msg": "ΑΓΟΡΑ DRUNKSANTA [SpyDefiLive] — call @ 3.08095e-06 · σημάδια: ρηχό pool"
-  },
   {
    "t": "2026-12-17T18:07:30Z",
    "msg": "ΚΛΕΙΣΙΜΟ DRUNKSANTA — rug (έφυγε η ρευστότητα) — -5.39$ (κορυφή +0%)"
@@ -43088,9 +43078,13 @@
   {
    "t": "2026-12-19T05:01:14Z",
    "msg": "ΑΓΟΡΑ MEMET [SpyDefiLive] — call @ 3.15986e-05 · καθαρό"
+  },
+  {
+   "t": "2026-12-19T05:12:38Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SANTA — κλείδωμα κέρδους (κορυφή +62%) — -0.28$ (κορυφή +62%)"
   }
  ],
- "last_run": "2026-12-19T05:10:38Z",
+ "last_run": "2026-12-19T05:12:38Z",
  "next_id": 3187,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43141,7 +43135,6 @@
   "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": 1797622386,
   "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797480182,
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797479701,
-  "4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump": 1797397840,
   "CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump": 1797397960,
   "2cwXckC4TeoGto8kiJSokqcYaxo4cMxtQkrmUuvKpump": 1797398278,
   "3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797398800,
@@ -43588,10 +43581,10 @@
   "EUcTTDMKreEzEnWjspPZVMZn8UepoG8jsqsCx5dEpump": 1797653832,
   "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe": 1797656474
  },
- "last_dump_check": 1797656980,
+ "last_dump_check": 1797657100,
  "shield": {
-  "taken": 962,
-  "taken_pnl": 1842947.4582,
+  "taken": 963,
+  "taken_pnl": 1842947.1793,
   "blocked": 2219,
   "blocked_pnl": 232085610.6327,
   "cluster_n": 9,
