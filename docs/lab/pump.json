@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843019.217572928,
+ "balance": 1843014.400203069,
  "positions": [
   {
    "id": 3208,
@@ -27,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 23.4,
    "low_pct": -4.1,
-   "value": -0.2911,
+   "value": -0.1073,
    "missing": 0,
-   "last_pct": 5.18
+   "last_pct": 7.17
   },
   {
    "id": 3211,
@@ -56,36 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.1,
    "low_pct": -3.5,
-   "value": -0.968,
+   "value": -0.8936,
    "missing": 0,
-   "last_pct": -2.15
-  },
-  {
-   "id": 3213,
-   "kind": "call",
-   "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
-   "name": "𝕏troverts",
-   "channel": "GemsmineEth",
-   "entry_market": 0.0001047641509,
-   "entry": 0.000108954716936,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T12:48:36Z",
-   "entry_ts": 1797684516,
-   "pool": "6wu1o5T26EA4oiLFEWfaZDSbkTQP4L37evpVoQH9DQ1V",
-   "flags": [],
-   "insiders": {
-    "745FP43y5aikw5UPZw8kn1WmQ9D3FU4Umx9wmYP7dXN": 104.96,
-    "K3MYdskxV4vnSDaF68dBuCeiYnmeSsZk2pn2y1AtVUb": 100.2,
-    "9PEAMTXwmvF6GJLRzpPMkVY7KeRu4FymXLXNDEY4pc3U": 100.1,
-    "9YTUgfgyAB25emAJC1PQfSscd1UZhKaV6QE3n72gp5fo": 97.64,
-    "DtT58xUiXA1w5A788qqdxi1fbK9c7FDqEX8QuB7d3dBf": 97.64
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 37.1,
-   "low_pct": -36.3,
-   "value": -4.1213,
-   "missing": 0,
-   "last_pct": -36.31
+   "last_pct": -1.35
   }
  ],
  "closed": [
@@ -22077,6 +22050,27 @@
    "pnl_pct": -4.07,
    "reason": "χρόνος",
    "hold_min": 360.8
+  },
+  {
+   "id": 3213,
+   "kind": "call",
+   "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
+   "name": "𝕏troverts",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-19T12:48:36Z",
+   "entry_market": 0.0001047641509,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 37.1,
+   "low_pct": -43.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T13:03:57Z",
+   "exit_market": 5.882e-05,
+   "pnl": -4.8174,
+   "pnl_pct": -48.17,
+   "reason": "SL -40%",
+   "hold_min": 15.4
   }
  ],
  "seen": {},
@@ -22086,7 +22080,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29009,
+  "scans": 29011,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22094,14 +22088,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T15:58:21Z",
-   615071.6261
-  ],
-  [
-   "2026-12-15T15:59:30Z",
-   615071.5493
-  ],
   [
    "2026-12-15T16:00:20Z",
    615071.5713
@@ -42093,13 +42079,17 @@
   [
    "2026-12-19T13:02:49Z",
    1843013.8372
+  ],
+  [
+   "2026-12-19T13:03:57Z",
+   1843013.03
+  ],
+  [
+   "2026-12-19T13:04:41Z",
+   1843013.3993
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T20:32:04Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα TOYS [SpyDefiLive] — ολοκαίνουριο pool, συνδεδεμένα πορτοφόλια 35%"
-  },
   {
    "t": "2026-12-17T20:39:01Z",
    "msg": "ΑΓΟΡΑ WISP [SpyDefiLive] — call @ 2.30607e-05 · σημάδια: ολοκαίνουριο pool"
@@ -43295,9 +43285,13 @@
   {
    "t": "2026-12-19T12:48:36Z",
    "msg": "ΑΓΟΡΑ 𝕏troverts [GemsmineEth] — call @ 0.000104764 · καθαρό"
+  },
+  {
+   "t": "2026-12-19T13:03:57Z",
+   "msg": "ΚΛΕΙΣΙΜΟ 𝕏troverts — SL -40% — -4.82$ (κορυφή +37%)"
   }
  ],
- "last_run": "2026-12-19T13:02:49Z",
+ "last_run": "2026-12-19T13:04:41Z",
  "next_id": 3214,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43329,9 +43323,9 @@
    "cluster_pct": null,
    "peak_pct": 25.6,
    "low_pct": -29.3,
-   "value": -2.167,
+   "value": 0.0346,
    "missing": 0,
-   "last_pct": -15.14
+   "last_pct": 8.71
   }
  ],
  "events": [],
@@ -43785,10 +43779,10 @@
   "ErPSUSvAHVKF3ZP56bPViQpeH7Mdjc2PV3ow73HXpump": 1797684159,
   "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump": 1797684516
  },
- "last_dump_check": 1797685321,
+ "last_dump_check": 1797685481,
  "shield": {
-  "taken": 971,
-  "taken_pnl": 1842918.8081,
+  "taken": 972,
+  "taken_pnl": 1842913.9907,
   "blocked": 2237,
   "blocked_pnl": 232085556.2355,
   "cluster_n": 9,
