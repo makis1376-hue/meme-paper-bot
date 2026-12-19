@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239734739.2023112,
+ "balance": 239734738.4592794,
  "positions": [
   {
    "id": 1816,
@@ -19,9 +19,9 @@
    "entry_liq": 11575,
    "peak_pct": 4.6,
    "low_pct": 0.0,
-   "value": -0.4153,
+   "value": -0.3834,
    "missing": 0,
-   "last_pct": 3.83
+   "last_pct": 4.18
   },
   {
    "id": 1828,
@@ -57,9 +57,9 @@
    "entry_liq": 14623,
    "peak_pct": 23.0,
    "low_pct": -18.6,
-   "value": -1.9269,
+   "value": -1.6579,
    "missing": 0,
-   "last_pct": -12.54
+   "last_pct": -9.63
   },
   {
    "id": 1835,
@@ -76,28 +76,9 @@
    "entry_liq": 4463746,
    "peak_pct": 1.1,
    "low_pct": -7.7,
-   "value": -0.8374,
+   "value": -0.8222,
    "missing": 0,
-   "last_pct": -0.74
-  },
-  {
-   "id": 1840,
-   "mint": "CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump",
-   "name": "TAYA",
-   "channel": "SpyDefiLive",
-   "msg": 51515,
-   "entry_market": 9.513e-05,
-   "entry": 9.893520000000001e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T15:05:31Z",
-   "entry_ts": 1797692731,
-   "delay_min": 0.5,
-   "entry_liq": 19757,
-   "peak_pct": 62.7,
-   "low_pct": -24.9,
-   "value": 0.3146,
-   "missing": 0,
-   "last_pct": 11.74
+   "last_pct": -0.57
   },
   {
    "id": 1841,
@@ -114,9 +95,9 @@
    "entry_liq": 10433,
    "peak_pct": 30.1,
    "low_pct": -3.3,
-   "value": -0.9052,
+   "value": -0.601,
    "missing": 0,
-   "last_pct": -1.47
+   "last_pct": 1.82
   }
  ],
  "closed": [
@@ -33149,6 +33130,24 @@
    "peak_pct": 105.0,
    "low_pct": 0.0,
    "reason": "TP +100%"
+  },
+  {
+   "id": 1840,
+   "name": "TAYA",
+   "mint": "CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump",
+   "channel": "SpyDefiLive",
+   "msg": 51515,
+   "entry_time": "2026-12-19T15:05:31Z",
+   "exit_time": "2026-12-19T15:35:08Z",
+   "delay_min": 0.5,
+   "entry_market": 9.513e-05,
+   "exit_market": 9.54e-05,
+   "hold_min": 29.6,
+   "pnl": -0.743,
+   "pnl_pct": -7.43,
+   "peak_pct": 62.7,
+   "low_pct": -24.9,
+   "reason": "κλείδωμα κέρδους (κορυφή +63%)"
   }
  ],
  "seen": {},
@@ -33158,19 +33157,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29156,
+  "scans": 29158,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-15T18:45:46Z",
-   653612.4966
-  ],
-  [
-   "2026-12-15T18:47:05Z",
-   653612.132
-  ],
   [
    "2026-12-15T18:48:43Z",
    653611.0633
@@ -53162,13 +53153,17 @@
   [
    "2026-12-19T15:33:49Z",
    239734732.5381
+  ],
+  [
+   "2026-12-19T15:35:08Z",
+   239734732.3209
+  ],
+  [
+   "2026-12-19T15:35:48Z",
+   239734732.1008
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T17:27:59Z",
-   "msg": "ΚΛΕΙΣΙΜΟ Pablo [SpyDefiLive] — SL -40% — -5.37$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-17T17:45:46Z",
    "msg": "ΚΛΕΙΣΙΜΟ danueila [SpyDefiLive] — χάθηκε η τιμή (rug;) — -9.54$ (κορυφή +26%)"
@@ -54364,9 +54359,13 @@
   {
    "t": "2026-12-19T15:11:43Z",
    "msg": "ΑΓΟΡΑ JOSE — call από SpyDefiLive (πριν 2′) @ 2.579e-05, ρευστ. 10,433$"
+  },
+  {
+   "t": "2026-12-19T15:35:08Z",
+   "msg": "ΚΛΕΙΣΙΜΟ TAYA [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +63%) — -0.74$ (κορυφή +63%)"
   }
  ],
- "last_run": "2026-12-19T15:33:49Z",
+ "last_run": "2026-12-19T15:35:48Z",
  "next_id": 1842,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -54405,8 +54404,8 @@
    "last_id": 51516,
    "posts": 6206,
    "calls": 5121,
-   "pnl": 239594669.8284,
-   "trades": 1438,
+   "pnl": 239594669.0854,
+   "trades": 1439,
    "wins": 349,
    "dupes": 1367
   },
@@ -57350,266 +57349,6 @@
    "msgs": 20,
    "calls": 9,
    "last_post": "2026-12-04T14:05:12Z"
-  },
-  "Selbyarc": {
-   "from": "SIGNALCALLS",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "returnofthekingh": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 28
-  },
-  "OurCryptoHood": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 17
-  },
-  "RichKidcalls": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 28
-  },
-  "KryptomastersBullrun": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 28
-  },
-  "ACH_Calls": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 28
-  },
-  "bitcoin_price": {
-   "from": "Doraemon_Call",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "eth_price": {
-   "from": "Marshmellow100xCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "ShitcoinBonanza": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "razvangambles": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "curlycurrycalls": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "marine_CryptoCalls": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "wuziemakesmoney": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "DefiApeGems": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "Pika_Microcap": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "Doxxedgems": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "blockchainspotlight": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "letsprintchannel": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "maestrooneapp": {
-   "from": "maniacapes",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "skeletontrend": {
-   "from": "maniacapes",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "clankerterminal": {
-   "from": "maniacapes",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 28
-  },
-  "MaestroOneApp": {
-   "from": "maniacapes",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "DailyLoud": {
-   "from": "maniacapes",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "zumpsol": {
-   "from": "madcatsCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "HyperliquidX": {
-   "from": "madcatsCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "Icebergdotcash": {
-   "from": "madcatsCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "AnthropicAI": {
-   "from": "madcatsCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "Galaxycoinonbsc": {
-   "from": "Akatsuki_Calls_x1000",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "ruihuibao_bnb": {
-   "from": "Akatsuki_Calls_x1000",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "RATSBNB": {
-   "from": "Akatsuki_Calls_x1000",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "GalaxyCoinOnBSC": {
-   "from": "Akatsuki_Calls_x1000",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "SAFEMOON_ON_BSC": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "MGGA_BSC": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "ShanMian_BNB": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "scufffd": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "shrincsbook": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "IQGonBase": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "attesta_": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "usevelta": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "AnnumFi": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "CapybaraL337": {
-   "from": "mewgambles",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "stablejuice": {
-   "from": "reapergamble",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "frz_crypto": {
-   "from": "reapergamble",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "PaalMind": {
-   "from": "reapergamble",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "chillfindooor": {
-   "from": "reapergamble",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "FearedBuck": {
-   "from": "MaybachGambleCalls",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "Garphuy": {
-   "from": "EtherHunt_DjournaL",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "kompyutah": {
-   "from": "MineGems",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "Solana": {
-   "from": "MineGems",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "aegisliquidations": {
-   "from": "MineGems",
-   "first": "2026-12-19T15:05:31Z",
-   "seen": 14
-  },
-  "ETHPriceX": {
-   "from": "SIGNALCALLS",
-   "first": "2026-12-19T15:31:49Z",
-   "seen": 1
-  },
-  "BTCPriceX": {
-   "from": "SIGNALCALLS",
-   "first": "2026-12-19T15:31:49Z",
-   "seen": 1
   }
  },
  "retired": [
@@ -57618,7 +57357,7 @@
   "shockedcalls",
   "BrownGemsCalls"
  ],
- "last_probe": 1797692693,
+ "last_probe": 1797694508,
  "active": [
   "SpyDefiLive",
   "Doraemon_Call",
