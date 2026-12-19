@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843007.765685959,
+ "balance": 1843002.3475310337,
  "positions": [
   {
    "id": 3235,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 19.2,
    "low_pct": -33.9,
-   "value": -2.2783,
+   "value": -2.4755,
    "missing": 0,
-   "last_pct": -16.35
+   "last_pct": -18.49
   },
   {
    "id": 3259,
@@ -61,35 +61,6 @@
    "value": -0.7591,
    "missing": 0,
    "last_pct": 0.11
-  },
-  {
-   "id": 3262,
-   "kind": "call",
-   "mint": "8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump",
-   "name": "goldcoin",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.364449117e-05,
-   "entry": 3.4990270816800004e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T21:50:18Z",
-   "entry_ts": 1797717018,
-   "pool": "DmTB9cJczY12dcBTGGyRpbRgBMJFJLqqdRUMUibfUngo",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k": 572.56,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 450.01,
-    "Fu1abcPkVpf9gYMwQWU3AZDZoue8tfQCVVQ8VxV1WqRr": 334.15,
-    "22HbAW9U3ddUHBDWYp5U2zfGAw8XSWvGgKfc7jC4bFbh": 178.8,
-    "7hHmfYYR7L8LsCKk5akjtvVu1BbJRgHGJ2n6s7gbeKG4": 178.28
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 38.9,
-   "low_pct": 0.0,
-   "value": 1.7427,
-   "missing": 0,
-   "last_pct": 27.21
   }
  ],
  "closed": [
@@ -22397,6 +22368,29 @@
    "pnl_pct": 87.84,
    "reason": "TP +100%",
    "hold_min": 114.7
+  },
+  {
+   "id": 3262,
+   "kind": "call",
+   "mint": "8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump",
+   "name": "goldcoin",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T21:50:18Z",
+   "entry_market": 3.364449117e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 38.9,
+   "low_pct": -50.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T22:00:48Z",
+   "exit_market": 1.67e-05,
+   "pnl": -5.4182,
+   "pnl_pct": -54.18,
+   "reason": "SL -40%",
+   "hold_min": 10.5
   }
  ],
  "seen": {},
@@ -22406,7 +22400,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29521,
+  "scans": 29523,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22414,14 +22408,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-16T02:46:36Z",
-   1843330.7631
-  ],
-  [
-   "2026-12-16T02:48:10Z",
-   1843329.4764
-  ],
   [
    "2026-12-16T02:48:36Z",
    1843329.6208
@@ -42413,13 +42399,17 @@
   [
    "2026-12-19T21:59:39Z",
    1843006.471
+  ],
+  [
+   "2026-12-19T22:00:48Z",
+   1842999.1467
+  ],
+  [
+   "2026-12-19T22:01:39Z",
+   1842999.1129
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T03:02:51Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα a/aut [SpyDefiLiveSol] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-18T03:06:56Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Polsia [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -43615,9 +43605,13 @@
   {
    "t": "2026-12-19T21:55:34Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CATILITY [GemsmineEth] — λίγα πορτοφόλια μάζεψαν πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-19T22:00:48Z",
+   "msg": "ΚΛΕΙΣΙΜΟ goldcoin — SL -40% — -5.42$ (κορυφή +39%)"
   }
  ],
- "last_run": "2026-12-19T21:59:39Z",
+ "last_run": "2026-12-19T22:01:39Z",
  "next_id": 3265,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43708,9 +43702,9 @@
    "cluster_pct": null,
    "peak_pct": 46.0,
    "low_pct": -35.5,
-   "value": 2.7977,
+   "value": 0.7896,
    "missing": 0,
-   "last_pct": 38.64
+   "last_pct": 16.89
   },
   {
    "id": 3264,
@@ -43738,9 +43732,9 @@
    "cluster_pct": null,
    "peak_pct": 44.0,
    "low_pct": -4.6,
-   "value": 3.2908,
+   "value": -1.0252,
    "missing": 0,
-   "last_pct": 43.98
+   "last_pct": -2.77
   }
  ],
  "events": [],
@@ -43764,7 +43758,6 @@
   "Doq1AFjvCAGMTUq448vebxQWktDmhrqSooawqZmipump": 1797606570,
   "9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump": 1797603845,
   "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh": 1797699026,
-  "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797458399,
   "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump": 1797459024,
   "5y9LfzjVjvPB6CnzgAZWCaKCCuZQCVCWsqjXKictpump": 1797459727,
   "21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump": 1797459727,
@@ -44167,10 +44160,10 @@
   "9GQX35UNBkdys2qhFnVcuxaU82C1TD9rASzTXQzEpump": 1797717190,
   "BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump": 1797717334
  },
- "last_dump_check": 1797717579,
+ "last_dump_check": 1797717699,
  "shield": {
-  "taken": 985,
-  "taken_pnl": 1842907.3562,
+  "taken": 986,
+  "taken_pnl": 1842901.938,
   "blocked": 2271,
   "blocked_pnl": 232085438.7202,
   "cluster_n": 9,
