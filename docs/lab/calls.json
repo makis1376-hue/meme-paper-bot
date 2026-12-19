@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239734805.9111692,
+ "balance": 239734796.72954348,
  "positions": [
   {
    "id": 1803,
@@ -38,9 +38,9 @@
    "entry_liq": 80851,
    "peak_pct": 6.9,
    "low_pct": -11.9,
-   "value": -1.3142,
+   "value": -1.2785,
    "missing": 0,
-   "last_pct": -5.9
+   "last_pct": -5.52
   },
   {
    "id": 1810,
@@ -76,28 +76,9 @@
    "entry_liq": 17404,
    "peak_pct": 63.1,
    "low_pct": -19.5,
-   "value": 2.1513,
+   "value": 1.5223,
    "missing": 0,
-   "last_pct": 31.64
-  },
-  {
-   "id": 1814,
-   "mint": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
-   "name": "CLAVICULAR",
-   "channel": "SpyDefiLive",
-   "msg": 51427,
-   "entry_market": 0.0002398,
-   "entry": 0.00024939200000000003,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T03:23:36Z",
-   "entry_ts": 1797650616,
-   "delay_min": 0.8,
-   "entry_liq": 43964,
-   "peak_pct": 23.1,
-   "low_pct": -27.4,
-   "value": -3.2983,
-   "missing": 0,
-   "last_pct": -27.4
+   "last_pct": 24.82
   },
   {
    "id": 1816,
@@ -32699,6 +32680,24 @@
    "peak_pct": 13.6,
    "low_pct": -41.1,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1814,
+   "name": "CLAVICULAR",
+   "mint": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
+   "channel": "SpyDefiLive",
+   "msg": 51427,
+   "entry_time": "2026-12-19T03:23:36Z",
+   "exit_time": "2026-12-19T05:08:38Z",
+   "delay_min": 0.8,
+   "entry_market": 0.0002398,
+   "exit_market": 2.126e-05,
+   "hold_min": 105.0,
+   "pnl": -9.1816,
+   "pnl_pct": -91.82,
+   "peak_pct": 23.1,
+   "low_pct": -91.1,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -32708,19 +32707,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28542,
+  "scans": 28544,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-15T08:04:33Z",
-   653647.1805
-  ],
-  [
-   "2026-12-15T08:05:51Z",
-   653646.5857
-  ],
   [
    "2026-12-15T08:06:33Z",
    653646.7396
@@ -52712,13 +52703,17 @@
   [
    "2026-12-19T05:06:41Z",
    239734802.0978
+  ],
+  [
+   "2026-12-19T05:07:18Z",
+   239734802.584
+  ],
+  [
+   "2026-12-19T05:08:38Z",
+   239734795.6211
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T07:24:52Z",
-   "msg": "ΑΓΟΡΑ 1nu — call από SpyDefiLive (πριν 3′) @ 6.193e-05, ρευστ. 20,393$"
-  },
   {
    "t": "2026-12-17T07:26:49Z",
    "msg": "ΚΛΕΙΣΙΜΟ swarmed [SpyDefiLive] — SL -40% — -4.58$ (κορυφή +2%)"
@@ -53914,9 +53909,13 @@
   {
    "t": "2026-12-19T05:04:40Z",
    "msg": "ΚΛΕΙΣΙΜΟ CLANKER [SpyDefiLive] — SL -40% — -4.57$ (κορυφή +14%)"
+  },
+  {
+   "t": "2026-12-19T05:08:38Z",
+   "msg": "ΚΛΕΙΣΙΜΟ CLAVICULAR [SpyDefiLive] — SL -40% — -9.18$ (κορυφή +23%)"
   }
  ],
- "last_run": "2026-12-19T05:06:41Z",
+ "last_run": "2026-12-19T05:08:38Z",
  "next_id": 1817,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -53955,8 +53954,8 @@
    "last_id": 51437,
    "posts": 6127,
    "calls": 5056,
-   "pnl": 239594717.2911,
-   "trades": 1419,
+   "pnl": 239594708.1095,
+   "trades": 1420,
    "wins": 345,
    "dupes": 1339
   },
