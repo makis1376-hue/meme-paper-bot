@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843047.5888262915,
+ "balance": 1843045.3337869279,
  "positions": [
-  {
-   "id": 3175,
-   "kind": "call",
-   "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-   "name": "SAKURA",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0006471701959,
-   "entry": 0.000673057003736,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T02:00:49Z",
-   "entry_ts": 1797645649,
-   "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 1060.47,
-    "DugJjHZkkPWQ53hS6J2ftVBMYTanhLAku8fbh23ac3Wg": 687.26,
-    "EDR6eg2mP5N4bHmW9YwpZY4nUTSAkK2F767KSzwDnw5i": 296.56,
-    "MriyaNN8TMp6qRWjfr723PK7xgQK7yCt7Kg2v2PQu7X": 290.85,
-    "9jVUraVBKxrn7RCXJBSyQPTnYYez3m5uQdhUT7SePpoD": 245.56
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 6.6,
-   "low_pct": -16.7,
-   "value": -2.3121,
-   "missing": 0,
-   "last_pct": -16.71
-  },
   {
    "id": 3186,
    "kind": "call",
@@ -21864,6 +21835,29 @@
    "pnl_pct": -2.79,
    "reason": "κλείδωμα κέρδους (κορυφή +62%)",
    "hold_min": 113.5
+  },
+  {
+   "id": 3175,
+   "kind": "call",
+   "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+   "name": "SAKURA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T02:00:49Z",
+   "entry_market": 0.0006471701959,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 6.6,
+   "low_pct": -18.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T05:59:23Z",
+   "exit_market": 0.000543,
+   "pnl": -2.255,
+   "pnl_pct": -22.55,
+   "reason": "dump: οι insiders πούλησαν 82%",
+   "hold_min": 238.6
   }
  ],
  "seen": {},
@@ -21873,7 +21867,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28592,
+  "scans": 28594,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -21881,14 +21875,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T08:56:37Z",
-   615096.7457
-  ],
-  [
-   "2026-12-15T08:57:35Z",
-   615096.7587
-  ],
   [
    "2026-12-15T08:58:30Z",
    615096.12
@@ -41880,13 +41866,17 @@
   [
    "2026-12-19T05:57:30Z",
    1843044.6598
+  ],
+  [
+   "2026-12-19T05:58:24Z",
+   1843044.5314
+  ],
+  [
+   "2026-12-19T05:59:23Z",
+   1843044.7169
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T18:11:49Z",
-   "msg": "ΑΓΟΡΑ WEIGHTS [SpyDefiLive] — call @ 0.000170277 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
-  },
   {
    "t": "2026-12-17T18:18:51Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα PUMPERS [SpyDefiLive] — φούσκωσε ήδη πριν το call, λίγα πορτοφόλια μάζεψαν πριν το call, ολοκαίνουριο pool"
@@ -43082,9 +43072,13 @@
   {
    "t": "2026-12-19T05:39:43Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα DAVINCI [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool"
+  },
+  {
+   "t": "2026-12-19T05:59:23Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SAKURA — dump: οι insiders πούλησαν 82% — -2.26$ (κορυφή +7%)"
   }
  ],
- "last_run": "2026-12-19T05:57:30Z",
+ "last_run": "2026-12-19T05:59:23Z",
  "next_id": 3189,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43146,7 +43140,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 18
+   "missing": 20
   }
  ],
  "events": [],
@@ -43608,10 +43602,10 @@
   "98VQ6RRJpqBQkeq7hap5W51HKXNQFLT7WoqUbJMSpump": 1797658783,
   "EDtW3GMPsxCFy5XDXACRhdsrH357y4QrpecxWtYtETCH": 1797658783
  },
- "last_dump_check": 1797659787,
+ "last_dump_check": 1797659963,
  "shield": {
-  "taken": 963,
-  "taken_pnl": 1842947.1793,
+  "taken": 964,
+  "taken_pnl": 1842944.9243,
   "blocked": 2220,
   "blocked_pnl": 232085605.1032,
   "cluster_n": 9,
