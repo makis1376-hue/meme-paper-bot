@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -1029.279744402252,
+ "balance": -1037.5256467288082,
  "positions": [
   {
    "id": 638,
@@ -17,11 +17,11 @@
    "entry_ts": 1797633927,
    "peak_pct": 1.8,
    "low_pct": -21.5,
-   "value": -2.5456,
+   "value": -2.7364,
    "bad_ticks": 0,
-   "last_px": 8.867e-05,
+   "last_px": 8.64e-05,
    "missing": 0,
-   "last_pct": -19.24
+   "last_pct": -21.31
   },
   {
    "id": 643,
@@ -74,11 +74,11 @@
    "entry_ts": 1797663211,
    "peak_pct": 23.4,
    "low_pct": -30.8,
-   "value": -2.5504,
+   "value": -2.6934,
    "bad_ticks": 0,
-   "last_px": 1.719e-05,
+   "last_px": 1.686e-05,
    "missing": 0,
-   "last_pct": -19.3
+   "last_pct": -20.85
   },
   {
    "id": 649,
@@ -112,11 +112,11 @@
    "entry_ts": 1797666672,
    "peak_pct": 0.0,
    "low_pct": -38.3,
-   "value": -3.2007,
+   "value": -3.5921,
    "bad_ticks": 0,
-   "last_px": 2.953e-05,
+   "last_px": 2.783e-05,
    "missing": 0,
-   "last_pct": -26.34
+   "last_pct": -30.58
   },
   {
    "id": 651,
@@ -129,32 +129,13 @@
    "notional": 10.0,
    "entry_time": "2026-12-19T07:55:12Z",
    "entry_ts": 1797666912,
-   "peak_pct": 45.7,
+   "peak_pct": 47.6,
    "low_pct": -16.9,
-   "value": 3.4511,
+   "value": 3.3568,
    "bad_ticks": 0,
-   "last_px": 2.996e-05,
+   "last_px": 2.975e-05,
    "missing": 0,
-   "last_pct": 45.72
-  },
-  {
-   "id": 653,
-   "mint": "GahJKRxZALDZRaiq7AV7SRVHMJJFySSwd4QRvC1Kpump",
-   "name": "Declaude",
-   "kol": "Jack Duval",
-   "kols": 1,
-   "entry_market": 1.835e-05,
-   "entry": 1.9084e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T08:47:04Z",
-   "entry_ts": 1797670024,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": -0.7692,
-   "bad_ticks": 0,
-   "last_px": 1.835e-05,
-   "missing": 0,
-   "last_pct": 0.0
+   "last_pct": 44.7
   }
  ],
  "closed": [
@@ -11128,6 +11109,23 @@
    "low_pct": -3.7,
    "reason": "TP +100%",
    "hold_min": 13.9
+  },
+  {
+   "id": 653,
+   "name": "Declaude",
+   "mint": "GahJKRxZALDZRaiq7AV7SRVHMJJFySSwd4QRvC1Kpump",
+   "kol": "Jack Duval",
+   "kols": 1,
+   "entry_time": "2026-12-19T08:47:04Z",
+   "exit_time": "2026-12-19T08:49:04Z",
+   "entry_market": 1.835e-05,
+   "exit_market": 3.487e-06,
+   "pnl": -8.2459,
+   "pnl_pct": -82.46,
+   "peak_pct": 0.0,
+   "low_pct": -81.0,
+   "reason": "SL −40%",
+   "hold_min": 2.0
   }
  ],
  "seen": {},
@@ -11137,21 +11135,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 18199,
+  "scans": 18201,
   "pools_checked": 0,
   "rejects": {},
   "kol_buys": 13334,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-15T11:45:23Z",
-   -936.8813
-  ],
-  [
-   "2026-12-15T11:46:24Z",
-   -936.9623
-  ],
   [
    "2026-12-15T11:47:23Z",
    -936.8643
@@ -31143,13 +31133,17 @@
   [
    "2026-12-19T08:47:04Z",
    -1038.1594
+  ],
+  [
+   "2026-12-19T08:48:04Z",
+   -1039.0905
+  ],
+  [
+   "2026-12-19T08:49:04Z",
+   -1046.4556
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-15T10:44:12Z",
-   "msg": "ΑΓΟΡΑ TRENCHES — αγόρασε ο trav @ 3.038e-05, ρευστ. 9,983$"
-  },
   {
    "t": "2026-12-15T11:00:12Z",
    "msg": "ΚΛΕΙΣΙΜΟ TRENCHES [trav] — TP +100% — +15.53$"
@@ -32345,33 +32339,37 @@
   {
    "t": "2026-12-19T08:47:04Z",
    "msg": "ΑΓΟΡΑ Declaude — αγόρασε ο Jack Duval @ 1.835e-05, ρευστ. 7,842$"
+  },
+  {
+   "t": "2026-12-19T08:49:04Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Declaude [Jack Duval] — SL −40% — -8.25$"
   }
  ],
- "last_run": "2026-12-19T08:47:04Z",
+ "last_run": "2026-12-19T08:49:04Z",
  "next_id": 654,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1797670024,
+ "last_poll": 1797670144,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "htnvhXPcp8JnddAQsA57xJX2H3Q1gJ1bPWtUfMFLA4fvjqRtNBZ8fY89o7LPMYwQh3gSkNRQ9uo16FRuyMWBdqs",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "4qLjjmg1bCcstSmgJZepvPcLrm2U3PAuExLv9SupUEMTqJA3JR1Amp41QvRtZe61sdwEa11wm4PVNCvkx5Uf3ymd",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "TSzbpGdh8niQQL6B9sUb8p8vsa2KyLcNt4b4xWVdRyEtecgqpZzSsB7TF6DGyxTJGGhCG4EK7p1fEnthL71vNUv",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "4AQkMAVQr2GmvGAcPNbJG4vgd9AN7QKdmM5G8xCmrM3z8h2QaG9X8xQjLyxfNpnjzpm41DgdrrHJnizgZp8Xc9R4",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "NtCG6Ufk331gvPEpc5SnrPKEn5Bxz7rDWnfU43eKSKRchs6ayVTUYQV5CZVSutJDQdLeky81rNHqJxoKBy2Wgo6",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "25CvfdSeFA9qQu6ebRUE21L5FM6hihDZZbdZNMqBy7vyn1VeKkJrbbAmghxwWSZfGoVVc62FhNiyjqFGifGbjC2k",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "2QtsAUChfCXMEBPsMRjGbAhD85An8eDLPKU7WgXVVRXceMftxoHNPPJJZBEw3ceYR4Rqmnm12Z8JpVGkLf1d9PVY",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "5S6knkxzx2JEvoMFpxpdVkQg2Wet4JrMtgAkTKtVENHFmMpyPCKAhjnDHRiNUVJJxHBpzb9QAEbqoF2hUfabcc54",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "5TBQ2wXGwNfXkFEyee3uJSjzkNAZRdtUKxkMqfaxVnaPvsyxVbkBBfegp2WGskTCLHRofJqMUCEBDW1eyRzZbp7V",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "4UzAkuBWmrKEEr8vGPp2d3tpFzRLrgA4jtHMf27vsgTn7BrGTr3mMn6NvC7G7cRUmdf1aJTBZCUCHiGgDPwFJcBJ",
-  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "aukV1etPSyuUUkYyWs9Hn3XShX4zbBVixnnuEyB6ayND4vxmT4HB5ZcC8AHnj7GRfEiV6yFB1nGCLtgEJHejpSX",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "xmRYiuTHcXo66wddyzA9DwPYUgFhKTLqGgp8vKhCq3urDjk8kAwA96w3wCwJpgM5Xswbhe4AMYhG2rZm5FjE27W",
+  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "59FdW9VD61dRRrjxBoEX2mXc5cMcFJTvbVhfbGwttGdd4pymmvFuWTunySs3a7CtWMXVZudfRc6x1LjAKZ34xdc3",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3EodUKsQdaLttEznqXzG82tPu3R2e6yQwC9fmbEjbhxTRSaTwDb2aq768p5L63vWGSmXWMxdRYFzbfr3iB2iiEoo",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2hTjJbRTbAW2DbYEoDd3gBYLzRdEae7p8Q532GfiCzLHQviFqMQbah5eRNZgD1CZrJuhWF7oHxhsCCKg3aCGUNfh",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "129U9wuv8vyVZMWwm4RAuN9foXtTDeCyMU7jXNEMYpsaYLwA1rYG6Mbjn9fr4GXASzj6k7HbnHrCitt6wCwFWWcY",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "2C1vqSNYAfCfWXj3hThx5mdy4bVF8QkN9ktg5u2VvnpYd55ALSzrkXvjyut8U5iJH7ChMK3UAHPPzBNA1fDHD2cW",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "4abmSAHAGc4YG48iNTfm4kJ3frAUyYPw4mySkSowtVzrBpx7LMszcCH7rYzfFrkapWn5ZKZNtLNbwr9sdAyCWgPS",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "5RRkGgTYmuguivfmMenf7aAVUvPT4umaqwSjWcWHZibhAgo7c1MLSR4pEUHkF4HY2AmpVRbYh5BSwYEAXpPbsi4g",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "5YFwmBsaHaKxvi99vxK6Hme3TWNEgoiP5cKPginMa2uv3n2hKo9xM775aAWiao243AvSYoDWD8VmeJ3pqrU3NN3N",
-  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "2bvmmWLMNWm2s3CPf4g5dfXhfBnRix2R3Pxfpa6TQrQy9XLCwxDaDsAMpX5HbHzmLJV1a6kAVn4Jd21bAnS7JQnq",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "4jFSYomVtwUxGYvM3mZFGXptcQb1QG9SLggfU2roEytMfP3PznE9NW9VWdGVhAwTbLYX3HaeiovfMXwCw2Zx5T5p",
+  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "SKTubweL2amYubGAgwGj6CPx4NyvvzSEfLCrxe5PfJexKxQhHKjPFK32rHS7pV1oVPGFSMdbuRWyfbuN2yZyG7A",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "4RsfwdiHPzNetkXmFUZag2vX9cpRVWsiKQU25bnTu7TRYu6YPf2NnieAah3hWRNnsbjDcEZkjpjssvfnaNf6SfTU",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "2sNmg3QBCJXEiRUU9qvQKgoB4vi5pgzC4Zv6SikY3J77rjgfHYzsdXUzsa69R5XPhiYb34UrkqhbarCguWSos9ZL",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5YFwmBsaHaKxvi99vxK6Hme3TWNEgoiP5cKPginMa2uv3n2hKo9xM775aAWiao243AvSYoDWD8VmeJ3pqrU3NN3N",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "4g8vtEp1SLxgxGWkDh83PrRJ1QqCkz4oNBGZJuqkRBGidJ6t1q5Ro9mjLMrFuALFap3ty2DfcTFavNgSXmGeA9u2"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "2sbAMUMijADvUtGHmThxfyAxyV6ptppFDnvHLjvvhgAG2Wh6FrJKZQeDAEKF1gpnFfRsGaoH3Ynb3nAgEBBY55Md",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "4xjg4xbnikVLF3TbvorxVEat8WU13MWLoypniM3V9Tg8mZDFAw3qsV6Wa1Whwsiktf1DNg1tMDUtA2HP1jPve97n"
  },
  "bought": {
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797633927,
@@ -34973,9 +34971,9 @@
    "pnl": -45.7543
   },
   "Jack Duval": {
-   "trades": 13,
+   "trades": 14,
    "wins": 4,
-   "pnl": -14.9873
+   "pnl": -23.2332
   },
   "Shawty": {
    "trades": 19,
