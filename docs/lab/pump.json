@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1842990.943753719,
+ "balance": 1842990.913994748,
  "positions": [
   {
    "id": 3259,
@@ -34,35 +34,6 @@
    "last_pct": 0.07
   },
   {
-   "id": 3270,
-   "kind": "call",
-   "mint": "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump",
-   "name": "STONKMAS",
-   "channel": "SpyDefiLive",
-   "entry_market": 9.313870968e-05,
-   "entry": 9.68642580672e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T22:47:11Z",
-   "entry_ts": 1797720431,
-   "pool": "51WW49W3baZhZhujTkBzyyEXG7HYpzSWfgT6FUkSw2yb",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FMcRLAJiG7ZPJ3HNiuW94UoN9fr8w62x7epaW7n1pS3q": 272.24,
-    "9Fo44BN47cbMAfAi8PuAdfmKnbp3QMyfva2xqef1zzYg": 139.61,
-    "8b55CAwj1oc6VakcniEKpnYn8zVwvTMz81CyWuXjCVg2": 139.05,
-    "9GWGSBP2qgJjyxfa53zRccBJVdh99aTviAiqKM9YVNpA": 138.44,
-    "EBs7VXd2yMtr7c6dVvL1VB7sW3wcV8vQxkjsUfB2vvoS": 117.11
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 50.7,
-   "low_pct": 0.0,
-   "value": 1.3181,
-   "missing": 0,
-   "last_pct": 22.61
-  },
-  {
    "id": 3275,
    "kind": "call",
    "mint": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
@@ -86,10 +57,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
-   "low_pct": -7.4,
-   "value": -1.2581,
+   "low_pct": -9.7,
+   "value": -1.6629,
    "missing": 0,
-   "last_pct": -5.3
+   "last_pct": -9.68
   }
  ],
  "closed": [
@@ -22489,6 +22460,29 @@
    "pnl_pct": -55.06,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3270,
+   "kind": "call",
+   "mint": "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump",
+   "name": "STONKMAS",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T22:47:11Z",
+   "entry_market": 9.313870968e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 50.7,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T23:22:26Z",
+   "exit_market": 0.0001006,
+   "pnl": -0.0298,
+   "pnl_pct": -0.3,
+   "reason": "κλείδωμα κέρδους (κορυφή +51%)",
+   "hold_min": 35.3
   }
  ],
  "seen": {},
@@ -22498,7 +22492,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29599,
+  "scans": 29601,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22506,14 +22500,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-16T04:05:45Z",
-   1843325.0724
-  ],
-  [
-   "2026-12-16T04:06:40Z",
-   1843324.9792
-  ],
   [
    "2026-12-16T04:07:47Z",
    1843325.0177
@@ -42505,13 +42491,17 @@
   [
    "2026-12-19T23:20:26Z",
    1842990.241
+  ],
+  [
+   "2026-12-19T23:21:19Z",
+   1842990.0252
+  ],
+  [
+   "2026-12-19T23:22:26Z",
+   1842988.4883
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T06:18:58Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα e/opt [GemsmineEth] — φούσκωσε ήδη πριν το call, λίγα πορτοφόλια μάζεψαν πριν το call"
-  },
   {
    "t": "2026-12-18T06:20:58Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ANIME [GemsmineEth] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -43707,9 +43697,13 @@
   {
    "t": "2026-12-19T23:14:26Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα 2he [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-19T23:22:26Z",
+   "msg": "ΚΛΕΙΣΙΜΟ STONKMAS — κλείδωμα κέρδους (κορυφή +51%) — -0.03$ (κορυφή +51%)"
   }
  ],
- "last_run": "2026-12-19T23:20:26Z",
+ "last_run": "2026-12-19T23:22:26Z",
  "next_id": 3277,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43799,9 +43793,9 @@
    "cluster_pct": null,
    "peak_pct": 36.5,
    "low_pct": -19.7,
-   "value": 1.8769,
+   "value": 2.2627,
    "missing": 0,
-   "last_pct": 28.67
+   "last_pct": 32.85
   },
   {
    "id": 3271,
@@ -43829,9 +43823,9 @@
    "cluster_pct": null,
    "peak_pct": 22.5,
    "low_pct": -20.6,
-   "value": -0.328,
+   "value": -0.3715,
    "missing": 0,
-   "last_pct": 4.78
+   "last_pct": 4.31
   },
   {
    "id": 3276,
@@ -43859,10 +43853,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 7.3,
-   "low_pct": -35.2,
-   "value": -4.0161,
+   "low_pct": -37.6,
+   "value": -2.4647,
    "missing": 0,
-   "last_pct": -35.17
+   "last_pct": -18.37
   }
  ],
  "events": [],
@@ -44290,10 +44284,10 @@
   "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump": 1797721034,
   "HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime": 1797722066
  },
- "last_dump_check": 1797722359,
+ "last_dump_check": 1797722479,
  "shield": {
-  "taken": 989,
-  "taken_pnl": 1842890.5342,
+  "taken": 990,
+  "taken_pnl": 1842890.5044,
   "blocked": 2278,
   "blocked_pnl": 232085394.9796,
   "cluster_n": 9,
