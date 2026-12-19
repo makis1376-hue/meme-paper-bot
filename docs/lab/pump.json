@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843059.0039718293,
+ "balance": 1843067.8045077645,
  "positions": [
   {
    "id": 3125,
@@ -49,38 +49,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 24.6,
    "low_pct": -0.7,
-   "value": 1.3009,
+   "value": 0.7317,
    "missing": 0,
-   "last_pct": 22.43
-  },
-  {
-   "id": 3164,
-   "kind": "call",
-   "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
-   "name": "ANGELS",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001518123662,
-   "entry": 0.000157884860848,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T00:06:57Z",
-   "entry_ts": 1797638817,
-   "pool": "3UM9StjGQgHpQ9RmxMYtt2C4EdtHMSXnKPeD7YX6LcnJ",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "GQ1MgWBpJyLKNAhGWUCBp8BmK6DqjmEGsbDM4TZkT3dN": 2881.02,
-    "613cmmJM2dddFMGJX5jX86DDsNSZ6A1o9kKMireGbwbj": 2878.78,
-    "BYGzwKFEvT2CFrzHECDEmjZUjHjzEupMrVCoA2gJfUh5": 2878.78,
-    "2erudexphTNa7bHvAexDYT3UHq7r4gEoxVxFSDA4Q1p7": 2878.14,
-    "9caK87HzJhHP4KaYMb7VSPnmRCkkWdVLSNWJ63ubXNVt": 2877.57
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 93.1,
-   "low_pct": 0.0,
-   "value": 7.8277,
-   "missing": 0,
-   "last_pct": 93.13
+   "last_pct": 16.26
   }
  ],
  "closed": [
@@ -21687,6 +21658,29 @@
    "pnl_pct": -3.15,
    "reason": "χρόνος",
    "hold_min": 360.7
+  },
+  {
+   "id": 3164,
+   "kind": "call",
+   "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+   "name": "ANGELS",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T00:06:57Z",
+   "entry_market": 0.0001518123662,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 103.7,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T00:51:49Z",
+   "exit_market": 0.0003092,
+   "pnl": 8.8005,
+   "pnl_pct": 88.01,
+   "reason": "TP +100%",
+   "hold_min": 44.9
   }
  ],
  "seen": {},
@@ -21696,7 +21690,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28297,
+  "scans": 28299,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -21704,14 +21698,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T03:46:53Z",
-   615104.3926
-  ],
-  [
-   "2026-12-15T03:47:52Z",
-   615105.0887
-  ],
   [
    "2026-12-15T03:48:52Z",
    615106.5168
@@ -41703,13 +41689,17 @@
   [
    "2026-12-19T00:50:45Z",
    1843064.4096
+  ],
+  [
+   "2026-12-19T00:51:49Z",
+   1843065.3824
+  ],
+  [
+   "2026-12-19T00:52:45Z",
+   1843064.8132
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T15:44:38Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SATOSHI [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-17T15:44:38Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ZAKURA [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -42905,9 +42895,13 @@
   {
    "t": "2026-12-19T00:46:45Z",
    "msg": "ΚΛΕΙΣΙΜΟ ZAZU — χρόνος — -0.32$ (κορυφή +14%)"
+  },
+  {
+   "t": "2026-12-19T00:51:49Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ANGELS — TP +100% — +8.80$ (κορυφή +104%)"
   }
  ],
- "last_run": "2026-12-19T00:50:45Z",
+ "last_run": "2026-12-19T00:52:45Z",
  "next_id": 3170,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -42940,9 +42934,9 @@
    "cluster_pct": null,
    "peak_pct": 48.0,
    "low_pct": -31.2,
-   "value": -1.8331,
+   "value": -1.7507,
    "missing": 0,
-   "last_pct": -11.53
+   "last_pct": -10.63
   },
   {
    "id": 3153,
@@ -43001,9 +42995,9 @@
    "cluster_pct": null,
    "peak_pct": 24.0,
    "low_pct": -23.7,
-   "value": -2.693,
+   "value": -2.5568,
    "missing": 0,
-   "last_pct": -20.84
+   "last_pct": -19.37
   },
   {
    "id": 3168,
@@ -43031,10 +43025,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 5.9,
-   "low_pct": -14.5,
-   "value": -0.9975,
+   "low_pct": -16.6,
+   "value": -2.2987,
    "missing": 0,
-   "last_pct": -2.47
+   "last_pct": -16.57
   },
   {
    "id": 3169,
@@ -43062,9 +43056,9 @@
    "cluster_pct": null,
    "peak_pct": 0.3,
    "low_pct": -9.5,
-   "value": -0.8835,
+   "value": -1.0431,
    "missing": 0,
-   "last_pct": -1.24
+   "last_pct": -2.97
   }
  ],
  "events": [],
@@ -43536,10 +43530,10 @@
   "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": 1797640125,
   "E9cq6HtRtXZyeDMJUjauE8LzF7HkUUrwmytgFLvXpump": 1797640846
  },
- "last_dump_check": 1797641387,
+ "last_dump_check": 1797641509,
  "shield": {
-  "taken": 954,
-  "taken_pnl": 1842958.5946,
+  "taken": 955,
+  "taken_pnl": 1842967.3951,
   "blocked": 2206,
   "blocked_pnl": 232085659.5705,
   "cluster_n": 9,
