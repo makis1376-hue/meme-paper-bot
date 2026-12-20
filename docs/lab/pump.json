@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 2565023.9780204264,
+ "balance": 2565019.4073733017,
  "positions": [
   {
    "id": 3377,
@@ -32,29 +32,6 @@
    "value": -2.2511,
    "missing": 0,
    "last_pct": -16.05
-  },
-  {
-   "id": 3402,
-   "kind": "call",
-   "mint": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
-   "name": "PARTY",
-   "channel": "GemsmineEth",
-   "entry_market": 0.0003740352262,
-   "entry": 0.00038899663524800005,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T20:00:23Z",
-   "entry_ts": 1797796823,
-   "pool": "FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i",
-   "flags": [
-    "φούσκωσε ήδη πριν το call"
-   ],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 7.4,
-   "low_pct": -39.9,
-   "value": -4.3387,
-   "missing": 0,
-   "last_pct": -38.67
   },
   {
    "id": 3406,
@@ -106,9 +83,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 55.0,
    "low_pct": 0.0,
-   "value": 1.4216,
+   "value": 1.3917,
    "missing": 0,
-   "last_pct": 23.73
+   "last_pct": 23.41
   }
  ],
  "closed": [
@@ -23489,6 +23466,29 @@
    "pnl_pct": -37.43,
    "reason": "dump: οι insiders πούλησαν 100%",
    "hold_min": 2.0
+  },
+  {
+   "id": 3402,
+   "kind": "call",
+   "mint": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
+   "name": "PARTY",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-20T20:00:23Z",
+   "entry_market": 0.0003740352262,
+   "flags": [
+    "φούσκωσε ήδη πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 7.4,
+   "low_pct": -41.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T21:59:48Z",
+   "exit_market": 0.00022,
+   "pnl": -4.5706,
+   "pnl_pct": -45.71,
+   "reason": "SL -40%",
+   "hold_min": 119.4
   }
  ],
  "seen": {},
@@ -23498,7 +23498,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 30902,
+  "scans": 30904,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23506,14 +23506,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-17T03:04:55Z",
-   1843252.1722
-  ],
-  [
-   "2026-12-17T03:06:40Z",
-   1843250.3488
-  ],
   [
    "2026-12-17T03:06:54Z",
    1843250.3488
@@ -43505,13 +43497,17 @@
   [
    "2026-12-20T21:58:53Z",
    2565017.5196
+  ],
+  [
+   "2026-12-20T21:59:48Z",
+   2565017.8953
+  ],
+  [
+   "2026-12-20T22:00:52Z",
+   2565017.2578
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-19T04:14:33Z",
-   "msg": "ΚΛΕΙΣΙΜΟ POPCAT — SL -40% — -4.72$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-19T04:17:12Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Quinn [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -44707,9 +44703,13 @@
   {
    "t": "2026-12-20T21:47:48Z",
    "msg": "ΚΛΕΙΣΙΜΟ Hoppy — dump: οι insiders πούλησαν 100% — -3.74$ (κορυφή +8%)"
+  },
+  {
+   "t": "2026-12-20T21:59:48Z",
+   "msg": "ΚΛΕΙΣΙΜΟ PARTY — SL -40% — -4.57$ (κορυφή +7%)"
   }
  ],
- "last_run": "2026-12-20T21:58:53Z",
+ "last_run": "2026-12-20T22:00:52Z",
  "next_id": 3413,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44740,9 +44740,9 @@
    "cluster_pct": null,
    "peak_pct": 12.0,
    "low_pct": -12.1,
-   "value": -0.569,
+   "value": -0.5409,
    "missing": 0,
-   "last_pct": 2.17
+   "last_pct": 2.47
   }
  ],
  "events": [],
@@ -45158,10 +45158,10 @@
   "F4qNi7GcPvzkccyYkCajqdE94A82npNhqequtqsQpump": 1797803028,
   "DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump": 1797803148
  },
- "last_dump_check": 1797803868,
+ "last_dump_check": 1797803988,
  "shield": {
-  "taken": 1032,
-  "taken_pnl": 2564923.5682,
+  "taken": 1033,
+  "taken_pnl": 2564918.9976,
   "blocked": 2374,
   "blocked_pnl": 232085035.0702,
   "cluster_n": 9,
