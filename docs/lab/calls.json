@@ -2,27 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239734373.98306012,
+ "balance": 239734372.14274275,
  "positions": [
-  {
-   "id": 1892,
-   "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
-   "name": "BROK",
-   "channel": "SpyDefiLive",
-   "msg": 51625,
-   "entry_market": 0.0006748,
-   "entry": 0.000701792,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T01:47:30Z",
-   "entry_ts": 1797731250,
-   "delay_min": 0.3,
-   "entry_liq": 100286,
-   "peak_pct": 20.1,
-   "low_pct": -15.0,
-   "value": -1.6939,
-   "missing": 0,
-   "last_pct": -10.02
-  },
   {
    "id": 1904,
    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
@@ -57,9 +38,9 @@
    "entry_liq": 30464,
    "peak_pct": 84.1,
    "low_pct": -0.1,
-   "value": 6.9928,
+   "value": 6.188,
    "missing": 0,
-   "last_pct": 84.09
+   "last_pct": 75.37
   },
   {
    "id": 1925,
@@ -95,9 +76,9 @@
    "entry_liq": 58200,
    "peak_pct": 2.2,
    "low_pct": -13.2,
-   "value": -1.9175,
+   "value": -1.9689,
    "missing": 0,
-   "last_pct": -12.44
+   "last_pct": -13.0
   },
   {
    "id": 1930,
@@ -113,10 +94,10 @@
    "delay_min": 0.9,
    "entry_liq": 42430,
    "peak_pct": 10.7,
-   "low_pct": -15.9,
-   "value": -2.1033,
+   "low_pct": -16.6,
+   "value": -2.205,
    "missing": 0,
-   "last_pct": -14.45
+   "last_pct": -15.55
   }
  ],
  "closed": [
@@ -34787,6 +34768,24 @@
    "peak_pct": 1.0,
    "low_pct": -95.9,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1892,
+   "name": "BROK",
+   "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+   "channel": "SpyDefiLive",
+   "msg": 51625,
+   "entry_time": "2026-12-20T01:47:30Z",
+   "exit_time": "2026-12-20T13:48:37Z",
+   "delay_min": 0.3,
+   "entry_market": 0.0006748,
+   "exit_market": 0.0005965,
+   "hold_min": 721.1,
+   "pnl": -1.8403,
+   "pnl_pct": -18.4,
+   "peak_pct": 20.1,
+   "low_pct": -15.0,
+   "reason": "12 ώρες"
   }
  ],
  "seen": {},
@@ -34796,19 +34795,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 30432,
+  "scans": 30434,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-16T18:46:49Z",
-   653714.4613
-  ],
-  [
-   "2026-12-16T18:47:49Z",
-   653714.2237
-  ],
   [
    "2026-12-16T18:49:11Z",
    653713.9062
@@ -54800,13 +54791,17 @@
   [
    "2026-12-20T13:46:38Z",
    239734374.4537
+  ],
+  [
+   "2026-12-20T13:47:15Z",
+   239734374.2593
+  ],
+  [
+   "2026-12-20T13:48:37Z",
+   239734373.3493
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T20:38:44Z",
-   "msg": "ΚΛΕΙΣΙΜΟ SHILLED [SpyDefiLive] — SL -40% — -4.55$ (κορυφή +2%)"
-  },
   {
    "t": "2026-12-18T20:40:48Z",
    "msg": "ΑΓΟΡΑ SEAL — call από SpyDefiLive (πριν 3′) @ 1.774e-05, ρευστ. 7,483$"
@@ -56002,9 +55997,13 @@
   {
    "t": "2026-12-20T13:40:38Z",
    "msg": "ΚΛΕΙΣΙΜΟ CSM [SpyDefiLiveSol] — SL -40% — -9.63$ (κορυφή +1%)"
+  },
+  {
+   "t": "2026-12-20T13:48:37Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BROK [SpyDefiLive] — 12 ώρες — -1.84$ (κορυφή +20%)"
   }
  ],
- "last_run": "2026-12-20T13:46:38Z",
+ "last_run": "2026-12-20T13:48:37Z",
  "next_id": 1933,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -56043,8 +56042,8 @@
    "last_id": 51731,
    "posts": 6421,
    "calls": 5300,
-   "pnl": 239594384.8014,
-   "trades": 1509,
+   "pnl": 239594382.9611,
+   "trades": 1510,
    "wins": 359,
    "dupes": 1418
   },
