@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 2565045.8615990975,
+ "balance": 2565042.5771154007,
  "positions": [
   {
    "id": 3362,
@@ -27,38 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 16.9,
    "low_pct": -26.8,
-   "value": -2.4079,
+   "value": -2.7845,
    "missing": 0,
-   "last_pct": -17.75
-  },
-  {
-   "id": 3374,
-   "kind": "call",
-   "mint": "2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump",
-   "name": "SOLA",
-   "channel": "SpyDefiLive",
-   "entry_market": 6.162078475e-05,
-   "entry": 6.408561614e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T16:13:32Z",
-   "entry_ts": 1797783212,
-   "pool": "DWDQ5vb1pj36fsxzxgThAVEkmSVBAfbVsdnescudDEbk",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "HANcjmXUgZ5as9nUFcKC7ang9hwJcMYE7fCF5LrXZf4j": 2357.44,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 714.12,
-    "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi": 685.25,
-    "6bdkfmZsgGb8sDDheZXLrRNT2TgsVSB3wVNhA43B7QfE": 570.34,
-    "7TWvES3GnghMGrYqvaXwJYsBXzmHnHg4ajQqAvuRSbRt": 409.49
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 10.6,
-   "low_pct": -32.2,
-   "value": -3.7384,
-   "missing": 0,
-   "last_pct": -32.17
+   "last_pct": -21.83
   },
   {
    "id": 3377,
@@ -85,9 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 8.8,
    "low_pct": -4.0,
-   "value": -0.7788,
+   "value": -0.8881,
    "missing": 0,
-   "last_pct": -0.1
+   "last_pct": -1.29
   }
  ],
  "closed": [
@@ -23265,6 +23236,29 @@
    "pnl_pct": -47.26,
    "reason": "SL -40%",
    "hold_min": 7.4
+  },
+  {
+   "id": 3374,
+   "kind": "call",
+   "mint": "2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump",
+   "name": "SOLA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-20T16:13:32Z",
+   "entry_market": 6.162078475e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 10.6,
+   "low_pct": -32.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T17:18:39Z",
+   "exit_market": 4.483e-05,
+   "pnl": -3.2845,
+   "pnl_pct": -32.84,
+   "reason": "dump: οι insiders πούλησαν 59%",
+   "hold_min": 65.1
   }
  ],
  "seen": {},
@@ -23274,7 +23268,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 30632,
+  "scans": 30634,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23282,14 +23276,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-16T22:26:46Z",
-   1843271.902
-  ],
-  [
-   "2026-12-16T22:28:09Z",
-   1843271.5307
-  ],
   [
    "2026-12-16T22:29:08Z",
    1843271.5307
@@ -43281,13 +43267,17 @@
   [
    "2026-12-20T17:17:57Z",
    2565038.9365
+  ],
+  [
+   "2026-12-20T17:18:39Z",
+   2565040.1464
+  ],
+  [
+   "2026-12-20T17:19:54Z",
+   2565038.9045
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T22:46:10Z",
-   "msg": "ΑΓΟΡΑ Clawd [SpyDefiLive] — call @ 8.51589e-06 · σημάδια: ρηχό pool"
-  },
   {
    "t": "2026-12-18T22:50:25Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα AGI [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -44483,43 +44473,17 @@
   {
    "t": "2026-12-20T17:09:07Z",
    "msg": "ΚΛΕΙΣΙΜΟ SI — SL -40% — -4.73$ (κορυφή +10%)"
+  },
+  {
+   "t": "2026-12-20T17:18:39Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SOLA — dump: οι insiders πούλησαν 59% — -3.28$ (κορυφή +11%)"
   }
  ],
- "last_run": "2026-12-20T17:17:57Z",
+ "last_run": "2026-12-20T17:19:54Z",
  "next_id": 3383,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [
-  {
-   "id": 3380,
-   "kind": "call",
-   "mint": "EDtW3GMPsxCFy5XDXACRhdsrH357y4QrpecxWtYtETCH",
-   "name": "DAVINCI",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0005073460271,
-   "entry": 0.000527639868184,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T16:47:59Z",
-   "entry_ts": 1797785279,
-   "pool": "CNBkgtzadeJ4BxW13dNW4x1zLsW8r5gcgW37hfZDU9oF",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ρηχό pool"
-   ],
-   "insiders": {
-    "31LuZVPmU3G8RUUJgdTjwtEwP5KqF82sRgxtyEBQWk3M": 644.24,
-    "9qDhczfDnhayRToyo5JB3G9orbRRWUxP8E9tjzH7phG2": 603.28,
-    "3mRLsNTQhVNGwZnbkXziWY3F654GSZbgJQ7uUu8xdmDd": 358.66,
-    "gx4XUi5GeaSzMGYK9NzwPbGcR8icezhPata9fPLtT2i": 299.22,
-    "45t2x6kQPFu3Er7nfnfBCYDaGhNKSF2whLCJnVSNbVwZ": 234.45
-   },
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 28
-  }
- ],
+ "shadow": [],
  "events": [],
  "seen_mints": {
   "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797548166,
@@ -44534,8 +44498,6 @@
   "9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump": 1797603845,
   "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh": 1797699026,
   "3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump": 1797603429,
-  "Echk7BnsENsB8Uqa6Zf7eDtrnF1z7t8BFStWamnYpump": 1797527914,
-  "9eEFGNurqdN9ucdmzCYpJN42wEqhZrnfwq7z6kuive1m": 1797527914,
   "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump": 1797528045,
   "DXQAYifRgHmmqe6kJBxEuTovfftRVTxTjhTCmwZWpump": 1797528964,
   "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump": 1797530018,
@@ -44956,12 +44918,12 @@
   "HGB9ZmkrzbasajLaXjEbCYuAqemZbcifFXa8YYK5pump": 1797786106,
   "F6iJSYaeYippjcAo1FMBJin64TDSgenMxy2CKvJhpump": 1797786106
  },
- "last_dump_check": 1797786959,
+ "last_dump_check": 1797787119,
  "shield": {
-  "taken": 1023,
-  "taken_pnl": 2564945.4518,
-  "blocked": 2354,
-  "blocked_pnl": 232085120.4775,
+  "taken": 1024,
+  "taken_pnl": 2564942.1673,
+  "blocked": 2355,
+  "blocked_pnl": 232085110.939,
   "cluster_n": 9,
   "cluster_pnl": -24.5217
  },
@@ -102585,6 +102547,30 @@
    "pnl_pct": -61.01,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3380,
+   "kind": "call",
+   "mint": "EDtW3GMPsxCFy5XDXACRhdsrH357y4QrpecxWtYtETCH",
+   "name": "DAVINCI",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-20T16:47:59Z",
+   "entry_market": 0.0005073460271,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T17:19:54Z",
+   "exit_market": 2.5367301355e-05,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "reason": "χάθηκε η τιμή (rug;)",
+   "hold_min": 31.9
   }
  ],
  "wallets": {
