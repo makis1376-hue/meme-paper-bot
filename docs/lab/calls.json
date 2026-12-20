@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239734469.94317022,
+ "balance": 239734469.96877062,
  "positions": [
   {
    "id": 1861,
@@ -38,9 +38,9 @@
    "entry_liq": 38893,
    "peak_pct": 22.6,
    "low_pct": -27.6,
-   "value": -2.7613,
+   "value": -2.6852,
    "missing": 0,
-   "last_pct": -21.58
+   "last_pct": -20.76
   },
   {
    "id": 1892,
@@ -57,9 +57,9 @@
    "entry_liq": 100286,
    "peak_pct": 20.1,
    "low_pct": -4.4,
-   "value": -0.2795,
+   "value": -0.5873,
    "missing": 0,
-   "last_pct": 5.31
+   "last_pct": 1.97
   },
   {
    "id": 1898,
@@ -115,27 +115,8 @@
    "peak_pct": 0.0,
    "low_pct": -5.8,
    "value": -1.0792,
-   "missing": 22,
+   "missing": 24,
    "last_pct": -3.36
-  },
-  {
-   "id": 1910,
-   "mint": "7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump",
-   "name": "SANTARALLY",
-   "channel": "SpyDefiLive",
-   "msg": 51662,
-   "entry_market": 7.572e-05,
-   "entry": 7.87488e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T05:47:08Z",
-   "entry_ts": 1797745628,
-   "delay_min": 0.5,
-   "entry_liq": 16883,
-   "peak_pct": 73.7,
-   "low_pct": -2.9,
-   "value": 2.0675,
-   "missing": 0,
-   "last_pct": 30.73
   }
  ],
  "closed": [
@@ -34392,6 +34373,24 @@
    "peak_pct": 9.9,
    "low_pct": -4.4,
    "reason": "χάθηκε η τιμή (rug;)"
+  },
+  {
+   "id": 1910,
+   "name": "SANTARALLY",
+   "mint": "7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump",
+   "channel": "SpyDefiLive",
+   "msg": 51662,
+   "entry_time": "2026-12-20T05:47:08Z",
+   "exit_time": "2026-12-20T06:08:30Z",
+   "delay_min": 0.5,
+   "entry_market": 7.572e-05,
+   "exit_market": 8.224e-05,
+   "hold_min": 21.4,
+   "pnl": 0.0256,
+   "pnl_pct": 0.26,
+   "peak_pct": 73.7,
+   "low_pct": -2.9,
+   "reason": "κλείδωμα κέρδους (κορυφή +74%)"
   }
  ],
  "seen": {},
@@ -34401,19 +34400,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29984,
+  "scans": 29986,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-16T10:58:39Z",
-   653477.7338
-  ],
-  [
-   "2026-12-16T10:59:19Z",
-   653477.5412
-  ],
   [
    "2026-12-16T11:00:40Z",
    653477.2724
@@ -54405,13 +54396,17 @@
   [
    "2026-12-20T06:07:08Z",
    239734463.6003
+  ],
+  [
+   "2026-12-20T06:08:30Z",
+   239734461.5356
+  ],
+  [
+   "2026-12-20T06:09:07Z",
+   239734461.3267
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T09:55:50Z",
-   "msg": "ΑΓΟΡΑ GiGi — call από SpyDefiLive (πριν 3′) @ 2.022e-05, ρευστ. 10,941$"
-  },
   {
    "t": "2026-12-18T09:58:30Z",
    "msg": "ΚΛΕΙΣΙΜΟ SAN [SpyDefiLive] — SL -40% — -4.62$ (κορυφή +12%)"
@@ -55607,9 +55602,13 @@
   {
    "t": "2026-12-20T06:04:27Z",
    "msg": "ΚΛΕΙΣΙΜΟ AutoZone [SpyDefiLive] — χάθηκε η τιμή (rug;) — -9.54$ (κορυφή +10%)"
+  },
+  {
+   "t": "2026-12-20T06:08:30Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SANTARALLY [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +74%) — +0.03$ (κορυφή +74%)"
   }
  ],
- "last_run": "2026-12-20T06:07:08Z",
+ "last_run": "2026-12-20T06:09:07Z",
  "next_id": 1911,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -55648,9 +55647,9 @@
    "last_id": 51664,
    "posts": 6354,
    "calls": 5245,
-   "pnl": 239594466.9294,
-   "trades": 1491,
-   "wins": 356,
+   "pnl": 239594466.955,
+   "trades": 1492,
+   "wins": 357,
    "dupes": 1406
   },
   "Doraemon_Call": {
