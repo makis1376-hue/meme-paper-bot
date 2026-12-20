@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239734339.89004692,
+ "balance": 239734335.23944452,
  "positions": [
   {
    "id": 1934,
@@ -19,9 +19,9 @@
    "entry_liq": 56149,
    "peak_pct": 18.1,
    "low_pct": -31.7,
-   "value": -2.8331,
+   "value": -2.8956,
    "missing": 0,
-   "last_pct": -22.36
+   "last_pct": -23.04
   },
   {
    "id": 1943,
@@ -36,11 +36,11 @@
    "entry_ts": 1797784020,
    "delay_min": 1.6,
    "entry_liq": 32343,
-   "peak_pct": 14.6,
+   "peak_pct": 15.9,
    "low_pct": -19.8,
-   "value": 0.5764,
+   "value": 0.6947,
    "missing": 0,
-   "last_pct": 14.58
+   "last_pct": 15.86
   },
   {
    "id": 1954,
@@ -57,9 +57,9 @@
    "entry_liq": 149232,
    "peak_pct": 11.4,
    "low_pct": -12.2,
-   "value": -0.9928,
+   "value": -1.1466,
    "missing": 0,
-   "last_pct": -2.42
+   "last_pct": -4.09
   },
   {
    "id": 1958,
@@ -76,9 +76,9 @@
    "entry_liq": 140878,
    "peak_pct": 12.4,
    "low_pct": -10.2,
-   "value": -1.3127,
+   "value": -0.9032,
    "missing": 0,
-   "last_pct": -5.89
+   "last_pct": -1.45
   },
   {
    "id": 1962,
@@ -119,25 +119,6 @@
    "last_pct": 0.0
   },
   {
-   "id": 1969,
-   "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-   "name": "SCLAUDE",
-   "channel": "SpyDefiLive",
-   "msg": 51841,
-   "entry_market": 0.0001328,
-   "entry": 0.000138112,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T23:33:33Z",
-   "entry_ts": 1797809613,
-   "delay_min": 2.1,
-   "entry_liq": 22967,
-   "peak_pct": 0.0,
-   "low_pct": -32.6,
-   "value": -3.7824,
-   "missing": 0,
-   "last_pct": -32.64
-  },
-  {
    "id": 1970,
    "mint": "3j7u2hHQLf2nfSWxiUCxtc9X9WMQQnqYGhXfjq9LSixM",
    "name": "SUX",
@@ -150,9 +131,11 @@
    "entry_ts": 1797809815,
    "delay_min": 3.1,
    "entry_liq": 11932,
-   "peak_pct": 0.0,
+   "peak_pct": 25.6,
    "low_pct": 0.0,
-   "value": 0.0
+   "value": 1.5893,
+   "missing": 0,
+   "last_pct": 25.55
   }
  ],
  "closed": [
@@ -35471,6 +35454,24 @@
    "peak_pct": 0.0,
    "low_pct": -50.1,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1969,
+   "name": "SCLAUDE",
+   "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
+   "channel": "SpyDefiLive",
+   "msg": 51841,
+   "entry_time": "2026-12-20T23:33:33Z",
+   "exit_time": "2026-12-20T23:37:33Z",
+   "delay_min": 2.1,
+   "entry_market": 0.0001328,
+   "exit_market": 7.696e-05,
+   "hold_min": 4.0,
+   "pnl": -4.6506,
+   "pnl_pct": -46.51,
+   "peak_pct": 0.0,
+   "low_pct": -42.0,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -35480,19 +35481,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 31000,
+  "scans": 31002,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-17T04:43:22Z",
-   653632.5224
-  ],
-  [
-   "2026-12-17T04:44:41Z",
-   653631.4556
-  ],
   [
    "2026-12-17T04:45:22Z",
    653631.1443
@@ -55484,13 +55477,17 @@
   [
    "2026-12-20T23:36:55Z",
    239734329.8627
+  ],
+  [
+   "2026-12-20T23:37:33Z",
+   239734329.9867
+  ],
+  [
+   "2026-12-20T23:38:52Z",
+   239734330.8953
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-19T06:48:33Z",
-   "msg": "ΑΓΟΡΑ ABCDEFGHIJKLMNOPQRSTUVWXYZ — call από SpyDefiLive (πριν 0′) @ 0.0001356, ρευστ. 24,561$"
-  },
   {
    "t": "2026-12-19T06:55:52Z",
    "msg": "ΚΛΕΙΣΙΜΟ SCLAUDE [SpyDefiLive] — SL -40% — -4.50$ (κορυφή +37%)"
@@ -56686,9 +56683,13 @@
   {
    "t": "2026-12-20T23:36:55Z",
    "msg": "ΑΓΟΡΑ SUX — call από SpyDefiLive (πριν 3′) @ 2.904e-05, ρευστ. 11,932$"
+  },
+  {
+   "t": "2026-12-20T23:37:33Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SCLAUDE [SpyDefiLive] — SL -40% — -4.65$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-20T23:36:55Z",
+ "last_run": "2026-12-20T23:38:52Z",
  "next_id": 1971,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -56727,8 +56728,8 @@
    "last_id": 51842,
    "posts": 6532,
    "calls": 5399,
-   "pnl": 239594351.1228,
-   "trades": 1542,
+   "pnl": 239594346.4722,
+   "trades": 1543,
    "wins": 368,
    "dupes": 1447
   },
