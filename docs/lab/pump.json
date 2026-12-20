@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 2565057.230476742,
+ "balance": 2565055.582355459,
  "positions": [
   {
    "id": 3330,
@@ -26,35 +26,6 @@
    "value": 3.523,
    "missing": 0,
    "last_pct": 46.5
-  },
-  {
-   "id": 3347,
-   "kind": "call",
-   "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
-   "name": "NOVA",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0005401272068,
-   "entry": 0.000561732295072,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T11:20:54Z",
-   "entry_ts": 1797765654,
-   "pool": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "BFxBGrAbRZtK2ZjZCQ4L7jzFg5mmNW6wUyBKNgm9NCec": 1158.17,
-    "9ZFWGz76w13CPVpxgUATPY238gjeqdw66JioyEuv5xTp": 586.51,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 573.29,
-    "67Ko4pWtbdw2J8vhbFTJy7KT72HNsyZjxzhCDRN9jior": 478.42,
-    "9qq95om6nue6Wue4g7xzHacMhYdGdoU2Mns9Zj57giqU": 396.55
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 2.1,
-   "low_pct": -11.5,
-   "value": -1.7079,
-   "missing": 0,
-   "last_pct": -10.17
   }
  ],
  "closed": [
@@ -23027,6 +22998,29 @@
    "pnl_pct": 113.81,
    "reason": "TP +100%",
    "hold_min": 228.2
+  },
+  {
+   "id": 3347,
+   "kind": "call",
+   "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+   "name": "NOVA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-20T11:20:54Z",
+   "entry_market": 0.0005401272068,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 2.1,
+   "low_pct": -11.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T12:50:36Z",
+   "exit_market": 0.0004887,
+   "pnl": -1.6481,
+   "pnl_pct": -16.48,
+   "reason": "dump: οι insiders πούλησαν 63%",
+   "hold_min": 89.7
   }
  ],
  "seen": {},
@@ -23036,7 +23030,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 30374,
+  "scans": 30376,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23044,14 +23038,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-16T17:40:31Z",
-   1843289.0952
-  ],
-  [
-   "2026-12-16T17:41:17Z",
-   1843289.2301
-  ],
   [
    "2026-12-16T17:42:13Z",
    1843289.3083
@@ -43043,13 +43029,17 @@
   [
    "2026-12-20T12:48:37Z",
    2565059.0456
+  ],
+  [
+   "2026-12-20T12:49:43Z",
+   2565058.8986
+  ],
+  [
+   "2026-12-20T12:50:36Z",
+   2565059.1054
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T20:02:20Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BUDDY [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-18T20:11:47Z",
    "msg": "ΑΓΟΡΑ SHILLED [SpyDefiLive] — call @ 6.76292e-05 · σημάδια: φούσκωσε ήδη πριν το call"
@@ -44245,9 +44235,13 @@
   {
    "t": "2026-12-20T12:45:42Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CL [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
+  },
+  {
+   "t": "2026-12-20T12:50:36Z",
+   "msg": "ΚΛΕΙΣΙΜΟ NOVA — dump: οι insiders πούλησαν 63% — -1.65$ (κορυφή +2%)"
   }
  ],
- "last_run": "2026-12-20T12:48:37Z",
+ "last_run": "2026-12-20T12:50:36Z",
  "next_id": 3357,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44281,37 +44275,6 @@
    "value": -2.6979,
    "missing": 0,
    "last_pct": -20.89
-  },
-  {
-   "id": 3353,
-   "kind": "call",
-   "mint": "9LyFrnsTJCF9byFNbmsd8sDDdfXMkbehBs3KimxpRUNE",
-   "name": "AtomicRune",
-   "channel": "SpyDefiLive",
-   "entry_market": 8.942831608e-06,
-   "entry": 9.30054487232e-06,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T12:20:32Z",
-   "entry_ts": 1797769232,
-   "pool": "57ZvVseqKcwkobJKLGoSfy42ZNDZF949XVrYA3qftUWG",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ρηχό pool",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "HauxCxdmoZoNKxXMSi7j5S599vJxwkUqSZ1tSt6evN6Y": 415.58,
-    "24hKiRY3i58FE3FmeEDVD24tCXEYS3kaRdyT8h8vjiF6": 309.54,
-    "6uXYnoCVG2jmqdxh9GjDgpSMZWDqk9FpSVNH6526Lcwg": 259.33,
-    "GusE4YF6RguApQVKEWYpvkAKzpRHEQB1STZFqPGfy9WX": 237.46,
-    "DhJwVN4zHHaUF8wWse3iptd8sKpzPvEjtDHW88HUmmmN": 236.99
-   },
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 29
   }
  ],
  "events": [],
@@ -44754,12 +44717,12 @@
   "GYDZMWPYtBc6wSXqsM5yft3ubXZM6ASmYMFjiZrHpump": 1797769865,
   "5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump": 1797770742
  },
- "last_dump_check": 1797770868,
+ "last_dump_check": 1797771036,
  "shield": {
-  "taken": 1014,
-  "taken_pnl": 2564956.8207,
-  "blocked": 2337,
-  "blocked_pnl": 232085195.8873,
+  "taken": 1015,
+  "taken_pnl": 2564955.1726,
+  "blocked": 2338,
+  "blocked_pnl": 232085186.3488,
   "cluster_n": 9,
   "cluster_pnl": -24.5217
  },
@@ -101957,6 +101920,32 @@
    "pnl_pct": -55.12,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3353,
+   "kind": "call",
+   "mint": "9LyFrnsTJCF9byFNbmsd8sDDdfXMkbehBs3KimxpRUNE",
+   "name": "AtomicRune",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-20T12:20:32Z",
+   "entry_market": 8.942831608e-06,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T12:49:43Z",
+   "exit_market": 4.4714158040000007e-07,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "reason": "χάθηκε η τιμή (rug;)",
+   "hold_min": 29.2
   }
  ],
  "wallets": {
