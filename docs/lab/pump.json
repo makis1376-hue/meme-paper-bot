@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843113.538545856,
+ "balance": 1843108.6754376502,
  "positions": [
   {
    "id": 3295,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 20.4,
    "low_pct": -4.1,
-   "value": -0.6731,
+   "value": -0.7143,
    "missing": 0,
-   "last_pct": 1.04
+   "last_pct": 0.6
   },
   {
    "id": 3301,
@@ -87,9 +87,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -31.8,
-   "value": -1.7416,
+   "value": -1.7701,
    "missing": 0,
-   "last_pct": -10.53
+   "last_pct": -10.84
   },
   {
    "id": 3321,
@@ -116,38 +116,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.0,
    "low_pct": -9.7,
-   "value": -0.6749,
+   "value": -0.8007,
    "missing": 0,
-   "last_pct": 1.02
-  },
-  {
-   "id": 3322,
-   "kind": "call",
-   "mint": "BrwYAWANwLq3pNPtmdm6HrmKYx4uTq8DCJVNYwmse1At",
-   "name": "IMAGO",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.045840651e-05,
-   "entry": 3.16767427704e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T06:15:28Z",
-   "entry_ts": 1797747328,
-   "pool": "6433zZYWvm9LkfDonbcw9Xu8NSDabd3AaTmR3EhDqqar",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2TX9B9C21NoeukYENyE9dmAPxuefiJ673Yb9NsA6ytd4": 743.46,
-    "4WYu1Cay5nbutXznB6nBtvuTWJfiAKAD9cnPgUfDXq25": 298.48,
-    "Ep7PGV7FTWXPDF1cRPe3jguwn3qpfBr8SVQ4XE3tW1wM": 292.65,
-    "AGgoQrvTGXKKRGp72xq6udoEgeTF8PSEfdGgYMfq3NM9": 292.65,
-    "5He5nrTeAKw4VjnUYuKgiLpFZpc1NgQB78Hw4onpF6nk": 229.65
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -28.2,
-   "value": -3.372,
-   "missing": 0,
-   "last_pct": -28.2
+   "last_pct": -0.34
   }
  ],
  "closed": [
@@ -22798,6 +22769,29 @@
    "pnl_pct": -54.15,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3322,
+   "kind": "call",
+   "mint": "BrwYAWANwLq3pNPtmdm6HrmKYx4uTq8DCJVNYwmse1At",
+   "name": "IMAGO",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-20T06:15:28Z",
+   "entry_market": 3.045840651e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -44.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T06:19:45Z",
+   "exit_market": 1.695e-05,
+   "pnl": -4.8631,
+   "pnl_pct": -48.63,
+   "reason": "SL -40%",
+   "hold_min": 4.3
   }
  ],
  "seen": {},
@@ -22807,7 +22801,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29992,
+  "scans": 29994,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22815,14 +22809,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-16T11:06:39Z",
-   1843298.9216
-  ],
-  [
-   "2026-12-16T11:07:50Z",
-   1843299.0351
-  ],
   [
    "2026-12-16T11:08:39Z",
    1843298.6662
@@ -42814,13 +42800,17 @@
   [
    "2026-12-20T06:18:01Z",
    1843105.1663
+  ],
+  [
+   "2026-12-20T06:19:45Z",
+   1843103.4797
+  ],
+  [
+   "2026-12-20T06:20:01Z",
+   1843103.4797
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T15:36:35Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MULTIPOOL [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-18T15:41:07Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα kiti [SpyDefiLive] — ρηχό pool, ολοκαίνουριο pool"
@@ -44016,9 +44006,13 @@
   {
    "t": "2026-12-20T06:15:28Z",
    "msg": "ΑΓΟΡΑ IMAGO [SpyDefiLive] — call @ 3.04584e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-20T06:19:45Z",
+   "msg": "ΚΛΕΙΣΙΜΟ IMAGO — SL -40% — -4.86$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-20T06:18:01Z",
+ "last_run": "2026-12-20T06:20:01Z",
  "next_id": 3323,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44540,10 +44534,10 @@
   "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797747052,
   "BrwYAWANwLq3pNPtmdm6HrmKYx4uTq8DCJVNYwmse1At": 1797747328
  },
- "last_dump_check": 1797747466,
+ "last_dump_check": 1797747601,
  "shield": {
-  "taken": 1000,
-  "taken_pnl": 1843013.1288,
+  "taken": 1001,
+  "taken_pnl": 1843008.2657,
   "blocked": 2313,
   "blocked_pnl": 232085292.3186,
   "cluster_n": 9,
