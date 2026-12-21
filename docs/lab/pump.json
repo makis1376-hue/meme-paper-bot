@@ -69,11 +69,11 @@
     "9sK738XzYrt9Jkhy1iL5zLjv4Us18t65o7ACmzMbLUXf": 478.93
    },
    "cluster_pct": 0.0,
-   "peak_pct": 23.6,
+   "peak_pct": 27.4,
    "low_pct": -5.8,
-   "value": 1.2231,
+   "value": 1.453,
    "missing": 0,
-   "last_pct": 21.58
+   "last_pct": 24.07
   }
  ],
  "closed": [
@@ -23754,7 +23754,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 31229,
+  "scans": 31231,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23762,14 +23762,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-17T08:33:17Z",
-   1843239.8449
-  ],
-  [
-   "2026-12-17T08:33:32Z",
-   1843239.8449
-  ],
   [
    "2026-12-17T08:34:50Z",
    1843239.4559
@@ -43761,6 +43753,14 @@
   [
    "2026-12-21T03:37:33Z",
    2878815.8054
+  ],
+  [
+   "2026-12-21T03:38:35Z",
+   2878816.3461
+  ],
+  [
+   "2026-12-21T03:39:33Z",
+   2878816.0353
   ]
  ],
  "log": [
@@ -44965,7 +44965,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Swan [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-21T03:37:33Z",
+ "last_run": "2026-12-21T03:39:33Z",
  "next_id": 3448,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44999,36 +44999,6 @@
    "value": -2.0092,
    "missing": 0,
    "last_pct": -13.43
-  },
-  {
-   "id": 3447,
-   "kind": "call",
-   "mint": "AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump",
-   "name": "Swan",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.733303528e-05,
-   "entry": 4.92263566912e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T03:35:12Z",
-   "entry_ts": 1797824112,
-   "pool": "8sUqUqL2ihUL6ZNQuJjpQN9nrhcV9sqH8VeDM29a7MdE",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 358.37,
-    "HHJaweKns2RAgdyNfWM9X2bxn3zGVo7qQCeoseWnHSqS": 175.49,
-    "GtnefhyKaZEDeepqRaaHutFrDCdQWfQP9ryxnuDEBnZx": 174.97,
-    "2yDEStr5muT5f11k8PUZTgbpMt77LQ8CVf4DEzSNA4ia": 138.89,
-    "C1S7siWajh74XsTu3fN2stYPndAnhoyTWemSF4e4RbpX": 137.77
-   },
-   "cluster_pct": null,
-   "peak_pct": 4.5,
-   "low_pct": -20.0,
-   "value": -2.6108,
-   "missing": 0,
-   "last_pct": -19.95
   }
  ],
  "events": [],
@@ -45434,12 +45404,12 @@
   "5nM1iz7gKmXHTcMpzwcwQM5oPpj1ACxbGKietBkPTZgn": 1797823913,
   "AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump": 1797824112
  },
- "last_dump_check": 1797824253,
+ "last_dump_check": 1797824373,
  "shield": {
   "taken": 1045,
   "taken_pnl": 2878716.8096,
-  "blocked": 2396,
-  "blocked_pnl": 232084974.4025,
+  "blocked": 2397,
+  "blocked_pnl": 232084969.6582,
   "cluster_n": 9,
   "cluster_pnl": -24.5217
  },
@@ -104099,6 +104069,30 @@
    "pnl_pct": -54.16,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3447,
+   "kind": "call",
+   "mint": "AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump",
+   "name": "Swan",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-21T03:35:12Z",
+   "entry_market": 4.733303528e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 4.5,
+   "low_pct": -43.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-21T03:38:35Z",
+   "exit_market": 2.695e-05,
+   "pnl": -4.7443,
+   "pnl_pct": -47.44,
+   "reason": "SL -40%",
+   "hold_min": 3.4
   }
  ],
  "wallets": {
