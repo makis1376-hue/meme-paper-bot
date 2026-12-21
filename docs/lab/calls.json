@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239734293.48200765,
+ "balance": 239734288.8913265,
  "positions": [
   {
    "id": 1943,
@@ -19,9 +19,9 @@
    "entry_liq": 32343,
    "peak_pct": 37.7,
    "low_pct": -19.8,
-   "value": -0.6334,
+   "value": -0.7298,
    "missing": 0,
-   "last_pct": 1.47
+   "last_pct": 0.43
   },
   {
    "id": 1954,
@@ -38,9 +38,9 @@
    "entry_liq": 149232,
    "peak_pct": 11.4,
    "low_pct": -12.2,
-   "value": -0.1753,
+   "value": -0.2102,
    "missing": 0,
-   "last_pct": 6.43
+   "last_pct": 6.06
   },
   {
    "id": 1958,
@@ -57,9 +57,9 @@
    "entry_liq": 140878,
    "peak_pct": 18.7,
    "low_pct": -10.2,
-   "value": 0.9578,
+   "value": 0.9355,
    "missing": 0,
-   "last_pct": 18.71
+   "last_pct": 18.47
   },
   {
    "id": 1962,
@@ -138,25 +138,6 @@
    "last_pct": -13.37
   },
   {
-   "id": 1980,
-   "mint": "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump",
-   "name": "XEXE",
-   "channel": "GemsmineEth",
-   "msg": 30949,
-   "entry_market": 0.0001258,
-   "entry": 0.000130832,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T01:21:12Z",
-   "entry_ts": 1797816072,
-   "delay_min": 1.2,
-   "entry_liq": 22155,
-   "peak_pct": 35.8,
-   "low_pct": -32.6,
-   "value": -2.6036,
-   "missing": 0,
-   "last_pct": -19.87
-  },
-  {
    "id": 1982,
    "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
    "name": "INSTAR",
@@ -171,9 +152,9 @@
    "entry_liq": 69140,
    "peak_pct": 0.0,
    "low_pct": -5.2,
-   "value": -0.8222,
+   "value": -0.8998,
    "missing": 0,
-   "last_pct": -0.57
+   "last_pct": -1.41
   }
  ],
  "closed": [
@@ -35690,6 +35671,24 @@
    "peak_pct": 85.8,
    "low_pct": -30.8,
    "reason": "κλείδωμα κέρδους (κορυφή +86%)"
+  },
+  {
+   "id": 1980,
+   "name": "XEXE",
+   "mint": "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump",
+   "channel": "GemsmineEth",
+   "msg": 30949,
+   "entry_time": "2026-12-21T01:21:12Z",
+   "exit_time": "2026-12-21T02:36:45Z",
+   "delay_min": 1.2,
+   "entry_market": 0.0001258,
+   "exit_market": 7.372e-05,
+   "hold_min": 75.6,
+   "pnl": -4.5907,
+   "pnl_pct": -45.91,
+   "peak_pct": 35.8,
+   "low_pct": -41.4,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -35699,19 +35698,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 31167,
+  "scans": 31169,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-17T07:30:50Z",
-   653578.8124
-  ],
-  [
-   "2026-12-17T07:31:31Z",
-   653578.67
-  ],
   [
    "2026-12-17T07:32:48Z",
    653577.5503
@@ -55703,13 +55694,17 @@
   [
    "2026-12-21T02:34:47Z",
    239734283.463
+  ],
+  [
+   "2026-12-21T02:35:25Z",
+   239734283.5455
+  ],
+  [
+   "2026-12-21T02:36:45Z",
+   239734281.2447
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-19T10:43:21Z",
-   "msg": "ΑΓΟΡΑ WHOSRIGHT — call από SpyDefiLiveSol (πριν 0′) @ 4.718e-05, ρευστ. 13,496$"
-  },
   {
    "t": "2026-12-19T10:50:40Z",
    "msg": "ΚΛΕΙΣΙΜΟ WAVE [SpyDefiLive] — SL -40% — -9.79$ (κορυφή +15%)"
@@ -56905,9 +56900,13 @@
   {
    "t": "2026-12-21T02:24:53Z",
    "msg": "ΚΛΕΙΣΙΜΟ BEACH [SMOKERSCLUB420415] — κλείδωμα κέρδους (κορυφή +86%) — -0.89$ (κορυφή +86%)"
+  },
+  {
+   "t": "2026-12-21T02:36:45Z",
+   "msg": "ΚΛΕΙΣΙΜΟ XEXE [GemsmineEth] — SL -40% — -4.59$ (κορυφή +36%)"
   }
  ],
- "last_run": "2026-12-21T02:34:47Z",
+ "last_run": "2026-12-21T02:36:45Z",
  "next_id": 1983,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -56977,8 +56976,8 @@
    "posts": 3104,
    "calls": 2553,
    "dupes": 1818,
-   "pnl": -255.6566,
-   "trades": 234,
+   "pnl": -260.2473,
+   "trades": 235,
    "wins": 67
   },
   "TOXICgambols": {
