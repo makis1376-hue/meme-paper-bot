@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 2878822.6459422386,
+ "balance": 2878820.6357877604,
  "positions": [
   {
    "id": 3430,
@@ -50,38 +50,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 32.9,
    "low_pct": -5.8,
-   "value": -0.1867,
+   "value": -0.2101,
    "missing": 0,
-   "last_pct": 6.31
-  },
-  {
-   "id": 3451,
-   "kind": "call",
-   "mint": "HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump",
-   "name": "neuron",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.746678773e-05,
-   "entry": 3.89654592392e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T05:45:11Z",
-   "entry_ts": 1797831911,
-   "pool": "GNGv8w137nbDFoKnHzeDoCmZWtSAofBtEmkBbUwyNeKp",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "DB4DzzH7VfBdVQFdvWTAHZMwqwk6Fw23KXFULFLQ27xM": 593.69,
-    "4LXAFVZUUTdcqLCmgHq2NZmgLB2arRxp9wuYVa6rnx5C": 290.01,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 212.63,
-    "3GaJAbf9WtCE4GQAPPfsdFMMfZ8HpZ6us5ZMnK2ZfceV": 145.88,
-    "6taC76M3NPKmhJ6W7ALBK9N5BDAFjjdtHK7bdB6MoqL7": 117.18
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 14.8,
-   "low_pct": -21.1,
-   "value": -2.0102,
-   "missing": 0,
-   "last_pct": -13.44
+   "last_pct": 6.06
   }
  ],
  "closed": [
@@ -23820,6 +23791,29 @@
    "pnl_pct": -49.31,
    "reason": "SL -40%",
    "hold_min": 5.3
+  },
+  {
+   "id": 3451,
+   "kind": "call",
+   "mint": "HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump",
+   "name": "neuron",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-21T05:45:11Z",
+   "entry_market": 3.746678773e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 14.8,
+   "low_pct": -21.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-21T05:58:51Z",
+   "exit_market": 3.243e-05,
+   "pnl": -2.0102,
+   "pnl_pct": -20.1,
+   "reason": "dump: οι insiders πούλησαν 102%",
+   "hold_min": 13.7
   }
  ],
  "seen": {},
@@ -23829,7 +23823,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 31366,
+  "scans": 31368,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23837,14 +23831,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-17T10:50:26Z",
-   1843231.2392
-  ],
-  [
-   "2026-12-17T10:51:19Z",
-   1843231.2323
-  ],
   [
    "2026-12-17T10:52:23Z",
    1843231.1295
@@ -43836,13 +43822,17 @@
   [
    "2026-12-21T05:58:45Z",
    2878818.6198
+  ],
+  [
+   "2026-12-21T05:58:51Z",
+   2878818.6199
+  ],
+  [
+   "2026-12-21T06:01:00Z",
+   2878818.5965
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-19T15:06:15Z",
-   "msg": "ΚΛΕΙΣΙΜΟ TAYA — dump: οι insiders πούλησαν 66% — -1.22$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-19T15:12:23Z",
    "msg": "ΑΓΟΡΑ JOSE [SpyDefiLive] — call @ 2.53482e-05 · σημάδια: φούσκωσε ήδη πριν το call"
@@ -45038,9 +45028,13 @@
   {
    "t": "2026-12-21T05:45:11Z",
    "msg": "ΑΓΟΡΑ neuron [SpyDefiLive] — call @ 3.74668e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-21T05:58:51Z",
+   "msg": "ΚΛΕΙΣΙΜΟ neuron — dump: οι insiders πούλησαν 102% — -2.01$ (κορυφή +15%)"
   }
  ],
- "last_run": "2026-12-21T05:58:45Z",
+ "last_run": "2026-12-21T06:01:00Z",
  "next_id": 3452,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -45477,10 +45471,10 @@
   "rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump": 1797828514,
   "HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump": 1797831911
  },
- "last_dump_check": 1797832611,
+ "last_dump_check": 1797832860,
  "shield": {
-  "taken": 1048,
-  "taken_pnl": 2878722.2361,
+  "taken": 1049,
+  "taken_pnl": 2878720.2259,
   "blocked": 2398,
   "blocked_pnl": 232085006.169,
   "cluster_n": 9,
