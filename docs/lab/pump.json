@@ -2,29 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4851113.68958243,
+ "balance": 4851108.798499305,
  "positions": [
-  {
-   "id": 3487,
-   "kind": "call",
-   "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
-   "name": "LAMPORT",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 0.0005360762952,
-   "entry": 0.000557519347008,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T15:11:01Z",
-   "entry_ts": 1797865861,
-   "pool": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
-   "flags": [],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 1.0,
-   "low_pct": -39.9,
-   "value": -4.4537,
-   "missing": 0,
-   "last_pct": -39.92
-  },
   {
    "id": 3488,
    "kind": "call",
@@ -49,10 +28,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 0.6,
-   "low_pct": -5.8,
-   "value": -1.3029,
+   "low_pct": -7.5,
+   "value": -1.4587,
    "missing": 0,
-   "last_pct": -5.78
+   "last_pct": -7.47
   },
   {
    "id": 3494,
@@ -108,9 +87,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 41.6,
    "low_pct": -3.1,
-   "value": 1.8414,
+   "value": 1.4975,
    "missing": 0,
-   "last_pct": 28.28
+   "last_pct": 24.56
   },
   {
    "id": 3517,
@@ -167,7 +146,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 24
+   "missing": 26
   }
  ],
  "closed": [
@@ -24471,6 +24450,27 @@
    "pnl_pct": -18.02,
    "reason": "χρόνος",
    "hold_min": 360.2
+  },
+  {
+   "id": 3487,
+   "kind": "call",
+   "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
+   "name": "LAMPORT",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-12-21T15:11:01Z",
+   "entry_market": 0.0005360762952,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 1.0,
+   "low_pct": -44.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-21T20:34:08Z",
+   "exit_market": 0.0002967,
+   "pnl": -4.8911,
+   "pnl_pct": -48.91,
+   "reason": "SL -40%",
+   "hold_min": 323.1
   }
  ],
  "seen": {},
@@ -24480,7 +24480,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 32188,
+  "scans": 32190,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -24488,14 +24488,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-18T04:11:56Z",
-   1843167.6601
-  ],
-  [
-   "2026-12-18T04:12:58Z",
-   1843167.6601
-  ],
   [
    "2026-12-18T04:13:55Z",
    1843167.6601
@@ -44487,13 +44479,17 @@
   [
    "2026-12-21T20:32:39Z",
    4851110.7207
+  ],
+  [
+   "2026-12-21T20:32:46Z",
+   4851110.7207
+  ],
+  [
+   "2026-12-21T20:34:08Z",
+   4851109.7836
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-20T02:50:48Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SATPAD [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-20T03:20:13Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα FASTERMP [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -45689,9 +45685,13 @@
   {
    "t": "2026-12-21T20:26:16Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MAS [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-21T20:34:08Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LAMPORT — SL -40% — -4.89$ (κορυφή +1%)"
   }
  ],
- "last_run": "2026-12-21T20:32:39Z",
+ "last_run": "2026-12-21T20:34:08Z",
  "next_id": 3528,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -45724,9 +45724,9 @@
    "cluster_pct": null,
    "peak_pct": 73.9,
    "low_pct": 0.0,
-   "value": 4.1503,
+   "value": 4.0673,
    "missing": 0,
-   "last_pct": 53.29
+   "last_pct": 52.4
   },
   {
    "id": 3502,
@@ -45759,29 +45759,6 @@
    "last_pct": -1.27
   },
   {
-   "id": 3518,
-   "kind": "call",
-   "mint": "4DZXzvtWiSEeBSEWBzmp1v7DR6vZhVCJd8Y8d6rcpump",
-   "name": "YOBRO",
-   "channel": "SpyDefiLive",
-   "entry_market": 1.641266294e-05,
-   "entry": 1.70691694576e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T19:56:02Z",
-   "entry_ts": 1797882962,
-   "pool": "chFQkHp6hJCd3SkeApRC9B1eGYbgoF8ngMcve4gY5K2",
-   "flags": [
-    "ρηχό pool",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {},
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 29
-  },
-  {
    "id": 3519,
    "kind": "call",
    "mint": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
@@ -45807,9 +45784,9 @@
    "cluster_pct": null,
    "peak_pct": 20.2,
    "low_pct": -23.3,
-   "value": 0.3155,
+   "value": 0.5539,
    "missing": 0,
-   "last_pct": 11.75
+   "last_pct": 14.33
   },
   {
    "id": 3522,
@@ -45836,11 +45813,11 @@
     "TbyneDXxNZSL7kPp6dm1dBG7QS2quhu8Zt91S2fC7jm": 5197.66
    },
    "cluster_pct": null,
-   "peak_pct": 24.3,
+   "peak_pct": 28.3,
    "low_pct": 0.0,
-   "value": 1.4715,
+   "value": 1.842,
    "missing": 0,
-   "last_pct": 24.27
+   "last_pct": 28.29
   },
   {
    "id": 3523,
@@ -45862,9 +45839,9 @@
    "cluster_pct": null,
    "peak_pct": 36.4,
    "low_pct": -22.3,
-   "value": 2.5873,
+   "value": 0.1818,
    "missing": 0,
-   "last_pct": 36.36
+   "last_pct": 10.3
   },
   {
    "id": 3524,
@@ -45893,7 +45870,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 19
+   "missing": 21
   },
   {
    "id": 3525,
@@ -45924,7 +45901,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 10
+   "missing": 12
   },
   {
    "id": 3527,
@@ -45946,9 +45923,9 @@
    "cluster_pct": null,
    "peak_pct": 4.0,
    "low_pct": -13.1,
-   "value": -1.6087,
+   "value": -1.3549,
    "missing": 0,
-   "last_pct": -9.09
+   "last_pct": -6.34
   }
  ],
  "events": [],
@@ -45967,7 +45944,6 @@
   "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797733607,
   "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge": 1797699433,
   "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797834976,
-  "7L3t8Nn2tZXg4JbJPe2jfALUWXJiCQJKfe8F5jEcpump": 1797625994,
   "3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump": 1797626742,
   "8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump": 1797627542,
   "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797721947,
@@ -46342,10 +46318,10 @@
  },
  "last_dump_check": 1797885159,
  "shield": {
-  "taken": 1073,
-  "taken_pnl": 4851013.2797,
-  "blocked": 2438,
-  "blocked_pnl": 232178565.5203,
+  "taken": 1074,
+  "taken_pnl": 4851008.3886,
+  "blocked": 2439,
+  "blocked_pnl": 232178555.9818,
   "cluster_n": 9,
   "cluster_pnl": -24.5217
  },
@@ -106038,6 +106014,30 @@
    "pnl_pct": -54.67,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3518,
+   "kind": "call",
+   "mint": "4DZXzvtWiSEeBSEWBzmp1v7DR6vZhVCJd8Y8d6rcpump",
+   "name": "YOBRO",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-21T19:56:02Z",
+   "entry_market": 1.641266294e-05,
+   "flags": [
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-21T20:32:46Z",
+   "exit_market": 8.20633147e-07,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "reason": "χάθηκε η τιμή (rug;)",
+   "hold_min": 36.7
   }
  ],
  "wallets": {
