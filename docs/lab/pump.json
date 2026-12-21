@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 2878857.9503258727,
+ "balance": 2878851.478051779,
  "positions": [
   {
    "id": 3406,
@@ -51,35 +51,6 @@
    "value": -0.9523,
    "missing": 0,
    "last_pct": -1.98
-  },
-  {
-   "id": 3424,
-   "kind": "call",
-   "mint": "PeAJJR6uBUZCgKbY3yT9ri9MMEMFe39ggGEvscepump",
-   "name": "Pumpai",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.95111806e-05,
-   "entry": 4.1091627824e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T00:05:41Z",
-   "entry_ts": 1797811541,
-   "pool": "G7HRRvjxKSZCEB3QTrQE8i7ihTPZ9eicRtH6sNmKPYbn",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 509.95,
-    "83tZgtRCeJV551mdNzjtoBh5DLD9g8LnACwrco8AapT2": 367.54,
-    "FyoABqy5Uc15pfSDXQTEJgNUkAwGepbww3djFhSWroS4": 332.5,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 308.63,
-    "CBUdLx3zd7vpyoDsCZgtM7YfAukYWjLCrW92ifuCSxYy": 235.69
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -3.5,
-   "value": -1.0919,
-   "missing": 0,
-   "last_pct": -3.5
   }
  ],
  "closed": [
@@ -23573,6 +23544,29 @@
    "pnl_pct": 3138419.54,
    "reason": "TP +100%",
    "hold_min": 0.0
+  },
+  {
+   "id": 3424,
+   "kind": "call",
+   "mint": "PeAJJR6uBUZCgKbY3yT9ri9MMEMFe39ggGEvscepump",
+   "name": "Pumpai",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-21T00:05:41Z",
+   "entry_market": 3.95111806e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -61.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-21T00:07:13Z",
+   "exit_market": 1.51e-05,
+   "pnl": -6.4723,
+   "pnl_pct": -64.72,
+   "reason": "SL -40%",
+   "hold_min": 1.5
   }
  ],
  "seen": {},
@@ -23582,7 +23576,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 31028,
+  "scans": 31030,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23590,14 +23584,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-17T05:11:39Z",
-   1843250.4097
-  ],
-  [
-   "2026-12-17T05:12:41Z",
-   1843250.1912
-  ],
   [
    "2026-12-17T05:13:41Z",
    1843249.8059
@@ -43589,13 +43575,17 @@
   [
    "2026-12-21T00:05:41Z",
    2878855.3726
+  ],
+  [
+   "2026-12-21T00:06:32Z",
+   2878854.5315
+  ],
+  [
+   "2026-12-21T00:07:13Z",
+   2878849.9923
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-19T07:52:36Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Q48 [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-19T08:24:37Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα penh [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -44791,9 +44781,13 @@
   {
    "t": "2026-12-21T00:05:41Z",
    "msg": "ΑΓΟΡΑ Pumpai [SpyDefiLive] — call @ 3.95112e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-21T00:07:13Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Pumpai — SL -40% — -6.47$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-21T00:05:41Z",
+ "last_run": "2026-12-21T00:07:13Z",
  "next_id": 3425,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44824,9 +44818,9 @@
    "cluster_pct": null,
    "peak_pct": 12.0,
    "low_pct": -12.1,
-   "value": -1.0114,
+   "value": -0.9201,
    "missing": 0,
-   "last_pct": -2.62
+   "last_pct": -1.63
   },
   {
    "id": 3423,
@@ -44852,11 +44846,11 @@
     "2fmMTPCEPsgThhiv5A7HQ7ito2Gzcyy9YKdaGeCcXZUA": 234.8
    },
    "cluster_pct": null,
-   "peak_pct": 16.7,
+   "peak_pct": 25.9,
    "low_pct": -25.3,
-   "value": 0.6928,
+   "value": 1.3215,
    "missing": 0,
-   "last_pct": 15.84
+   "last_pct": 22.65
   }
  ],
  "events": [],
@@ -45273,8 +45267,8 @@
  },
  "last_dump_check": 1797811541,
  "shield": {
-  "taken": 1037,
-  "taken_pnl": 2878757.5406,
+  "taken": 1038,
+  "taken_pnl": 2878751.0683,
   "blocked": 2381,
   "blocked_pnl": 232085018.9169,
   "cluster_n": 9,
