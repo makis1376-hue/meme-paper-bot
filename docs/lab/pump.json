@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897717.020653431,
+ "balance": 4897728.201330836,
  "positions": [
   {
    "id": 3684,
@@ -32,35 +32,6 @@
    "value": -0.5282,
    "missing": 0,
    "last_pct": 2.61
-  },
-  {
-   "id": 3706,
-   "kind": "call",
-   "mint": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
-   "name": "FRAUDE",
-   "channel": "GemsmineEth",
-   "entry_market": 0.0001053790659,
-   "entry": 0.000109594228536,
-   "notional": 10.0,
-   "entry_time": "2026-12-22T23:14:41Z",
-   "entry_ts": 1797981281,
-   "pool": "GjrjfYsPFC6SXUT9aivNKHwZza5JuDysPyM4NsKLW1sQ",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "5a4KqesUgzQqP3PsLxCEKRo4spozmxZcFzmtCkQbMMLj": 3136.26,
-    "6F3xZvFvACXAq5ZvUXMo9f7Q3cVat5FrRnqpXWFA1LgL": 3124.99,
-    "6ztaJ3x9THLm7b6SC5nbSAQgXNAere3gvZgbh2rKjScj": 3091.3,
-    "2NG8aCNiQpnvkcWwDtHKr7gQJKWi64drduDwc19eNTu6": 3088.14,
-    "EM8qQz27sCPCQu5W2YBVsDh3iZX5duRdJyasU7aEeukF": 2866.16
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 72.1,
-   "low_pct": 0.0,
-   "value": 4.7774,
-   "missing": 0,
-   "last_pct": 60.09
   }
  ],
  "closed": [
@@ -26105,6 +26076,29 @@
    "pnl_pct": -52.97,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3706,
+   "kind": "call",
+   "mint": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
+   "name": "FRAUDE",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-22T23:14:41Z",
+   "entry_market": 0.0001053790659,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 129.5,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-22T23:20:29Z",
+   "exit_market": 0.0002418,
+   "pnl": 11.1807,
+   "pnl_pct": 111.81,
+   "reason": "TP +100%",
+   "hold_min": 5.8
   }
  ],
  "seen": {},
@@ -26114,7 +26108,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 33470,
+  "scans": 33472,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -26122,14 +26116,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-19T03:51:26Z",
-   1843052.6259
-  ],
-  [
-   "2026-12-19T03:52:28Z",
-   1843051.0147
-  ],
   [
    "2026-12-19T03:53:24Z",
    1843051.2663
@@ -46121,13 +46107,17 @@
   [
    "2026-12-22T23:19:15Z",
    4897721.2699
+  ],
+  [
+   "2026-12-22T23:20:29Z",
+   4897727.6731
+  ],
+  [
+   "2026-12-22T23:21:15Z",
+   4897727.6731
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-21T16:06:42Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BILLI [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-21T16:12:58Z",
    "msg": "ΑΓΟΡΑ Library [SpyDefiLive] — call @ 3.48503e-05 · σημάδια: ολοκαίνουριο pool"
@@ -47323,9 +47313,13 @@
   {
    "t": "2026-12-22T23:17:15Z",
    "msg": "ΚΛΕΙΣΙΜΟ DAWAE — rug (έφυγε η ρευστότητα) — -5.30$ (κορυφή +2%)"
+  },
+  {
+   "t": "2026-12-22T23:20:29Z",
+   "msg": "ΚΛΕΙΣΙΜΟ FRAUDE — TP +100% — +11.18$ (κορυφή +130%)"
   }
  ],
- "last_run": "2026-12-22T23:19:15Z",
+ "last_run": "2026-12-22T23:21:15Z",
  "next_id": 3708,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -47354,11 +47348,11 @@
     "AYXW3wur6D9qs2x1sBZ4DvRfMeSdDDG4fhzEbW13mPcM": 327.6
    },
    "cluster_pct": null,
-   "peak_pct": 43.1,
+   "peak_pct": 44.9,
    "low_pct": -30.0,
-   "value": 3.1173,
+   "value": 3.3779,
    "missing": 0,
-   "last_pct": 42.1
+   "last_pct": 44.93
   },
   {
    "id": 3700,
@@ -47387,9 +47381,9 @@
    "cluster_pct": null,
    "peak_pct": 11.3,
    "low_pct": -28.9,
-   "value": -0.9683,
+   "value": -0.8185,
    "missing": 0,
-   "last_pct": -2.16
+   "last_pct": -0.53
   },
   {
    "id": 3702,
@@ -47417,9 +47411,9 @@
    "cluster_pct": null,
    "peak_pct": 48.5,
    "low_pct": -28.7,
-   "value": 0.1189,
+   "value": 1.525,
    "missing": 0,
-   "last_pct": 9.62
+   "last_pct": 24.85
   },
   {
    "id": 3705,
@@ -47449,7 +47443,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 5
+   "missing": 7
   }
  ],
  "events": [],
@@ -47884,10 +47878,10 @@
   "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump": 1797981281,
   "9K438vQ1fKELZ9Y5KtR9NvyQY5q6qoTxvDN2UEr7pump": 1797981435
  },
- "last_dump_check": 1797981555,
+ "last_dump_check": 1797981675,
  "shield": {
-  "taken": 1150,
-  "taken_pnl": 4897616.6109,
+  "taken": 1151,
+  "taken_pnl": 4897627.7916,
   "blocked": 2550,
   "blocked_pnl": 232223284.8142,
   "cluster_n": 10,
