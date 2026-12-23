@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897717.685572729,
+ "balance": 4897726.7451404,
  "positions": [
   {
    "id": 3741,
@@ -32,35 +32,6 @@
    "value": -0.7889,
    "missing": 0,
    "last_pct": -0.21
-  },
-  {
-   "id": 3742,
-   "kind": "call",
-   "mint": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
-   "name": "DOOM",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.57965025e-05,
-   "entry": 4.76283626e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-23T06:36:04Z",
-   "entry_ts": 1798007764,
-   "pool": "2j8SqUerAKR3wQCH5iwHSSesBeS6M5rvcydJdHR2eYX9",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "HgAhL3V5dUqQkodbSPUBMna2THMgqSTav3trumEYgG2p": 860.56,
-    "CgVTCtrh7rnpvYFyWz42zDTKAM51tmFUTmKG6PRqZvUQ": 669.76,
-    "8WqrvFMgKXUH6Q1jfFeWqf7wi1UF79bqpKWvNPpARxxa": 197.63,
-    "GC3c8dB2jQ27Md5RWrgM7VZaCyStBgp2mKU3TUgRYDGq": 185.46,
-    "4Z49w3CZHjcgagsk1bxZGWao6yH7uoDCBMtBsqydzRsu": 144.32
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 84.6,
-   "low_pct": 0.0,
-   "value": 7.044,
-   "missing": 0,
-   "last_pct": 84.64
   }
  ],
  "closed": [
@@ -26289,6 +26260,29 @@
    "pnl_pct": -35.31,
    "reason": "χρόνος",
    "hold_min": 360.7
+  },
+  {
+   "id": 3742,
+   "kind": "call",
+   "mint": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
+   "name": "DOOM",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-23T06:36:04Z",
+   "entry_market": 4.57965025e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 106.5,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-23T06:47:04Z",
+   "exit_market": 9.456e-05,
+   "pnl": 9.0596,
+   "pnl_pct": 90.6,
+   "reason": "TP +100%",
+   "hold_min": 11.0
   }
  ],
  "seen": {},
@@ -26298,7 +26292,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 33884,
+  "scans": 33886,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -26306,14 +26300,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-19T10:54:43Z",
-   1843019.2176
-  ],
-  [
-   "2026-12-19T10:55:52Z",
-   1843019.2176
-  ],
   [
    "2026-12-19T10:56:43Z",
    1843019.2176
@@ -46305,13 +46291,17 @@
   [
    "2026-12-23T06:46:19Z",
    4897723.9407
+  ],
+  [
+   "2026-12-23T06:47:04Z",
+   4897725.9562
+  ],
+  [
+   "2026-12-23T06:47:24Z",
+   4897725.9562
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-21T20:35:09Z",
-   "msg": "ΚΛΕΙΣΙΜΟ neet — dump: οι insiders πούλησαν 160% — -1.64$ (κορυφή +1%)"
-  },
   {
    "t": "2026-12-21T20:36:06Z",
    "msg": "ΚΛΕΙΣΙΜΟ Cheese — SL -40% — -4.53$ (κορυφή +0%)"
@@ -47507,9 +47497,13 @@
   {
    "t": "2026-12-23T06:44:15Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα HEGO [SpyDefiLive] — φούσκωσε ήδη πριν το call, λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool"
+  },
+  {
+   "t": "2026-12-23T06:47:04Z",
+   "msg": "ΚΛΕΙΣΙΜΟ DOOM — TP +100% — +9.06$ (κορυφή +106%)"
   }
  ],
- "last_run": "2026-12-23T06:46:19Z",
+ "last_run": "2026-12-23T06:47:24Z",
  "next_id": 3744,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -47966,8 +47960,8 @@
  },
  "last_dump_check": 1798008379,
  "shield": {
-  "taken": 1158,
-  "taken_pnl": 4897617.2759,
+  "taken": 1159,
+  "taken_pnl": 4897626.3355,
   "blocked": 2581,
   "blocked_pnl": 232223193.7808,
   "cluster_n": 10,
