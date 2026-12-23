@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897728.201330836,
+ "balance": 4897723.4324895125,
  "positions": [
   {
    "id": 3684,
@@ -58,38 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.6,
    "low_pct": -30.3,
-   "value": -0.4386,
+   "value": -0.7825,
    "missing": 0,
-   "last_pct": 3.58
-  },
-  {
-   "id": 3714,
-   "kind": "call",
-   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
-   "name": "ADA",
-   "channel": "Doraemon_Call",
-   "entry_market": 0.0005463122667,
-   "entry": 0.000568164757368,
-   "notional": 10.0,
-   "entry_time": "2026-12-23T00:12:19Z",
-   "entry_ts": 1797984739,
-   "pool": "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "9pZDS6XtS78EHzPYoB95QsECAkd6U739P9RevtsfTcKq": 156.52,
-    "9ZtTnLxChhbQUGb3SgQNgoX3vWK87jrRW68nKuwgNC6i": 145.25,
-    "EiiL5vnjVKAk2HaNH9DZU3gGuphgGu3XtERRW772wY3M": 100.75,
-    "7wCtGgbW69HPr3eakuycvnH1YegJC5629x5zvFrZDmqx": 87.84,
-    "42f7YucNWx8YmMWkNZ59FBLJdbK7vFUNwofX8eY6xFFo": 79.61
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -35.6,
-   "value": -4.0524,
-   "missing": 0,
-   "last_pct": -35.57
+   "last_pct": -0.14
   }
  ],
  "closed": [
@@ -26157,6 +26128,29 @@
    "pnl_pct": 111.81,
    "reason": "TP +100%",
    "hold_min": 5.8
+  },
+  {
+   "id": 3714,
+   "kind": "call",
+   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
+   "name": "ADA",
+   "channel": "Doraemon_Call",
+   "entry_time": "2026-12-23T00:12:19Z",
+   "entry_market": 0.0005463122667,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -43.3,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-23T01:25:22Z",
+   "exit_market": 0.0003096,
+   "pnl": -4.7688,
+   "pnl_pct": -47.69,
+   "reason": "SL -40%",
+   "hold_min": 73.1
   }
  ],
  "seen": {},
@@ -26166,7 +26160,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 33578,
+  "scans": 33580,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -26174,14 +26168,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-19T05:44:02Z",
-   1843045.6083
-  ],
-  [
-   "2026-12-19T05:45:23Z",
-   1843045.5655
-  ],
   [
    "2026-12-19T05:46:24Z",
    1843045.7141
@@ -46173,13 +46159,17 @@
   [
    "2026-12-23T01:23:02Z",
    4897723.1821
+  ],
+  [
+   "2026-12-23T01:25:22Z",
+   4897722.1218
+  ],
+  [
+   "2026-12-23T01:25:25Z",
+   4897722.1218
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-21T17:35:49Z",
-   "msg": "ΑΓΟΡΑ testicle [SpyDefiLive] — call @ 0.000365171 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
-  },
   {
    "t": "2026-12-21T17:38:47Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα PUMP [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -47375,9 +47365,13 @@
   {
    "t": "2026-12-23T00:52:04Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ZOLC [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-23T01:25:22Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ADA — SL -40% — -4.77$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-23T01:23:02Z",
+ "last_run": "2026-12-23T01:25:25Z",
  "next_id": 3718,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -47408,9 +47402,9 @@
    "cluster_pct": null,
    "peak_pct": 86.6,
    "low_pct": -30.0,
-   "value": 1.7802,
+   "value": 2.4179,
    "missing": 0,
-   "last_pct": 27.62
+   "last_pct": 34.53
   },
   {
    "id": 3716,
@@ -47439,9 +47433,9 @@
    "cluster_pct": null,
    "peak_pct": 37.4,
    "low_pct": -34.7,
-   "value": 1.9249,
+   "value": 0.1955,
    "missing": 0,
-   "last_pct": 29.19
+   "last_pct": 10.45
   },
   {
    "id": 3717,
@@ -47469,9 +47463,9 @@
    "cluster_pct": null,
    "peak_pct": 37.1,
    "low_pct": -8.2,
-   "value": 0.0713,
+   "value": 1.6525,
    "missing": 0,
-   "last_pct": 9.11
+   "last_pct": 26.24
   }
  ],
  "events": [],
@@ -47902,10 +47896,10 @@
   "5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump": 1797986725,
   "9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump": 1797987124
  },
- "last_dump_check": 1797988977,
+ "last_dump_check": 1797989122,
  "shield": {
-  "taken": 1151,
-  "taken_pnl": 4897627.7916,
+  "taken": 1152,
+  "taken_pnl": 4897623.0228,
   "blocked": 2559,
   "blocked_pnl": 232223238.4854,
   "cluster_n": 10,
