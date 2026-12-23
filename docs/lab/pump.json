@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897715.237429789,
+ "balance": 4897713.431295139,
  "positions": [
-  {
-   "id": 3746,
-   "kind": "call",
-   "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
-   "name": "MIRIN",
-   "channel": "SpyDefiLive",
-   "entry_market": 1.811486556e-05,
-   "entry": 1.88394601824e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-23T08:22:01Z",
-   "entry_ts": 1798014121,
-   "pool": "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X",
-   "flags": [
-    "ρηχό pool"
-   ],
-   "insiders": {
-    "3sHN2377n4qWrsj1L7QccmrgmuvNgDhcpMrh5rbDXkcs": 387.63,
-    "2Miu6dEKhpAuyeniBqnnCpnSm16QyCz9EVtdyrh6c2Vs": 194.79,
-    "32pP2RPCFwKMmoQjJLYH9cT7FHibz1yyVfTmfA4reCBd": 167.49,
-    "7Y2QuUDFn1DhQPLMHv6N6P6A5L3BpWVUSge7cN4uuGF4": 125.9,
-    "9hgQyxdQQiaoxns8RBVu6zrtZLA1jKsbRYM3Hz9AaLDT": 107.9
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 24.4,
-   "low_pct": -7.6,
-   "value": -1.1743,
-   "missing": 0,
-   "last_pct": -4.39
-  },
   {
    "id": 3748,
    "kind": "call",
@@ -56,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -26.1,
-   "value": -2.0032,
+   "value": -2.1207,
    "missing": 0,
-   "last_pct": -13.37
+   "last_pct": -14.64
   }
  ],
  "closed": [
@@ -26379,6 +26350,29 @@
    "pnl_pct": -51.04,
    "reason": "SL -40%",
    "hold_min": 9.2
+  },
+  {
+   "id": 3746,
+   "kind": "call",
+   "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+   "name": "MIRIN",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-23T08:22:01Z",
+   "entry_market": 1.811486556e-05,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 24.4,
+   "low_pct": -11.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-23T10:33:19Z",
+   "exit_market": 1.608e-05,
+   "pnl": -1.8061,
+   "pnl_pct": -18.06,
+   "reason": "dump: οι insiders πούλησαν 67%",
+   "hold_min": 131.3
   }
  ],
  "seen": {},
@@ -26388,7 +26382,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 34106,
+  "scans": 34108,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -26396,14 +26390,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-19T14:44:15Z",
-   1843006.3184
-  ],
-  [
-   "2026-12-19T14:45:42Z",
-   1843006.3184
-  ],
   [
    "2026-12-19T14:46:13Z",
    1843006.3184
@@ -46395,13 +46381,17 @@
   [
    "2026-12-23T10:31:26Z",
    4897712.0599
+  ],
+  [
+   "2026-12-23T10:33:19Z",
+   4897711.3106
+  ],
+  [
+   "2026-12-23T10:33:27Z",
+   4897711.3106
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-21T21:03:12Z",
-   "msg": "ΑΓΟΡΑ SixM [SpyDefiLive] — call @ 5.63854e-05 · καθαρό"
-  },
   {
    "t": "2026-12-21T21:03:12Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Satoshi [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
@@ -47597,9 +47587,13 @@
   {
    "t": "2026-12-23T10:25:22Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα RGARDEN [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
+  },
+  {
+   "t": "2026-12-23T10:33:19Z",
+   "msg": "ΚΛΕΙΣΙΜΟ MIRIN — dump: οι insiders πούλησαν 67% — -1.81$ (κορυφή +24%)"
   }
  ],
- "last_run": "2026-12-23T10:31:26Z",
+ "last_run": "2026-12-23T10:33:27Z",
  "next_id": 3751,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -47631,7 +47625,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 8
+   "missing": 10
   }
  ],
  "events": [],
@@ -48042,10 +48036,10 @@
   "HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump": 1798018580,
   "2A4sCemBqJF79zAdDbuCgSV4tZv31EYqcEsjZx4gETCH": 1798021522
  },
- "last_dump_check": 1798021859,
+ "last_dump_check": 1798021999,
  "shield": {
-  "taken": 1162,
-  "taken_pnl": 4897614.8278,
+  "taken": 1163,
+  "taken_pnl": 4897613.0217,
   "blocked": 2584,
   "blocked_pnl": 232223183.7987,
   "cluster_n": 10,
