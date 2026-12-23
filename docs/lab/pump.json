@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897721.419093208,
+ "balance": 4897720.341581173,
  "positions": [
-  {
-   "id": 3741,
-   "kind": "call",
-   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
-   "name": "NOAH",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0008889897113,
-   "entry": 0.000924549299752,
-   "notional": 10.0,
-   "entry_time": "2026-12-23T05:59:48Z",
-   "entry_ts": 1798005588,
-   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "81gR8Be36uuovYo7hi83dX56W8j1nchZkKWWu3i6gFYn": 467.35,
-    "HoP3QMsdZ88wMKyMwhtq969GzWU8R38v9Qb1fn2EVZfB": 417.09,
-    "F8k9xXE3aRfBebMvnqrwSVq77uGyPYWEJh2sEDU5dQW5": 239.85,
-    "77CwM67zkRssdEiZy3f5fgaJZgmpT5FJYhpA6wXcBbi8": 162.11,
-    "4KdsvcEJ2JakGhbZtMFyFZdWbt9unisT5LeCm8FmSJY3": 143.43
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -5.1,
-   "value": -1.0775,
-   "missing": 0,
-   "last_pct": -3.34
-  },
   {
    "id": 3745,
    "kind": "call",
@@ -56,11 +27,11 @@
     "HB3GebzspXg5PBpeqewkjHPxugf4Uhx8xdZWGPC9q5ks": 117.46
    },
    "cluster_pct": 0.0,
-   "peak_pct": 0.0,
+   "peak_pct": 9.3,
    "low_pct": -22.0,
-   "value": -2.8012,
+   "value": 0.086,
    "missing": 0,
-   "last_pct": -22.01
+   "last_pct": 9.27
   }
  ],
  "closed": [
@@ -26335,6 +26306,29 @@
    "pnl_pct": -53.26,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3741,
+   "kind": "call",
+   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "name": "NOAH",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-23T05:59:48Z",
+   "entry_market": 0.0008889897113,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -5.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-23T08:07:17Z",
+   "exit_market": 0.0008593,
+   "pnl": -1.0775,
+   "pnl_pct": -10.78,
+   "reason": "dump: οι insiders πούλησαν 50%",
+   "hold_min": 127.5
   }
  ],
  "seen": {},
@@ -26344,7 +26338,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 33962,
+  "scans": 33964,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -26352,14 +26346,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-19T12:14:39Z",
-   1843020.0229
-  ],
-  [
-   "2026-12-19T12:15:24Z",
-   1843020.0229
-  ],
   [
    "2026-12-19T12:16:36Z",
    1843020.1
@@ -46351,13 +46337,17 @@
   [
    "2026-12-23T08:06:00Z",
    4897717.5404
+  ],
+  [
+   "2026-12-23T08:07:17Z",
+   4897719.9206
+  ],
+  [
+   "2026-12-23T08:08:01Z",
+   4897720.4276
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-21T20:39:37Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Sol [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-21T20:44:49Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Drafted [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -47553,9 +47543,13 @@
   {
    "t": "2026-12-23T08:06:00Z",
    "msg": "ΑΓΟΡΑ BLOOD [SpyDefiLive] — call @ 4.29689e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-23T08:07:17Z",
+   "msg": "ΚΛΕΙΣΙΜΟ NOAH — dump: οι insiders πούλησαν 50% — -1.08$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-23T08:06:00Z",
+ "last_run": "2026-12-23T08:08:01Z",
  "next_id": 3746,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -48007,10 +48001,10 @@
   "4hfji3xhRapYF85qups7seuFC6kXRJuJPVwbrpYjAGdA": 1798011919,
   "BK9AJo2XniS2av4Q8FppDcYce8cHcaBxmMCk1m4Gpump": 1798013160
  },
- "last_dump_check": 1798013043,
+ "last_dump_check": 1798013237,
  "shield": {
-  "taken": 1160,
-  "taken_pnl": 4897621.0095,
+  "taken": 1161,
+  "taken_pnl": 4897619.932,
   "blocked": 2581,
   "blocked_pnl": 232223193.7808,
   "cluster_n": 10,
