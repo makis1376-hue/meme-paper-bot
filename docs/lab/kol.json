@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -1178.3008450413436,
+ "balance": -1169.610849120941,
  "positions": [
   {
    "id": 822,
@@ -60,25 +60,6 @@
    "last_px": 2.431e-05,
    "missing": 0,
    "last_pct": -0.9
-  },
-  {
-   "id": 844,
-   "mint": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
-   "name": "PAIR",
-   "kol": "Jack Duval",
-   "kols": 2,
-   "entry_market": 3.394e-05,
-   "entry": 3.52976e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-24T10:00:27Z",
-   "entry_ts": 1798106427,
-   "peak_pct": 66.8,
-   "low_pct": 0.0,
-   "value": 5.3937,
-   "bad_ticks": 0,
-   "last_px": 5.66e-05,
-   "missing": 0,
-   "last_pct": 66.76
   }
  ],
  "closed": [
@@ -14367,6 +14348,23 @@
    "low_pct": -53.5,
    "reason": "SL −40%",
    "hold_min": 14.8
+  },
+  {
+   "id": 844,
+   "name": "PAIR",
+   "mint": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
+   "kol": "Jack Duval",
+   "kols": 2,
+   "entry_time": "2026-12-24T10:00:27Z",
+   "exit_time": "2026-12-24T10:06:06Z",
+   "entry_market": 3.394e-05,
+   "exit_market": 6.872e-05,
+   "pnl": 8.69,
+   "pnl_pct": 86.9,
+   "peak_pct": 102.5,
+   "low_pct": 0.0,
+   "reason": "TP +100%",
+   "hold_min": 5.7
   }
  ],
  "seen": {},
@@ -14376,21 +14374,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 24860,
+  "scans": 24862,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 17226,
+  "kol_buys": 17227,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-20T13:36:14Z",
-   -1097.3838
-  ],
-  [
-   "2026-12-20T13:37:14Z",
-   -1097.3838
-  ],
   [
    "2026-12-20T13:38:14Z",
    -1097.5716
@@ -34382,13 +34372,17 @@
   [
    "2026-12-24T10:03:17Z",
    -1177.4362
+  ],
+  [
+   "2026-12-24T10:05:06Z",
+   -1181.2982
+  ],
+  [
+   "2026-12-24T10:06:06Z",
+   -1174.1399
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-20T21:58:31Z",
-   "msg": "ΚΛΕΙΣΙΜΟ Crust [rambo] — SL −40% — -5.08$"
-  },
   {
    "t": "2026-12-20T22:00:31Z",
    "msg": "ΑΓΟΡΑ canvas — αγόρασε ο rambo @ 1.17e-05, ρευστ. 6,006$"
@@ -35584,33 +35578,37 @@
   {
    "t": "2026-12-24T10:03:17Z",
    "msg": "ΚΛΕΙΣΙΜΟ NICHOLAS [ban] — SL −40% — -5.71$"
+  },
+  {
+   "t": "2026-12-24T10:06:06Z",
+   "msg": "ΚΛΕΙΣΙΜΟ PAIR [Jack Duval] — TP +100% — +8.69$"
   }
  ],
- "last_run": "2026-12-24T10:03:17Z",
+ "last_run": "2026-12-24T10:06:06Z",
  "next_id": 845,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1798106597,
+ "last_poll": 1798106706,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5eR3ov1M93XonyFLRRsnSCvhgPzEtvFXVpcGm9vEgwAj63GdyccGM12J9VVvk5DfMUCmBHaf8X7N1gxjwiVDf5Ju",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "2nj2r8aUHf6k8oT6GzKeSDALkhM4idvkDdi4mKyVRPJjWfrTdj1umLjdM9xm5cnpF1NbCem4RyrGMcBPs82m3Naf",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "2MMcrY5Jx9HEmaGBFgi1SCDHbodn7NDLreHezdCGi8mQD29a9UZgqfTVCB7ERmhr6EU4dqVJiTLFmFGdpALbwSnc",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "Smu2vA3eB9mpYVPWqb8htt4c9vvGeoNieu3HBUxzVuqykLKj7X3qeFhejSe7isqzS3cSdaHd2q2ezWuC9FN2ops",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3UTJKaT89eov9t1T69e4cjF7tFYHSf3fG4PX7DgCBxAhGGkB2ZYXrKLDTGowJTFf3FBH3661jA9UuAkUMG5aSxK7",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "296CSWwwvfDWo5YDTdee1DLsDcFCrhiyFUXnCCAQS42oeNTLuDhKRNmNLSVED51MxC96RFVoKevXb6ML3xnzCDPm",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "8eZVsAEU57JzmBKPjYfiqY5reeBvL2h6kQn9w53gLT3SUexk7mL7cKrDSKaVg3kVcvQWEVTJ45FwT5yusPS3PX2",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "5quDxDX5CHfi5Ve623dBP5uYoHYEt6FWAFuLYP9oUUAUGLUfJyHkR9UckxbhxWrdKAvgdFZrnq3Rg52DU2xgg5Sk",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "3zzk9xf5nNbhsVca4G5M7oxKXGZH2PyVAaiSMGC6kzhHbZQgJmdBe2ByqnF7BiYqFHLNpsMGMbdx3X5A7s6ohx3Y",
-  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "3UTJKaT89eov9t1T69e4cjF7tFYHSf3fG4PX7DgCBxAhGGkB2ZYXrKLDTGowJTFf3FBH3661jA9UuAkUMG5aSxK7",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3UTJKaT89eov9t1T69e4cjF7tFYHSf3fG4PX7DgCBxAhGGkB2ZYXrKLDTGowJTFf3FBH3661jA9UuAkUMG5aSxK7",
+  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "5NGyZrUFrzDUVjmVgGHfjrnP4iWennHRHJtfapuj65ixPJyEiM2AwTNE76qZU9C5ofyGvxJ98pM3X1s53221VCn5",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "5BkP27MFR7U4K2fB7YwjU6nNZtNY7MkfYeuTi4gegi6AjRwkChwaHQ2aFgJgXepfFxujkdur5pQ5aoo5qSv51gNp",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "53giPKSNabQQVasj4uaWKnFzKkn59ebUb2coubPHzzMr1mV5jMaCoPGuNdRhvyZXMJnqki2mSHAyDUnVrb5fvGfk",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "5ZqJZcjzEKB9VLmVq5yznTeq3rysKb9CLy6DQFGHSxV3H9psr2zb4DdLL2D5eVE2eNQrV7pwvk9DMi1WNaNtFbEK",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "2MG5LC8x7wuyxZscJQVraL5n4wZQW1vf7kyvRzutgWT9VuLb4UNNHheFkhKhKL3BUeBQzFjcQwg7iBgF5pjF1La7",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "3NBi32Gc8FBoNxLSCATD8hrsw4EY7TVcXbdx8ExB82JQH9zH7yoDm8ayTHfqaHqwoDgeK2Eo2TfMu8Ri3WkqViyT",
-  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "4JZkBA9epnMK2dF656Sd7vCwcfzE8arty9MwBWKqQRGQwcPNF3adi9MDq5wjcjzFJCXXXEu56bW3xeDgbkUH4nxc",
+  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "gazxgTPokjQ6Se3uhrZ561bhZMMbY7SRqnK5AnLJyozPr3FNWrkDpt7qjKFqYW6NG5qa7mguUpUPNWeiJBEwbJk",
   "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "vDqFmfJ69UQ3nMz9K1UFmnn6EeDbsrqWGhVeXfodmyGx1V4VRxG9NQRgBjKKqu2grvqgUWEwzKabw1AYBqujsF3",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "2h98aqoRrFL6CSCMazJhFGD3CZUFrV6i6yMJP4iKdo81EShUSmJKVwrspc2VbtvXGkN69tVvc95qCpaAUbGJdyYB",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "3sJSvy4qDwwQFXh6NJkigyhAa4SojxunUDtoGLLazMJN1poxZThwDCtkV39ahpBojT7JiN9BbzPpT1eYX97GSNx7",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "3namTbkKkjd1285dAreaPnzPcP2tBVa3QUoSf6MFBSNSaq81Pd7AK4abt52DvZ3CcWmbRtJ4XT8WnbU7dZALf1ru",
   "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "2R3Nw6UwdL6iDmTqcNdbgC1jSX7bCxVrQVTNfyVuTcQjWZ3nyZpjX5tRHYC4ZRmhTpkrgBWiccce3x6Ccq3YMtvA",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "sMd5iy37yWZ3Cfh2w5CeyTPZ7NdX2EDVJQv7dxeD68F8m34VorxA4mzA8mtLNTRLWwbFaojFSfA8LQzoW3to48e"
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "2b4SL6sWvXpAH6RecWVUrUtX6BUDY6DwMPcMmDW1khXxbNFBc21Xr81GcchN21ZDrm3om8JbH72RP5uQWj52xo2p"
  },
  "bought": {
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1798052109,
@@ -35742,12 +35740,6 @@
   "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump": 1798106427
  },
  "kol_buys": {
-  "2kECB2EgNRpdbLtVQjwkbEvn92L9qhwnUR4a3d9jpump": {
-   "kols": [
-    "ban"
-   ],
-   "first": "2026-12-23T07:26:31Z"
-  },
   "5zGdwZZz7wae99o762GGfW3ayny1jjJk2bb7kcVxHGam": {
    "kols": [
     "ban"
@@ -38167,6 +38159,12 @@
     "Shawty"
    ],
    "first": "2026-12-24T10:03:17Z"
+  },
+  "J5gAtSjGh57kXo6kfMeTsMCi4VnNKY79gKLxML1uFXtv": {
+   "kols": [
+    "ban"
+   ],
+   "first": "2026-12-24T10:05:06Z"
   }
  },
  "kols": {
@@ -38211,9 +38209,9 @@
    "pnl": -41.9452
   },
   "Jack Duval": {
-   "trades": 16,
-   "wins": 4,
-   "pnl": -29.3782
+   "trades": 17,
+   "wins": 5,
+   "pnl": -20.6882
   },
   "Shawty": {
    "trades": 22,
