@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718836.856907372,
+ "balance": 6718832.148151781,
  "positions": [
   {
    "id": 3896,
@@ -27,38 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 10.5,
    "low_pct": -22.3,
-   "value": -1.0932,
+   "value": -1.2117,
    "missing": 0,
-   "last_pct": -3.51
-  },
-  {
-   "id": 3908,
-   "kind": "call",
-   "mint": "3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump",
-   "name": "Christmas",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.811812347e-05,
-   "entry": 3.9642848408800005e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-24T07:22:54Z",
-   "entry_ts": 1798096974,
-   "pool": "HftTBrxEYJZK1cLE36f2iAP2WHZLAfgNYh4U7dtjPU7x",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "A6zUTJ9BKdKeivaXr3SNew6hLoaddkFuMhGpN814csbF": 293.39,
-    "BqHXS8jNTwYmBeng92LRKfaNTr7jAVmtxTQgZX1iPW7z": 177.86,
-    "8WqrvFMgKXUH6Q1jfFeWqf7wi1UF79bqpKWvNPpARxxa": 147.87,
-    "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC": 119.1,
-    "HAVYATvzf2qnaioEM7ZLB2CjLBckJXit2uEMNSzAB5n4": 107.59
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 31.9,
-   "low_pct": 0.0,
-   "value": 0.5268,
-   "missing": 0,
-   "last_pct": 14.04
+   "last_pct": -4.79
   }
  ],
  "closed": [
@@ -27411,6 +27382,29 @@
    "pnl_pct": 0.87,
    "reason": "κλείδωμα κέρδους (κορυφή +59%)",
    "hold_min": 23.1
+  },
+  {
+   "id": 3908,
+   "kind": "call",
+   "mint": "3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump",
+   "name": "Christmas",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-24T07:22:54Z",
+   "entry_market": 3.811812347e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 31.9,
+   "low_pct": -42.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-24T07:29:11Z",
+   "exit_market": 2.185e-05,
+   "pnl": -4.7088,
+   "pnl_pct": -47.09,
+   "reason": "SL -40%",
+   "hold_min": 6.3
   }
  ],
  "seen": {},
@@ -27420,7 +27414,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 35273,
+  "scans": 35275,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -27428,14 +27422,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-20T11:07:42Z",
-   2565056.7278
-  ],
-  [
-   "2026-12-20T11:08:49Z",
-   2565056.7278
-  ],
   [
    "2026-12-20T11:09:42Z",
    2565056.7278
@@ -47427,13 +47413,17 @@
   [
    "2026-12-24T07:27:11Z",
    6718836.2905
+  ],
+  [
+   "2026-12-24T07:28:18Z",
+   6718832.9415
+  ],
+  [
+   "2026-12-24T07:29:11Z",
+   6718830.9365
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-22T19:59:58Z",
-   "msg": "ΑΓΟΡΑ MONA [SpyDefiLive] — call @ 3.87712e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-22T20:04:20Z",
    "msg": "ΑΓΟΡΑ BCAT [SpyDefiLive] — call @ 0.000201603 · σημάδια: ολοκαίνουριο pool"
@@ -48629,9 +48619,13 @@
   {
    "t": "2026-12-24T07:22:54Z",
    "msg": "ΑΓΟΡΑ Christmas [SpyDefiLive] — call @ 3.81181e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-24T07:29:11Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Christmas — SL -40% — -4.71$ (κορυφή +32%)"
   }
  ],
- "last_run": "2026-12-24T07:27:11Z",
+ "last_run": "2026-12-24T07:29:11Z",
  "next_id": 3909,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -48721,10 +48715,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 0.0,
-   "low_pct": -22.7,
-   "value": -2.8687,
+   "low_pct": -25.5,
+   "value": -3.0476,
    "missing": 0,
-   "last_pct": -22.74
+   "last_pct": -24.68
   }
  ],
  "events": [],
@@ -49181,10 +49175,10 @@
   "HfjUHd2Upwse5hEX6Ue4gUhczqTZND2wycdeDCVpump": 1798096849,
   "3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump": 1798096974
  },
- "last_dump_check": 1798097231,
+ "last_dump_check": 1798097351,
  "shield": {
-  "taken": 1208,
-  "taken_pnl": 6718736.4471,
+  "taken": 1209,
+  "taken_pnl": 6718731.7383,
   "blocked": 2694,
   "blocked_pnl": 232222908.1258,
   "cluster_n": 11,
