@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718845.253317144,
+ "balance": 6718838.8991027055,
  "positions": [
   {
    "id": 3858,
@@ -27,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.1,
    "low_pct": -35.5,
-   "value": -2.1768,
+   "value": -2.196,
    "missing": 0,
-   "last_pct": -15.25
+   "last_pct": -15.46
   },
   {
    "id": 3863,
@@ -57,35 +57,6 @@
    "value": 1.1924,
    "missing": 0,
    "last_pct": 21.25
-  },
-  {
-   "id": 3895,
-   "kind": "call",
-   "mint": "J7xGC3XVmhkXGiuKniBHRtjMAkmHpYznhyLb2E4vpump",
-   "name": "TEC",
-   "channel": "GemsmineEth",
-   "entry_market": 3.491491903e-05,
-   "entry": 3.6311515791200005e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-24T05:06:10Z",
-   "entry_ts": 1798088770,
-   "pool": "4HJ1hQbz2JV1ad3gN6ZJxGbecoQSuZvZUfogD4kGQtjh",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "HEkUwPpe9vagJcz2ZAEshQqXzyWyD836cHCgpW4QDC3T": 331.01,
-    "9KtNzptpAz3KQgc4V3eEWuaYYi98XpTEVxkMzcdpifmk": 260.97,
-    "22tw3PXHKaqjetXdst7fjVho5qseJJE74iSZ1cPCTdz9": 180.4,
-    "FLjKtyJ4YhAkbVmq83wueBiaaTESTF6V8nV9Vx4TSRfy": 175.04,
-    "FdyUy9rEKsKJuT6rKnjaXkXcfQyJm6VtyPYR6pU134zq": 146.59
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -28.3,
-   "value": -3.3852,
-   "missing": 0,
-   "last_pct": -28.34
   }
  ],
  "closed": [
@@ -27350,6 +27321,29 @@
    "pnl_pct": -61.52,
    "reason": "SL -40%",
    "hold_min": 2.0
+  },
+  {
+   "id": 3895,
+   "kind": "call",
+   "mint": "J7xGC3XVmhkXGiuKniBHRtjMAkmHpYznhyLb2E4vpump",
+   "name": "TEC",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-24T05:06:10Z",
+   "entry_market": 3.491491903e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -60.5,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-24T05:08:37Z",
+   "exit_market": 1.379e-05,
+   "pnl": -6.3542,
+   "pnl_pct": -63.54,
+   "reason": "SL -40%",
+   "hold_min": 2.5
   }
  ],
  "seen": {},
@@ -27359,7 +27353,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 35136,
+  "scans": 35138,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -27367,14 +27361,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-20T08:46:47Z",
-   1843086.5685
-  ],
-  [
-   "2026-12-20T08:47:51Z",
-   1843086.3831
-  ],
   [
    "2026-12-20T08:48:46Z",
    1843086.3831
@@ -47366,13 +47352,17 @@
   [
    "2026-12-24T05:06:10Z",
    6718840.8837
+  ],
+  [
+   "2026-12-24T05:07:42Z",
+   6718840.8837
+  ],
+  [
+   "2026-12-24T05:08:37Z",
+   6718837.8955
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-22T18:53:46Z",
-   "msg": "ΑΓΟΡΑ JEANPHIL [SpyDefiLive] — call @ 0.00122143 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
-  },
   {
    "t": "2026-12-22T19:01:07Z",
    "msg": "ΚΛΕΙΣΙΜΟ PumpMas — dump: οι insiders πούλησαν 58% — +1.13$ (κορυφή +38%)"
@@ -48568,9 +48558,13 @@
   {
    "t": "2026-12-24T05:06:10Z",
    "msg": "ΑΓΟΡΑ TEC [GemsmineEth] — call @ 3.49149e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-24T05:08:37Z",
+   "msg": "ΚΛΕΙΣΙΜΟ TEC — SL -40% — -6.35$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-24T05:06:10Z",
+ "last_run": "2026-12-24T05:08:37Z",
  "next_id": 3896,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -49050,10 +49044,10 @@
   "8JcMHtTuK6TbnDduKMqcyoStJKzmZXeX25odWWrjpump": 1798086763,
   "J7xGC3XVmhkXGiuKniBHRtjMAkmHpYznhyLb2E4vpump": 1798088770
  },
- "last_dump_check": 1798088770,
+ "last_dump_check": 1798088917,
  "shield": {
-  "taken": 1204,
-  "taken_pnl": 6718744.8435,
+  "taken": 1205,
+  "taken_pnl": 6718738.4893,
   "blocked": 2686,
   "blocked_pnl": 232222951.8834,
   "cluster_n": 11,
