@@ -2,27 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239822885.6474668,
+ "balance": 239822881.98465678,
  "positions": [
-  {
-   "id": 2253,
-   "mint": "3M4EPrHdBxxRDCb8q2RTDQ3oDTi3QGi3iMgVxifqpump",
-   "name": "$T800",
-   "channel": "SpyDefiLive",
-   "msg": 52858,
-   "entry_market": 6.243e-05,
-   "entry": 6.49272e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-24T10:01:29Z",
-   "entry_ts": 1798106489,
-   "delay_min": 2.5,
-   "entry_liq": 16130,
-   "peak_pct": 2.5,
-   "low_pct": -33.2,
-   "value": -3.6628,
-   "missing": 0,
-   "last_pct": -31.35
-  },
   {
    "id": 2261,
    "mint": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
@@ -57,9 +38,9 @@
    "entry_liq": 36127,
    "peak_pct": 27.1,
    "low_pct": -22.8,
-   "value": -1.0724,
+   "value": -1.0755,
    "missing": 0,
-   "last_pct": -3.28
+   "last_pct": -3.32
   },
   {
    "id": 2269,
@@ -95,9 +76,9 @@
    "entry_liq": 33157,
    "peak_pct": 38.4,
    "low_pct": -16.1,
-   "value": -1.4527,
+   "value": -1.4445,
    "missing": 0,
-   "last_pct": -7.4
+   "last_pct": -7.31
   },
   {
    "id": 2283,
@@ -133,9 +114,9 @@
    "entry_liq": 22331,
    "peak_pct": 9.8,
    "low_pct": -9.7,
-   "value": 0.0142,
+   "value": -0.8875,
    "missing": 0,
-   "last_pct": 8.49
+   "last_pct": -1.28
   },
   {
    "id": 2290,
@@ -150,11 +131,11 @@
    "entry_ts": 1798149263,
    "delay_min": 0.5,
    "entry_liq": 38557,
-   "peak_pct": 62.3,
+   "peak_pct": 82.3,
    "low_pct": 0.0,
-   "value": 4.9774,
+   "value": 6.827,
    "missing": 0,
-   "last_pct": 62.26
+   "last_pct": 82.29
   },
   {
    "id": 2291,
@@ -169,11 +150,11 @@
    "entry_ts": 1798149263,
    "delay_min": 0.3,
    "entry_liq": 8814,
-   "peak_pct": 0.0,
+   "peak_pct": 1.9,
    "low_pct": -12.0,
-   "value": -1.7971,
+   "value": -0.5954,
    "missing": 0,
-   "last_pct": -11.14
+   "last_pct": 1.88
   }
  ],
  "closed": [
@@ -41252,6 +41233,24 @@
    "peak_pct": 59.2,
    "low_pct": -26.0,
    "reason": "κλείδωμα κέρδους (κορυφή +59%)"
+  },
+  {
+   "id": 2253,
+   "name": "$T800",
+   "mint": "3M4EPrHdBxxRDCb8q2RTDQ3oDTi3QGi3iMgVxifqpump",
+   "channel": "SpyDefiLive",
+   "msg": 52858,
+   "entry_time": "2026-12-24T10:01:29Z",
+   "exit_time": "2026-12-24T22:01:46Z",
+   "delay_min": 2.5,
+   "entry_market": 6.243e-05,
+   "exit_market": 4.286e-05,
+   "hold_min": 720.3,
+   "pnl": -3.6628,
+   "pnl_pct": -36.63,
+   "peak_pct": 2.5,
+   "low_pct": -33.2,
+   "reason": "12 ώρες"
   }
  ],
  "seen": {},
@@ -41261,19 +41260,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 36068,
+  "scans": 36070,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-21T00:47:55Z",
-   239734311.264
-  ],
-  [
-   "2026-12-21T00:49:13Z",
-   239734311.5571
-  ],
   [
    "2026-12-21T00:49:55Z",
    239734313.4793
@@ -61265,13 +61256,17 @@
   [
    "2026-12-24T22:00:42Z",
    239822877.8546
+  ],
+  [
+   "2026-12-24T22:01:46Z",
+   239822878.5603
+  ],
+  [
+   "2026-12-24T22:02:07Z",
+   239822880.0093
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-23T05:15:29Z",
-   "msg": "ΚΛΕΙΣΙΜΟ SHIBMAS [SpyDefiLive] — SL -40% — -4.61$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-23T05:20:49Z",
    "msg": "ΚΛΕΙΣΙΜΟ FOOD [SpyDefiLive] — TP +100% — +8.51$ (κορυφή +100%)"
@@ -62467,9 +62462,13 @@
   {
    "t": "2026-12-24T21:54:23Z",
    "msg": "ΑΓΟΡΑ DARWIN — call από SpyDefiLiveSol (πριν 0′) @ 1.805e-05, ρευστ. 8,814$"
+  },
+  {
+   "t": "2026-12-24T22:01:46Z",
+   "msg": "ΚΛΕΙΣΙΜΟ $T800 [SpyDefiLive] — 12 ώρες — -3.66$ (κορυφή +2%)"
   }
  ],
- "last_run": "2026-12-24T22:00:42Z",
+ "last_run": "2026-12-24T22:02:07Z",
  "next_id": 2292,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -62510,8 +62509,8 @@
    "last_id": 53013,
    "posts": 7703,
    "calls": 6428,
-   "pnl": 239683095.9654,
-   "trades": 1793,
+   "pnl": 239683092.3026,
+   "trades": 1794,
    "wins": 434,
    "dupes": 1796
   },
