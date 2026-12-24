@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718827.980436523,
+ "balance": 6718831.452534986,
  "positions": [
   {
    "id": 3949,
@@ -29,9 +29,9 @@
    "cluster_pct": 16.13,
    "peak_pct": 53.0,
    "low_pct": -1.4,
-   "value": 3.3156,
+   "value": 2.5874,
    "missing": 0,
-   "last_pct": 44.25
+   "last_pct": 36.36
   },
   {
    "id": 3958,
@@ -59,35 +59,6 @@
    "value": -0.8929,
    "missing": 0,
    "last_pct": -1.34
-  },
-  {
-   "id": 3961,
-   "kind": "call",
-   "mint": "4xKmU2vwRQuK5t3BhUgwzezpyX51JE3Lgg6BiarTpump",
-   "name": "Jesus",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.649251604e-05,
-   "entry": 3.79522166816e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-24T17:16:34Z",
-   "entry_ts": 1798132594,
-   "pool": "41HFZRHqQYRWjoqCgX2UG9jcMoNgDTMtQd4LWT969bQ1",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "6BfCh44TKYfwZSZEk163xDDLCvvoGfXnY4GgPzzmckWS": 380.22,
-    "5zG3tA7jDF27uoHUMSTLJqzPtdtuVvbeAMcTTnV8XV5q": 304.24,
-    "Gf1NcbyJNZBL15Gqm7GKeKxda6dRUXS8FYkk2jLUhemZ": 179.11,
-    "AzsdvCG6bkMDYvSRpwEFemhcsujWwfnMN5juqCW6agTJ": 144.37,
-    "2yDEStr5muT5f11k8PUZTgbpMt77LQ8CVf4DEzSNA4ia": 122.94
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 54.7,
-   "low_pct": 0.0,
-   "value": 4.2815,
-   "missing": 0,
-   "last_pct": 54.72
   }
  ],
  "closed": [
@@ -27848,6 +27819,29 @@
    "pnl_pct": 29.57,
    "reason": "dump: οι insiders πούλησαν 55%",
    "hold_min": 12.8
+  },
+  {
+   "id": 3961,
+   "kind": "call",
+   "mint": "4xKmU2vwRQuK5t3BhUgwzezpyX51JE3Lgg6BiarTpump",
+   "name": "Jesus",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-24T17:16:34Z",
+   "entry_market": 3.649251604e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 54.7,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-24T17:22:00Z",
+   "exit_market": 5.326e-05,
+   "pnl": 3.4721,
+   "pnl_pct": 34.72,
+   "reason": "dump: οι insiders πούλησαν 51%",
+   "hold_min": 5.4
   }
  ],
  "seen": {},
@@ -27857,7 +27851,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 35825,
+  "scans": 35827,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -27865,14 +27859,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-20T20:43:01Z",
-   2565021.4026
-  ],
-  [
-   "2026-12-20T20:43:48Z",
-   2565020.8526
-  ],
   [
    "2026-12-20T20:44:57Z",
    2565020.9842
@@ -47864,13 +47850,17 @@
   [
    "2026-12-24T17:19:43Z",
    6718834.6846
+  ],
+  [
+   "2026-12-24T17:19:49Z",
+   6718834.6846
+  ],
+  [
+   "2026-12-24T17:22:00Z",
+   6718833.147
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-23T04:37:48Z",
-   "msg": "ΑΓΟΡΑ SHIBMAS [SpyDefiLive] — call @ 3.1838e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
   {
    "t": "2026-12-23T04:43:48Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα REFUTE [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -49066,9 +49056,13 @@
   {
    "t": "2026-12-24T17:16:34Z",
    "msg": "ΑΓΟΡΑ Jesus [SpyDefiLive] — call @ 3.64925e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-24T17:22:00Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Jesus — dump: οι insiders πούλησαν 51% — +3.47$ (κορυφή +55%)"
   }
  ],
- "last_run": "2026-12-24T17:19:43Z",
+ "last_run": "2026-12-24T17:22:00Z",
  "next_id": 3962,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -49099,9 +49093,9 @@
    "cluster_pct": null,
    "peak_pct": 43.6,
    "low_pct": -25.4,
-   "value": -0.1876,
+   "value": -0.2814,
    "missing": 0,
-   "last_pct": 6.3
+   "last_pct": 5.29
   },
   {
    "id": 3935,
@@ -49128,10 +49122,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 12.4,
-   "low_pct": -2.1,
-   "value": -0.7626,
+   "low_pct": -2.2,
+   "value": -0.9755,
    "missing": 0,
-   "last_pct": 0.07
+   "last_pct": -2.23
   },
   {
    "id": 3960,
@@ -49159,9 +49153,9 @@
    "cluster_pct": null,
    "peak_pct": 0.0,
    "low_pct": -6.5,
-   "value": -1.3664,
+   "value": -0.9122,
    "missing": 0,
-   "last_pct": -6.47
+   "last_pct": -1.55
   }
  ],
  "events": [],
@@ -49628,10 +49622,10 @@
   "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798132594,
   "4xKmU2vwRQuK5t3BhUgwzezpyX51JE3Lgg6BiarTpump": 1798132594
  },
- "last_dump_check": 1798132783,
+ "last_dump_check": 1798132920,
  "shield": {
-  "taken": 1226,
-  "taken_pnl": 6718727.5705,
+  "taken": 1227,
+  "taken_pnl": 6718731.0426,
   "blocked": 2728,
   "blocked_pnl": 232222800.6557,
   "cluster_n": 11,
