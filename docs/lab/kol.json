@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -1313.1023399247204,
+ "balance": -1302.5218820775303,
  "positions": [
   {
    "id": 879,
@@ -36,30 +36,11 @@
    "entry_ts": 1798213991,
    "peak_pct": 40.8,
    "low_pct": -5.6,
-   "value": 1.152,
+   "value": 1.0004,
    "bad_ticks": 0,
-   "last_px": 2.943e-05,
+   "last_px": 2.903e-05,
    "missing": 0,
-   "last_pct": 20.81
-  },
-  {
-   "id": 886,
-   "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
-   "name": "SixM",
-   "kol": "Sheep",
-   "kols": 1,
-   "entry_market": 7.127e-05,
-   "entry": 7.41208e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-25T18:45:38Z",
-   "entry_ts": 1798224338,
-   "peak_pct": 24.0,
-   "low_pct": 0.0,
-   "value": 1.4507,
-   "bad_ticks": 0,
-   "last_px": 8.841e-05,
-   "missing": 0,
-   "last_pct": 24.05
+   "last_pct": 19.17
   }
  ],
  "closed": [
@@ -15079,6 +15060,23 @@
    "low_pct": -39.1,
    "reason": "πούλησε ο Sheep",
    "hold_min": 10.0
+  },
+  {
+   "id": 886,
+   "name": "SixM",
+   "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+   "kol": "Sheep",
+   "kols": 1,
+   "entry_time": "2026-12-25T18:45:38Z",
+   "exit_time": "2026-12-25T18:51:45Z",
+   "entry_market": 7.127e-05,
+   "exit_market": 0.0001589,
+   "pnl": 10.5805,
+   "pnl_pct": 105.8,
+   "peak_pct": 123.0,
+   "low_pct": 0.0,
+   "reason": "TP +100%",
+   "hold_min": 6.1
   }
  ],
  "seen": {},
@@ -15088,21 +15086,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 26583,
+  "scans": 26585,
   "pools_checked": 0,
   "rejects": {},
   "kol_buys": 18053,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-21T19:40:34Z",
-   -1125.6001
-  ],
-  [
-   "2026-12-21T19:41:34Z",
-   -1125.6001
-  ],
   [
    "2026-12-21T19:42:34Z",
    -1125.6001
@@ -35094,13 +35084,17 @@
   [
    "2026-12-25T18:48:38Z",
    -1311.2873
+  ],
+  [
+   "2026-12-25T18:49:38Z",
+   -1311.0814
+  ],
+  [
+   "2026-12-25T18:51:45Z",
+   -1302.3092
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-22T06:39:31Z",
-   "msg": "ΚΛΕΙΣΙΜΟ jesus [Ramset] — TP +100% — +10.21$"
-  },
   {
    "t": "2026-12-22T07:01:58Z",
    "msg": "ΑΓΟΡΑ Light — αγόρασε ο Emmyk @ 6.816e-05, ρευστ. 15,821$"
@@ -36296,33 +36290,37 @@
   {
    "t": "2026-12-25T18:45:38Z",
    "msg": "ΑΓΟΡΑ SixM — αγόρασε ο Sheep @ 7.127e-05, ρευστ. 21,234$"
+  },
+  {
+   "t": "2026-12-25T18:51:45Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SixM [Sheep] — TP +100% — +10.58$"
   }
  ],
- "last_run": "2026-12-25T18:48:38Z",
+ "last_run": "2026-12-25T18:51:45Z",
  "next_id": 887,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1798224458,
+ "last_poll": 1798224705,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "36WvUjG8Cu6bzbL86XUD5TyPesUoB12F9QFDb79qGbXHktxUDjzni8WA7Qq82eWNgykJcPjMusUryxusYxFnDJJY",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3D5wU3T3U3rXq3fZ5QwwHBvHzU1W9Ewvn9cfAVhxw446nUs1onxi66Dm2t8GsfgLdGVmHLoDaCcTzCBwJcYuR8if",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5n153eUdWwkhozhndcXs9PQmj3qXfTpWnLmvipi4rXc5hcTRhmbgKKJ3jMMq9mZ6DpBXGXLm94nfBwV5oGJVYh7E",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "Smu2vA3eB9mpYVPWqb8htt4c9vvGeoNieu3HBUxzVuqykLKj7X3qeFhejSe7isqzS3cSdaHd2q2ezWuC9FN2ops",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "p9FzUzNuNza9q96tnHKLD3EsGJ7FGuEKCHq6izVYyyMt1Cm9S9RzfMDaWxGpuQVSqKfP8KzpPaLu1qvN647a3xZ",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "2HFz2kbUUP4qgS9i5GMF97WdjkncMZxquBxus6EaXUErRq5VT7hSzUxMbL4cLR5dYmAbFbARnYJC5QGzfQKM89CM",
   "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "2AaRzTF6VvEo8BBcsCTxhSxFyoY4kX1GiTP7vra24WmZXeWgz1L8LEeeHevrFhissSAe6Y57VrpEduUQNE3MMu2Q",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "4wG6g8pGmzmL2wmuaQ2Kwv4Bf52YJ1YJ8wbHH94JNBB64cP5jWux8pgnMpJUVfD8QKmi5BdRHzo2iC1nujfwugSY",
-  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "5CHCHznPugM3ym99RANbcQrFvrsJEsRi3DUZQPLMoYTMskLM891CGRfaFmUaXkgBTMzQHswEPn9R39cGMkkMzYgL",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "2ERFkKseV6Pp6HmTX85vT5hSzHGtjyihdKuYuqHhH38EdfRQoHTvW85BH9VtJbnPFWsffio1Uvsa23Rjvj1ckzqz",
-  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "5H4Wncjxr86z3qaWCWRhw5GBfkVw4ytwbnvCfcrmwLD1reVPenm314cWXDigq839PSYJL1W33G4dmbFZV7L13FLK",
+  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "4ztmESUhFEtjKXo21GNzpkSCGb94sr4ENHHHsniY53urKdt3P7g1Pez97cGb4Hbo3j8EP6dEaskewh9kAqewARFQ",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "33zeiYo5VzKvDEqKwwCkTjrme1av6Qxkuv5hk5s5jr3n4h19KnUeuy53UVHVkkWXFDVP9sRBP21hBFPei3hjFjQM",
+  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "57wsfnFymZkskq2NA1h9AgKkdd48onTTKYU2m9X3pVhvNoaB2U1h6RouC1c2zai81j75FQ4dYw9GfzJfzJ1RnPS",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "2Pf9fGmqtwX9YSX9xRMP37jPxGhkeDwv1jdgvhNe18miNYBHX1bmjEmu4MZjoeJXhZGUEh1nSQ9pwhdePfXNSUyM",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "4hKenesVPP3BYb3aixBPhPssDBki9fD5YDvoDYahcTSRfTdv2uLF2Diw9qt6x9zA5R69unZKqFuqfV61mM5rQbAJ",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "4ZDLprT6rhQ7FHJTUU2gyFQSrDR64SV8RGAxWm7ujpN2o2haMbDqVHXeCGDPoZsa6A9wkpk3Soz1JE4WMaPzk9Rq",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "4cM4M6RsZzbpRKfmaG1X79RaM5b54yMbCteGnx8Kv9XXG8MQ4E9rPnjUPgWdLspyJRLivsSyewm6fK7ANExcoXB9",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "sN74PCANseSndCDzvS5nSJr8wS5msTSQ1kxZUQvDfss9wQAs5BYP4vggcHcHpntHRsrmggHFVuNmbjnPeR5sPMS",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "4ib8KpFphktX3mjDsHdXfcxVjyZYX2XDwiDgXxJwwUQU1iwBE4Fuo1YQZy4cgG9NZ5yk7Wj5zXcm6zcqpuywTuN4",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "QBrmtDfKDTDZC2kHNJq29Em9JvXXHjdtnsmRBpE5PktYEc2sF5XdZcWU7nCDdAUJDiMtjUq2JybM2dK2C5nEtUe",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "nVcfxjETrHZ4r1ufBZEJE1myT3JP8q9nsRd8GnELNFSdKKd6B3DquysYBFm6AiPcYoWJVaBxjS3FcrQKX8TsdRr",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "5N82PLRHKNuiidKpXPHDjdcptyoJTWaMTeVRXzrtKqudQerr8Zh9sZBpCaWX4YWnY8DZBNEfB1D6UuANk2Pr72Be",
   "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5Ni6nb29yfcvXZBPzYFze5vaS8EbvT1qd8zMqLziFovfkJ4xAWvUBye8STSHtngzxMcvSi8aBhyfP2qyqKvDv2Km",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "3ga65Z2DTeiu2XJNXU5CVXhYvKGjoNhpesqqxbdSVz8popeFNMJJwi7iQQCJkV2GYDsEYPmPTCSCr9PMsxMD5nA4"
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "SAcVpLP1feLq4hyRkT7VLBGgDnXZQGLTVgnFNrVWvTbS7zmzDtk3HoeifPm8twiRCSWoNFEaUQUyEpkrDHmPWdQ"
  },
  "bought": {
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1798052109,
@@ -38906,9 +38904,9 @@
    "pnl": -135.1575
   },
   "Sheep": {
-   "trades": 43,
-   "wins": 5,
-   "pnl": -90.8319
+   "trades": 44,
+   "wins": 6,
+   "pnl": -80.2514
   },
   "slingoor": {
    "trades": 17,
