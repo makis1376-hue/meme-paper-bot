@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718846.2598829735,
+ "balance": 6718836.409498486,
  "positions": [
   {
    "id": 4064,
@@ -27,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 16.9,
    "low_pct": -10.9,
-   "value": -1.2078,
+   "value": -1.3046,
    "missing": 0,
-   "last_pct": -4.75
+   "last_pct": -5.8
   },
   {
    "id": 4076,
@@ -56,9 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 4.1,
    "low_pct": -17.7,
-   "value": -1.0396,
+   "value": -0.9267,
    "missing": 0,
-   "last_pct": -2.93
+   "last_pct": -1.71
   },
   {
    "id": 4088,
@@ -83,35 +83,6 @@
    "value": -0.2786,
    "missing": 0,
    "last_pct": 5.32
-  },
-  {
-   "id": 4089,
-   "kind": "call",
-   "mint": "28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump",
-   "name": "JELLYBALL",
-   "channel": "SpyDefiLive",
-   "entry_market": 8.143951905e-05,
-   "entry": 8.4697099812e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-25T18:50:34Z",
-   "entry_ts": 1798224634,
-   "pool": "EXWgcpohYJTgCax5r88QTWMjgzsJdDaZ3eqrMGK44sWV",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "357RvpKPDrwCyUhvu4mATLybyVvJDpCNwVu4sn5h3np4": 117.66,
-    "7KpS9uX9RoGb46yzKSaP7WewFhhXji7A1opt6Noij6Y3": 112.15,
-    "ARFuoQsFskUrLQtW79aYwjwy137kEc24CaVwVCpFpwt": 111.27,
-    "Fb3HNeyBMfgaYP4iTpu5ZSBe7MTRYzqq6GRdnUQ9hRiL": 92.84,
-    "5VgcXniHmEckspbwYsUkVan5DQgewz9ey1aj2uooxvSA": 90.11
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 26.8,
-   "low_pct": -5.5,
-   "value": -0.4178,
-   "missing": 0,
-   "last_pct": 3.81
   }
  ],
  "closed": [
@@ -29173,6 +29144,29 @@
    "pnl_pct": 123.88,
    "reason": "TP +100%",
    "hold_min": 31.5
+  },
+  {
+   "id": 4089,
+   "kind": "call",
+   "mint": "28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump",
+   "name": "JELLYBALL",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-25T18:50:34Z",
+   "entry_market": 8.143951905e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 26.8,
+   "low_pct": -98.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-25T19:11:49Z",
+   "exit_market": 1.32e-06,
+   "pnl": -9.8504,
+   "pnl_pct": -98.5,
+   "reason": "SL -40%",
+   "hold_min": 21.3
   }
  ],
  "seen": {},
@@ -29182,7 +29176,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37160,
+  "scans": 37162,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -29190,14 +29184,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-21T19:59:02Z",
-   4851109.4307
-  ],
-  [
-   "2026-12-21T20:01:49Z",
-   4851109.4997
-  ],
   [
    "2026-12-21T20:02:02Z",
    4851109.3894
@@ -49189,13 +49175,17 @@
   [
    "2026-12-25T19:09:53Z",
    6718843.3161
+  ],
+  [
+   "2026-12-25T19:11:49Z",
+   6718834.0645
+  ],
+  [
+   "2026-12-25T19:11:53Z",
+   6718833.8996
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T02:19:55Z",
-   "msg": "ΚΛΕΙΣΙΜΟ CSI — χάθηκε η τιμή (rug;) — -9.54$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-24T02:38:08Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα LEAR [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -50391,9 +50381,13 @@
   {
    "t": "2026-12-25T19:03:34Z",
    "msg": "ΚΛΕΙΣΙΜΟ GOAT — TP +100% — +12.39$ (κορυφή +142%)"
+  },
+  {
+   "t": "2026-12-25T19:11:49Z",
+   "msg": "ΚΛΕΙΣΙΜΟ JELLYBALL — SL -40% — -9.85$ (κορυφή +27%)"
   }
  ],
- "last_run": "2026-12-25T19:09:53Z",
+ "last_run": "2026-12-25T19:11:53Z",
  "next_id": 4091,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -50453,10 +50447,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 8.7,
-   "low_pct": -1.2,
-   "value": -0.8756,
+   "low_pct": -2.8,
+   "value": -1.025,
    "missing": 0,
-   "last_pct": -1.15
+   "last_pct": -2.77
   },
   {
    "id": 4082,
@@ -50905,10 +50899,10 @@
   "28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump": 1798224634,
   "D4o8NWCzd3YPiBsCSFg3QPriknrKoMRSFmxLtzMHkeYa": 1798224759
  },
- "last_dump_check": 1798225788,
+ "last_dump_check": 1798225909,
  "shield": {
-  "taken": 1283,
-  "taken_pnl": 6718745.8496,
+  "taken": 1284,
+  "taken_pnl": 6718735.9992,
   "blocked": 2799,
   "blocked_pnl": 232222619.622,
   "cluster_n": 12,
