@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718845.361833352,
+ "balance": 6718844.4472181415,
  "positions": [
   {
    "id": 4048,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 8.6,
    "low_pct": -11.3,
-   "value": -1.7925,
+   "value": -1.7579,
    "missing": 0,
-   "last_pct": -11.09
+   "last_pct": -10.71
   },
   {
    "id": 4064,
@@ -54,40 +54,11 @@
     "59Skgpqdf3mii9ePNcdEmaeU3sbJHePFMA6Qb6VDfi3n": 701.54
    },
    "cluster_pct": 0.0,
-   "peak_pct": 2.9,
+   "peak_pct": 4.1,
    "low_pct": -9.1,
-   "value": -0.5034,
+   "value": -0.3887,
    "missing": 0,
-   "last_pct": 2.88
-  },
-  {
-   "id": 4070,
-   "kind": "call",
-   "mint": "Crw9QtDuZshHmzP7Tj9tr2sETNL5VMAX6cE2tkSdcfhU",
-   "name": "ARRAKEEN",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.625857163e-05,
-   "entry": 4.81089144952e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-25T15:51:58Z",
-   "entry_ts": 1798213918,
-   "pool": "DhAvJP5o2q175Q9Hjok314THMS6VwsjBzvpkhz42EzMA",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "4htChE1R8FzQmRsL3CykoYFszbu4L6BzqqM9zhsmvk1b": 326.65,
-    "GjjjGtKGQAbvE7gta474dXmGvkPzyxBdtPipapedaXwS": 191.03,
-    "DKpJ2RSH1kfA158nUx81SjjTb9WExoRxrNaanGYhwJTt": 187.16,
-    "R34gpEGDgsobBTHRbERaA8TNmoWoWsaSpNEFaVq67A7": 150.4,
-    "3NqcHvfaPnuz5bPuzAPYUWNsGfcwar7e7xuiW7n4GSBB": 148.12
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 71.4,
-   "low_pct": -27.8,
-   "value": 0.1669,
-   "missing": 0,
-   "last_pct": 10.14
+   "last_pct": 4.12
   }
  ],
  "closed": [
@@ -28942,6 +28913,29 @@
    "pnl_pct": -45.91,
    "reason": "SL -40%",
    "hold_min": 108.8
+  },
+  {
+   "id": 4070,
+   "kind": "call",
+   "mint": "Crw9QtDuZshHmzP7Tj9tr2sETNL5VMAX6cE2tkSdcfhU",
+   "name": "ARRAKEEN",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-25T15:51:58Z",
+   "entry_market": 4.625857163e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 71.4,
+   "low_pct": -27.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-25T16:04:52Z",
+   "exit_market": 4.553e-05,
+   "pnl": -0.9146,
+   "pnl_pct": -9.15,
+   "reason": "κλείδωμα κέρδους (κορυφή +71%)",
+   "hold_min": 12.9
   }
  ],
  "seen": {},
@@ -28951,7 +28945,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37004,
+  "scans": 37006,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -28959,14 +28953,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-21T16:53:26Z",
-   4851126.662
-  ],
-  [
-   "2026-12-21T16:53:37Z",
-   4851126.662
-  ],
   [
    "2026-12-21T16:54:55Z",
    4851125.8532
@@ -48958,13 +48944,17 @@
   [
    "2026-12-25T16:03:57Z",
    6718843.2328
+  ],
+  [
+   "2026-12-25T16:04:52Z",
+   6718841.8323
+  ],
+  [
+   "2026-12-25T16:05:57Z",
+   6718842.3006
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-23T23:21:05Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα rAgency [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-23T23:21:05Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SC [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -50160,9 +50150,13 @@
   {
    "t": "2026-12-25T16:03:57Z",
    "msg": "ΚΛΕΙΣΙΜΟ KING — SL -40% — -4.59$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-12-25T16:04:52Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ARRAKEEN — κλείδωμα κέρδους (κορυφή +71%) — -0.91$ (κορυφή +71%)"
   }
  ],
- "last_run": "2026-12-25T16:03:57Z",
+ "last_run": "2026-12-25T16:05:57Z",
  "next_id": 4071,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -50618,10 +50612,10 @@
   "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump": 1798213594,
   "Crw9QtDuZshHmzP7Tj9tr2sETNL5VMAX6cE2tkSdcfhU": 1798213918
  },
- "last_dump_check": 1798214539,
+ "last_dump_check": 1798214692,
  "shield": {
-  "taken": 1274,
-  "taken_pnl": 6718744.9516,
+  "taken": 1275,
+  "taken_pnl": 6718744.037,
   "blocked": 2791,
   "blocked_pnl": 232222616.7617,
   "cluster_n": 12,
