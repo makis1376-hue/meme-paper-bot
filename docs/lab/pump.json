@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718798.064653123,
+ "balance": 6718788.328945182,
  "positions": [
   {
    "id": 3977,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 10.0,
    "low_pct": -4.2,
-   "value": -0.941,
+   "value": -0.9747,
    "missing": 0,
-   "last_pct": -1.86
+   "last_pct": -2.23
   },
   {
    "id": 3999,
@@ -56,9 +56,9 @@
    "cluster_pct": 3.98,
    "peak_pct": 1.6,
    "low_pct": -23.2,
-   "value": -2.7368,
+   "value": -2.8732,
    "missing": 0,
-   "last_pct": -21.32
+   "last_pct": -22.79
   },
   {
    "id": 4004,
@@ -82,35 +82,6 @@
    "value": 5.4786,
    "missing": 0,
    "last_pct": 67.69
-  },
-  {
-   "id": 4007,
-   "kind": "call",
-   "mint": "Fo3XNoSr66emqbrqy8SEbNJT14uT6v1y9S6QdW5jpump",
-   "name": "Alma",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.358814273e-05,
-   "entry": 4.5331668439200004e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-25T00:30:46Z",
-   "entry_ts": 1798158646,
-   "pool": "JCa9HAsHny5jznrnZ2sSqkb6ejQvWjiFshhUJReEHLhq",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2ZKEZTKKo9pyh3PB3Mu2fgMLuBSeWsUC1BWkDgm2BSnp": 151.66,
-    "Dbads1Fzjv6ynPAwwL5DJ6KHsccjyybhjYLY3k44BoCB": 122.43,
-    "DLxfzzkuxWQ4J51LcZhb1BHujLhfFQQzhE2n3ZWFY7Wt": 108.49,
-    "HEjqfcdhBmT2D9qjDFfftHfXkUZ74Rbm3eYEJE6x3A4S": 98.93,
-    "9f85sxME1psJTyqbaDtRGkq6Hn4hGhWUAgK23qmAkar9": 96.7
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 14.6,
-   "low_pct": -15.9,
-   "value": -1.7472,
-   "missing": 0,
-   "last_pct": -10.59
   }
  ],
  "closed": [
@@ -28145,6 +28116,29 @@
    "pnl_pct": -13.51,
    "reason": "χρόνος",
    "hold_min": 360.8
+  },
+  {
+   "id": 4007,
+   "kind": "call",
+   "mint": "Fo3XNoSr66emqbrqy8SEbNJT14uT6v1y9S6QdW5jpump",
+   "name": "Alma",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-25T00:30:46Z",
+   "entry_market": 4.358814273e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 14.6,
+   "low_pct": -97.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-25T00:51:10Z",
+   "exit_market": 1.248e-06,
+   "pnl": -9.7357,
+   "pnl_pct": -97.36,
+   "reason": "SL -40%",
+   "hold_min": 20.4
   }
  ],
  "seen": {},
@@ -28154,7 +28148,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 36210,
+  "scans": 36212,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -28162,14 +28156,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-21T03:18:47Z",
-   2878816.4703
-  ],
-  [
-   "2026-12-21T03:19:56Z",
-   2878816.0107
-  ],
   [
    "2026-12-21T03:20:46Z",
    2878814.7597
@@ -48161,13 +48147,17 @@
   [
    "2026-12-25T00:49:00Z",
    6718798.1183
+  ],
+  [
+   "2026-12-25T00:49:21Z",
+   6718798.1183
+  ],
+  [
+   "2026-12-25T00:51:10Z",
+   6718789.9596
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-23T15:34:45Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα GOAT [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-23T15:34:45Z",
    "msg": "ΑΓΟΡΑ 67MAS [SpyDefiLive] — call @ 0.000105202 · σημάδια: ολοκαίνουριο pool"
@@ -49363,9 +49353,13 @@
   {
    "t": "2026-12-25T00:30:46Z",
    "msg": "ΑΓΟΡΑ Alma [SpyDefiLive] — call @ 4.35881e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-25T00:51:10Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Alma — SL -40% — -9.74$ (κορυφή +15%)"
   }
  ],
- "last_run": "2026-12-25T00:49:00Z",
+ "last_run": "2026-12-25T00:51:10Z",
  "next_id": 4008,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -49799,10 +49793,10 @@
   "EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump": 1798158519,
   "Fo3XNoSr66emqbrqy8SEbNJT14uT6v1y9S6QdW5jpump": 1798158646
  },
- "last_dump_check": 1798159659,
+ "last_dump_check": 1798159870,
  "shield": {
-  "taken": 1238,
-  "taken_pnl": 6718697.6545,
+  "taken": 1239,
+  "taken_pnl": 6718687.9188,
   "blocked": 2764,
   "blocked_pnl": 232222692.7846,
   "cluster_n": 12,
