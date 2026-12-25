@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718823.396907626,
+ "balance": 6718822.386711144,
  "positions": [
   {
    "id": 4020,
@@ -29,36 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -25.1,
-   "value": -1.3279,
+   "value": -1.357,
    "missing": 0,
-   "last_pct": -6.05
-  },
-  {
-   "id": 4036,
-   "kind": "call",
-   "mint": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
-   "name": "RACCT",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001073010531,
-   "entry": 0.000111593095224,
-   "notional": 10.0,
-   "entry_time": "2026-12-25T09:11:06Z",
-   "entry_ts": 1798189866,
-   "pool": "HG4WsTzZGcKhVi6SRMAJvzrgPYH9RxDUFBhyFkSt7fnX",
-   "flags": [],
-   "insiders": {
-    "Bapcdwy318WjUcQhUiZWgUksdZpRSWWWsXfvWKf31nH9": 607.28,
-    "GoneDviiDx7cnXg3e72LMJh6a2k3NZPpr3i7eMJoJUTu": 472.67,
-    "BANGeR3NupnmTsLE6jfBAQ8bjaeUGhEEiBS4S7WQPUMP": 460.2,
-    "o3yScxBj6obMSNAUMwrPB3NcqMuxjL5RzCDZphhMc7D": 256.71,
-    "33xTmS8ZSEkNH4oXZZapDwJUGd4YU8bHkELaRGLyekvk": 233.56
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -5.2,
-   "value": -0.8553,
-   "missing": 0,
-   "last_pct": -0.93
+   "last_pct": -6.37
   }
  ],
  "closed": [
@@ -28482,6 +28455,27 @@
    "pnl_pct": 107.67,
    "reason": "TP +100%",
    "hold_min": 10.0
+  },
+  {
+   "id": 4036,
+   "kind": "call",
+   "mint": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
+   "name": "RACCT",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-25T09:11:06Z",
+   "entry_market": 0.0001073010531,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 2.2,
+   "low_pct": -5.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-25T09:15:07Z",
+   "exit_market": 0.0001045,
+   "pnl": -1.0102,
+   "pnl_pct": -10.1,
+   "reason": "dump: οι insiders πούλησαν 58%",
+   "hold_min": 4.0
   }
  ],
  "seen": {},
@@ -28491,7 +28485,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 36665,
+  "scans": 36667,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -28499,14 +28493,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-21T11:01:15Z",
-   2878811.6937
-  ],
-  [
-   "2026-12-21T11:01:21Z",
-   2878811.6937
-  ],
   [
    "2026-12-21T11:03:14Z",
    2878811.9757
@@ -48498,13 +48484,17 @@
   [
    "2026-12-25T09:13:06Z",
    6718821.2137
+  ],
+  [
+   "2026-12-25T09:14:17Z",
+   6718821.5061
+  ],
+  [
+   "2026-12-25T09:15:07Z",
+   6718821.0297
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-23T19:20:48Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα JACK [SpyDefiLive] — ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-23T19:27:10Z",
    "msg": "ΑΓΟΡΑ Witch [SpyDefiLive] — call @ 2.09788e-05 · σημάδια: ρηχό pool"
@@ -49700,9 +49690,13 @@
   {
    "t": "2026-12-25T09:11:06Z",
    "msg": "ΑΓΟΡΑ RACCT [SpyDefiLive] — call @ 0.000107301 · καθαρό"
+  },
+  {
+   "t": "2026-12-25T09:15:07Z",
+   "msg": "ΚΛΕΙΣΙΜΟ RACCT — dump: οι insiders πούλησαν 58% — -1.01$ (κορυφή +2%)"
   }
  ],
- "last_run": "2026-12-25T09:13:06Z",
+ "last_run": "2026-12-25T09:15:07Z",
  "next_id": 4037,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -49765,7 +49759,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 5
+   "missing": 7
   }
  ],
  "events": [],
@@ -49784,7 +49778,6 @@
   "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH": 1797941927,
   "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump": 1797964465,
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798052924,
-  "b7SvshKmuNY83NLJuHREM5qLiCw5teXep8BjjyeTu6S": 1797930845,
   "32DrtaVAqnh62Zef8PopuTF3gNKChi9mg1G9tUqmpump": 1797932559,
   "83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump": 1797933621,
   "78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump": 1797935155,
@@ -50198,10 +50191,10 @@
   "HVikmdmj1sW55hJ8a31ffZ4XJvc7WnAfzyQc6hs5pump": 1798189745,
   "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798189866
  },
- "last_dump_check": 1798189986,
+ "last_dump_check": 1798190107,
  "shield": {
-  "taken": 1255,
-  "taken_pnl": 6718722.9869,
+  "taken": 1256,
+  "taken_pnl": 6718721.9767,
   "blocked": 2776,
   "blocked_pnl": 232222701.1502,
   "cluster_n": 12,
