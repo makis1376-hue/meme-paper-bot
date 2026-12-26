@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718828.130689304,
+ "balance": 6718827.365585773,
  "positions": [
   {
    "id": 4099,
@@ -29,9 +29,9 @@
    "cluster_pct": 5.53,
    "peak_pct": 38.3,
    "low_pct": -0.6,
-   "value": 0.5808,
+   "value": 0.3762,
    "missing": 0,
-   "last_pct": 14.62
+   "last_pct": 12.41
   },
   {
    "id": 4112,
@@ -58,32 +58,9 @@
    "cluster_pct": 12.41,
    "peak_pct": 0.0,
    "low_pct": -11.2,
-   "value": -1.604,
+   "value": -1.6176,
    "missing": 0,
-   "last_pct": -9.04
-  },
-  {
-   "id": 4123,
-   "kind": "call",
-   "mint": "3QyE5fx4wvMvU1v621tVet9A3RY6eYBPho8DvQ4spump",
-   "name": "TIRED",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 3.774312439e-05,
-   "entry": 3.92528493656e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T00:35:28Z",
-   "entry_ts": 1798245328,
-   "pool": "8rBjywBcJFDd4NKy1uqtMkfrxjBe6FADmbdSbWqC4qdK",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 72.2,
-   "low_pct": 0.0,
-   "value": 2.9841,
-   "missing": 0,
-   "last_pct": 40.66
+   "last_pct": -9.19
   }
  ],
  "closed": [
@@ -29461,6 +29438,29 @@
    "pnl_pct": -52.18,
    "reason": "SL -40%",
    "hold_min": 18.8
+  },
+  {
+   "id": 4123,
+   "kind": "call",
+   "mint": "3QyE5fx4wvMvU1v621tVet9A3RY6eYBPho8DvQ4spump",
+   "name": "TIRED",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-12-26T00:35:28Z",
+   "entry_market": 3.774312439e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 72.2,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T00:52:39Z",
+   "exit_market": 3.776e-05,
+   "pnl": -0.7651,
+   "pnl_pct": -7.65,
+   "reason": "κλείδωμα κέρδους (κορυφή +72%)",
+   "hold_min": 17.2
   }
  ],
  "seen": {},
@@ -29470,7 +29470,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37459,
+  "scans": 37461,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -29478,14 +29478,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T02:10:53Z",
-   4897747.4828
-  ],
-  [
-   "2026-12-22T02:11:45Z",
-   4897747.4828
-  ],
   [
    "2026-12-22T02:12:49Z",
    4897747.5291
@@ -49477,13 +49469,17 @@
   [
    "2026-12-26T00:51:12Z",
    6718830.0916
+  ],
+  [
+   "2026-12-26T00:52:39Z",
+   6718826.1378
+  ],
+  [
+   "2026-12-26T00:53:36Z",
+   6718826.1242
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T08:04:54Z",
-   "msg": "ΑΓΟΡΑ DOGEOLO [SpyDefiLive] — call @ 0.000259709 · σημάδια: ρηχό pool"
-  },
   {
    "t": "2026-12-24T08:13:11Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα HATCH [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -50679,9 +50675,13 @@
   {
    "t": "2026-12-26T00:46:55Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα JELLYPAY [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-26T00:52:39Z",
+   "msg": "ΚΛΕΙΣΙΜΟ TIRED — κλείδωμα κέρδους (κορυφή +72%) — -0.77$ (κορυφή +72%)"
   }
  ],
- "last_run": "2026-12-26T00:51:12Z",
+ "last_run": "2026-12-26T00:53:36Z",
  "next_id": 4125,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -50715,36 +50715,6 @@
    "last_pct": 70.94
   },
   {
-   "id": 4122,
-   "kind": "call",
-   "mint": "ag1ZY1rUuD2VvVWvPq5vH61g9cvuwSjSSxgWGippump",
-   "name": "SPACEXMAS",
-   "channel": "SpyDefiLive",
-   "entry_market": 5.967615344e-05,
-   "entry": 6.20631995776e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T00:35:28Z",
-   "entry_ts": 1798245328,
-   "pool": "4WcCKLisNLsGBdT4vZ4rC2c5hXWkcN7Rh9kVdPnTZuJh",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "GgLFSJULuSQB5H7HUxqUNn4ARndqXyWZW3SGpoYyANkb": 301.07,
-    "23JQqhpcN9ge3PXt4Mhc45FvghazVVjCTy2s2k2656Tq": 176.23,
-    "GBKYZNcCd1tTLtoroAud3DjRCdbZca5Xvvxx62rHUv4R": 173.48,
-    "E5LBaYrA76vfK8YDsdjjEwc4LbtB1Nh2KwvPAMv1gMF8": 164.5,
-    "AhJikgzjTjpToYjBt7JqkKbx8i1NN5eGEfWHSxt2vWZz": 144.64
-   },
-   "cluster_pct": null,
-   "peak_pct": 46.3,
-   "low_pct": -16.2,
-   "value": 2.6374,
-   "missing": 0,
-   "last_pct": 36.91
-  },
-  {
    "id": 4124,
    "kind": "call",
    "mint": "GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump",
@@ -50770,10 +50740,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 5.0,
-   "low_pct": -17.3,
-   "value": -2.3707,
+   "low_pct": -39.4,
+   "value": -3.8516,
    "missing": 0,
-   "last_pct": -17.35
+   "last_pct": -33.39
   }
  ],
  "events": [],
@@ -50791,7 +50761,6 @@
   "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump": 1798219149,
   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798170262,
   "wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump": 1798072447,
-  "9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump": 1797987124,
   "ATCB7JYuc2CGPwax3Snq21adhnQzgwFZcbVzSGGmpump": 1797990840,
   "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump": 1797991321,
   "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": 1797991321,
@@ -51175,12 +51144,12 @@
   "3QyE5fx4wvMvU1v621tVet9A3RY6eYBPho8DvQ4spump": 1798245328,
   "GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump": 1798246015
  },
- "last_dump_check": 1798246268,
+ "last_dump_check": 1798246416,
  "shield": {
-  "taken": 1297,
-  "taken_pnl": 6718727.7204,
-  "blocked": 2820,
-  "blocked_pnl": 232222547.5917,
+  "taken": 1298,
+  "taken_pnl": 6718726.9553,
+  "blocked": 2821,
+  "blocked_pnl": 232222538.0205,
   "cluster_n": 13,
   "cluster_pnl": -47.5689
  },
@@ -120225,6 +120194,30 @@
    "pnl_pct": -12.11,
    "reason": "κλείδωμα κέρδους (κορυφή +51%)",
    "hold_min": 14.3
+  },
+  {
+   "id": 4122,
+   "kind": "call",
+   "mint": "ag1ZY1rUuD2VvVWvPq5vH61g9cvuwSjSSxgWGippump",
+   "name": "SPACEXMAS",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T00:35:28Z",
+   "entry_market": 5.967615344e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 46.3,
+   "low_pct": -95.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T00:52:39Z",
+   "exit_market": 2.772e-06,
+   "pnl": -9.5712,
+   "pnl_pct": -95.71,
+   "reason": "SL -40%",
+   "hold_min": 17.2
   }
  ],
  "wallets": {
