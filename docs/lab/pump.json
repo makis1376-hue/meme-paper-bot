@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7123483.678070179,
+ "balance": 7123480.915007706,
  "positions": [
   {
    "id": 4155,
@@ -29,38 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 13.9,
    "low_pct": -11.5,
-   "value": 0.1938,
+   "value": -0.4598,
    "missing": 0,
-   "last_pct": 10.43
-  },
-  {
-   "id": 4161,
-   "kind": "call",
-   "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
-   "name": "Freenet",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.846933091e-05,
-   "entry": 2.96081041464e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T08:55:38Z",
-   "entry_ts": 1798275338,
-   "pool": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "9SJkkJgeWu6gPMKbv1XWCQFr1Ekkcvv1eEooExynHnhG": 412.2,
-    "HzUKnZRtBW9LKnSuDXsMPTRq5kJCgJcQCy8EmbMGE1Jf": 294.23,
-    "963iHBYAChpEJM3uHvWbEanddabyANsPoqWityDDeYJ9": 235.53,
-    "J2sGxosC6cFcYQUgfaUjhBjUWYdL4qRn9ygLwdyndAPN": 176.55,
-    "MiKoPgKchtopUxFBDNRUwxR4eDaacGPtYAUTVtmMj1n": 169.66
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 51.6,
-   "low_pct": 0.0,
-   "value": 2.4409,
-   "missing": 0,
-   "last_pct": 34.78
+   "last_pct": 3.35
   }
  ],
  "closed": [
@@ -29781,6 +29752,29 @@
    "pnl_pct": -54.32,
    "reason": "SL -40%",
    "hold_min": 8.0
+  },
+  {
+   "id": 4161,
+   "kind": "call",
+   "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+   "name": "Freenet",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T08:55:38Z",
+   "entry_market": 2.846933091e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 51.6,
+   "low_pct": -21.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T09:02:57Z",
+   "exit_market": 2.232e-05,
+   "pnl": -2.7631,
+   "pnl_pct": -27.63,
+   "reason": "κλείδωμα κέρδους (κορυφή +52%)",
+   "hold_min": 7.3
   }
  ],
  "seen": {},
@@ -29790,7 +29784,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37912,
+  "scans": 37914,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -29798,14 +29792,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T10:26:55Z",
-   4897772.2936
-  ],
-  [
-   "2026-12-22T10:27:58Z",
-   4897771.96
-  ],
   [
    "2026-12-22T10:28:54Z",
    4897771.5925
@@ -49797,13 +49783,17 @@
   [
    "2026-12-26T09:01:39Z",
    7123486.3128
+  ],
+  [
+   "2026-12-26T09:02:57Z",
+   7123480.3622
+  ],
+  [
+   "2026-12-26T09:03:38Z",
+   7123480.4552
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T15:45:59Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SantaHat [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-24T16:00:57Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ULTRON [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
@@ -50999,9 +50989,13 @@
   {
    "t": "2026-12-26T08:55:38Z",
    "msg": "ΑΓΟΡΑ Freenet [SpyDefiLive] — call @ 2.84693e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-26T09:02:57Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Freenet — κλείδωμα κέρδους (κορυφή +52%) — -2.76$ (κορυφή +52%)"
   }
  ],
- "last_run": "2026-12-26T09:01:39Z",
+ "last_run": "2026-12-26T09:03:38Z",
  "next_id": 4162,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -51412,8 +51406,8 @@
  },
  "last_dump_check": 1798275699,
  "shield": {
-  "taken": 1312,
-  "taken_pnl": 7123383.2679,
+  "taken": 1313,
+  "taken_pnl": 7123380.5048,
   "blocked": 2846,
   "blocked_pnl": 232222441.5566,
   "cluster_n": 13,
