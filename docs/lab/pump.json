@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7191405.8473184435,
+ "balance": 7191396.308856905,
  "positions": [
   {
    "id": 4182,
@@ -58,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 34.1,
    "low_pct": -19.1,
-   "value": -1.6244,
+   "value": -1.899,
    "missing": 0,
-   "last_pct": -9.26
+   "last_pct": -12.24
   },
   {
    "id": 4210,
@@ -87,9 +87,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 4.2,
    "low_pct": -0.9,
-   "value": -0.4463,
+   "value": -0.3821,
    "missing": 0,
-   "last_pct": 3.5
+   "last_pct": 4.19
   },
   {
    "id": 4220,
@@ -117,29 +117,6 @@
    "value": -1.563,
    "missing": 0,
    "last_pct": -8.6
-  },
-  {
-   "id": 4230,
-   "kind": "call",
-   "mint": "G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1",
-   "name": "neuron",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.875743078e-05,
-   "entry": 4.03077280112e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T20:08:26Z",
-   "entry_ts": 1798315706,
-   "pool": "5nZzsT8iYAoQRTHVCkAeG6rAHsJooe5VCS3AWHNSoTM8",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -37.0,
-   "value": -4.1863,
-   "missing": 28,
-   "last_pct": -37.02
   }
  ],
  "closed": [
@@ -30383,6 +30360,29 @@
    "pnl_pct": 5.57,
    "reason": "dump: οι insiders πούλησαν 50%",
    "hold_min": 175.8
+  },
+  {
+   "id": 4230,
+   "kind": "call",
+   "mint": "G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1",
+   "name": "neuron",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T20:08:26Z",
+   "entry_market": 3.875743078e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -37.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T20:49:33Z",
+   "exit_market": 1.937871539e-06,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "reason": "χάθηκε η τιμή (rug;)",
+   "hold_min": 41.1
   }
  ],
  "seen": {},
@@ -30392,7 +30392,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 38515,
+  "scans": 38517,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -30400,14 +30400,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-23T00:14:53Z",
-   4897724.0482
-  ],
-  [
-   "2026-12-23T00:15:46Z",
-   4897723.9791
-  ],
   [
    "2026-12-23T00:16:52Z",
    4897723.7198
@@ -50399,13 +50391,17 @@
   [
    "2026-12-26T20:47:32Z",
    7191396.6584
+  ],
+  [
+   "2026-12-26T20:49:28Z",
+   7191396.448
+  ],
+  [
+   "2026-12-26T20:49:33Z",
+   7191391.0959
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T04:18:24Z",
-   "msg": "ΚΛΕΙΣΙΜΟ 2099 — dump: οι insiders πούλησαν 75% — -1.65$ (κορυφή +6%)"
-  },
   {
    "t": "2026-12-25T04:55:15Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα doge2099 [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -51601,9 +51597,13 @@
   {
    "t": "2026-12-26T20:44:57Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα EVISA [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
+  },
+  {
+   "t": "2026-12-26T20:49:33Z",
+   "msg": "ΚΛΕΙΣΙΜΟ neuron — χάθηκε η τιμή (rug;) — -9.54$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-26T20:47:32Z",
+ "last_run": "2026-12-26T20:49:33Z",
  "next_id": 4236,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -51634,9 +51634,9 @@
    "cluster_pct": null,
    "peak_pct": 59.4,
    "low_pct": -0.9,
-   "value": 4.6445,
+   "value": 4.5484,
    "missing": 0,
-   "last_pct": 58.65
+   "last_pct": 57.61
   },
   {
    "id": 4225,
@@ -51663,10 +51663,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 0.0,
-   "low_pct": -25.4,
-   "value": -3.1011,
+   "low_pct": -25.8,
+   "value": -3.1502,
    "missing": 0,
-   "last_pct": -25.26
+   "last_pct": -25.79
   },
   {
    "id": 4228,
@@ -51694,9 +51694,9 @@
    "cluster_pct": null,
    "peak_pct": 70.9,
    "low_pct": -9.9,
-   "value": 4.9385,
+   "value": 1.9859,
    "missing": 0,
-   "last_pct": 61.83
+   "last_pct": 29.85
   },
   {
    "id": 4231,
@@ -51723,10 +51723,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 0.3,
-   "low_pct": -11.1,
-   "value": -1.7969,
+   "low_pct": -11.3,
+   "value": -1.8115,
    "missing": 0,
-   "last_pct": -11.13
+   "last_pct": -11.29
   }
  ],
  "events": [],
@@ -52123,10 +52123,10 @@
   "HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump": 1798317362,
   "8YMLNyUvyvDYgZp1xiz3JvGdivkXBGK1UfAzk8hgpump": 1798317897
  },
- "last_dump_check": 1798318045,
+ "last_dump_check": 1798318168,
  "shield": {
-  "taken": 1335,
-  "taken_pnl": 7191305.4372,
+  "taken": 1336,
+  "taken_pnl": 7191295.8987,
   "blocked": 2890,
   "blocked_pnl": 232235266.6586,
   "cluster_n": 13,
