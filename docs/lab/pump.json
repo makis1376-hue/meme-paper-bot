@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7123518.614952804,
+ "balance": 7123518.682152583,
  "positions": [
   {
    "id": 4099,
@@ -29,9 +29,9 @@
    "cluster_pct": 5.53,
    "peak_pct": 38.3,
    "low_pct": -0.6,
-   "value": -0.0601,
+   "value": 0.0572,
    "missing": 0,
-   "last_pct": 7.68
+   "last_pct": 8.95
   },
   {
    "id": 4112,
@@ -86,35 +86,6 @@
    "value": -0.7155,
    "missing": 0,
    "last_pct": 0.58
-  },
-  {
-   "id": 4127,
-   "kind": "call",
-   "mint": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
-   "name": "Pepe++",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001496405725,
-   "entry": 0.00015562619540000002,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T01:15:36Z",
-   "entry_ts": 1798247736,
-   "pool": "2zQGjWS1cDwoexX8GHLYVN3GAC83jJAu8R8VUFne6AGX",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "6yW72wdyoNUeqoRUbpnoyjhPoPwtcwqRW2UY2Fs6J9B7": 102.98,
-    "54u2V1DSspMamMLxk249s5KyvJVwk5oBCdzaT3PsRgvF": 86.67,
-    "6oukQurnF7FVQrtt28ASDssyqTCyr7wsJFtRJSGLTZEX": 79.76,
-    "Ht8wtFewime3Nh9aiDqBLGNmMD2FUu1wgdUce8fJPqFA": 70.87,
-    "GS1M2UnWhj8qT5nCD1B537wuqMayCY5AacK3tTUWCXvz": 57.74
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 80.2,
-   "low_pct": -36.4,
-   "value": 1.1714,
-   "missing": 0,
-   "last_pct": 21.02
   }
  ],
  "closed": [
@@ -29538,6 +29509,29 @@
    "pnl_pct": 4046912.49,
    "reason": "TP +100%",
    "hold_min": 0.0
+  },
+  {
+   "id": 4127,
+   "kind": "call",
+   "mint": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
+   "name": "Pepe++",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T01:15:36Z",
+   "entry_market": 0.0001496405725,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 80.2,
+   "low_pct": -36.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T02:06:15Z",
+   "exit_market": 0.0001632,
+   "pnl": 0.0672,
+   "pnl_pct": 0.67,
+   "reason": "κλείδωμα κέρδους (κορυφή +80%)",
+   "hold_min": 50.7
   }
  ],
  "seen": {},
@@ -29547,7 +29541,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37521,
+  "scans": 37523,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -29555,14 +29549,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T03:13:46Z",
-   4897748.857
-  ],
-  [
-   "2026-12-22T03:14:48Z",
-   4897748.857
-  ],
   [
    "2026-12-22T03:15:46Z",
    4897748.6597
@@ -49554,13 +49540,17 @@
   [
    "2026-12-26T02:04:12Z",
    7123517.6127
+  ],
+  [
+   "2026-12-26T02:04:47Z",
+   7123517.0698
+  ],
+  [
+   "2026-12-26T02:06:15Z",
+   7123516.6258
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T09:43:51Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα zMiner [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-24T09:57:46Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα TOGI [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -50756,9 +50746,13 @@
   {
    "t": "2026-12-26T02:00:40Z",
    "msg": "ΚΛΕΙΣΙΜΟ Pinu — TP +100% — +404691.25$ (κορυφή +4384164%)"
+  },
+  {
+   "t": "2026-12-26T02:06:15Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Pepe++ — κλείδωμα κέρδους (κορυφή +80%) — +0.07$ (κορυφή +80%)"
   }
  ],
- "last_run": "2026-12-26T02:04:12Z",
+ "last_run": "2026-12-26T02:06:15Z",
  "next_id": 4134,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -51196,10 +51190,10 @@
   "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump": 1798249352,
   "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": 1798250440
  },
- "last_dump_check": 1798250568,
+ "last_dump_check": 1798250775,
  "shield": {
-  "taken": 1299,
-  "taken_pnl": 7123418.2047,
+  "taken": 1300,
+  "taken_pnl": 7123418.2719,
   "blocked": 2828,
   "blocked_pnl": 232222527.0723,
   "cluster_n": 13,
