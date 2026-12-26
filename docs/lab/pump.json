@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7191395.543666066,
+ "balance": 7191387.846819581,
  "positions": [
   {
    "id": 4208,
@@ -28,10 +28,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 34.1,
-   "low_pct": -21.8,
-   "value": -2.7051,
+   "low_pct": -25.8,
+   "value": -3.1522,
    "missing": 0,
-   "last_pct": -20.97
+   "last_pct": -25.82
   },
   {
    "id": 4210,
@@ -58,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 4.2,
    "low_pct": -0.9,
-   "value": -0.5186,
+   "value": -0.5267,
    "missing": 0,
-   "last_pct": 2.71
+   "last_pct": 2.63
   },
   {
    "id": 4220,
@@ -88,35 +88,6 @@
    "value": -1.7611,
    "missing": 0,
    "last_pct": -10.75
-  },
-  {
-   "id": 4236,
-   "kind": "call",
-   "mint": "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump",
-   "name": "ZAPP",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001511773371,
-   "entry": 0.00015722443058399998,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T21:32:20Z",
-   "entry_ts": 1798320740,
-   "pool": "3aiEGbkg4NZaM4kteuTLn5v67vQBAqTPXduMv8QLnBXA",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "Css2WVb39gDzNHYZmPk4uZvKk6CXVLmzcjx1xEf165EF": 325.84,
-    "9wBx2QnBo7EbRgiMGwxBTQ451sjLkz2KwxAxhk4qhp1c": 307.71,
-    "AAwXnmX1QYHqwoLaJVPKcKrRxWdvX4o8QWf3zr3A5fH": 264.46,
-    "2PdpSzt23cQoFBzasZbjqaNsB4fhb3WhfWxKgmCqfpMb": 261.76,
-    "89rPfhRwi4YPq1UdbsUyUxWco6j9me4FYSbwpEGixQXZ": 243.63
-   },
-   "cluster_pct": 4.29,
-   "peak_pct": 0.0,
-   "low_pct": -35.1,
-   "value": -2.9721,
-   "missing": 0,
-   "last_pct": -23.86
   }
  ],
  "closed": [
@@ -30406,6 +30377,29 @@
    "pnl_pct": -7.65,
    "reason": "χρόνος",
    "hold_min": 360.6
+  },
+  {
+   "id": 4236,
+   "kind": "call",
+   "mint": "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump",
+   "name": "ZAPP",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T21:32:20Z",
+   "entry_market": 0.0001511773371,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 4.29,
+   "peak_pct": 0.0,
+   "low_pct": -75.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T21:36:37Z",
+   "exit_market": 3.772e-05,
+   "pnl": -7.6968,
+   "pnl_pct": -76.97,
+   "reason": "SL -40%",
+   "hold_min": 4.3
   }
  ],
  "seen": {},
@@ -30415,7 +30409,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 38561,
+  "scans": 38563,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -30423,14 +30417,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-23T01:04:58Z",
-   4897722.6003
-  ],
-  [
-   "2026-12-23T01:07:08Z",
-   4897722.4059
-  ],
   [
    "2026-12-23T01:07:12Z",
    4897722.4059
@@ -50422,13 +50408,17 @@
   [
    "2026-12-26T21:34:59Z",
    7191387.5868
+  ],
+  [
+   "2026-12-26T21:36:37Z",
+   7191382.7255
+  ],
+  [
+   "2026-12-26T21:37:13Z",
+   7191382.4068
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T05:02:07Z",
-   "msg": "ΚΛΕΙΣΙΜΟ GTAMAS — rug (έφυγε η ρευστότητα) — -5.40$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-25T05:07:10Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα JUNEISLE [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -51624,9 +51614,13 @@
   {
    "t": "2026-12-26T21:32:20Z",
    "msg": "ΑΓΟΡΑ ZAPP [SpyDefiLive] — call @ 0.000151177 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-26T21:36:37Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ZAPP — SL -40% — -7.70$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-26T21:34:59Z",
+ "last_run": "2026-12-26T21:37:13Z",
  "next_id": 4237,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -51717,9 +51711,9 @@
    "cluster_pct": null,
    "peak_pct": 6.9,
    "low_pct": -13.2,
-   "value": -0.9562,
+   "value": -1.3206,
    "missing": 0,
-   "last_pct": -2.03
+   "last_pct": -5.97
   }
  ],
  "events": [],
@@ -52112,10 +52106,10 @@
   "8YMLNyUvyvDYgZp1xiz3JvGdivkXBGK1UfAzk8hgpump": 1798317897,
   "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump": 1798320740
  },
- "last_dump_check": 1798320895,
+ "last_dump_check": 1798321033,
  "shield": {
-  "taken": 1337,
-  "taken_pnl": 7191295.1335,
+  "taken": 1338,
+  "taken_pnl": 7191287.4367,
   "blocked": 2891,
   "blocked_pnl": 232235256.7596,
   "cluster_n": 13,
