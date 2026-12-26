@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7123499.323294461,
+ "balance": 7123489.444036913,
  "positions": [
   {
    "id": 4155,
@@ -28,39 +28,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 1.2,
-   "low_pct": -1.4,
-   "value": -0.8956,
+   "low_pct": -1.6,
+   "value": -0.9159,
    "missing": 0,
-   "last_pct": -1.37
-  },
-  {
-   "id": 4156,
-   "kind": "call",
-   "mint": "5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump",
-   "name": "ZEAL",
-   "channel": "SpyDefiLive",
-   "entry_market": 8.707663227e-05,
-   "entry": 9.055969756080001e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T07:14:30Z",
-   "entry_ts": 1798269270,
-   "pool": "AwFSLnGb6i1qHXfAkFKQue31B7pjYsNbXPZYF9cNkFAH",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "CGEr7JNvpBkkxBkgRCpXaJqd4rPC2qjvimeHnxhWRreL": 111.33,
-    "DbhaRFi2hzfhFWAaFmuxFVRbn7j3k6mz67iwrX4aNjbJ": 107.69,
-    "et9D4CzkeVP5GgTJ2vhLgTUVC1BjsBNWQaMckJhA8Rc": 101.66,
-    "5FNCDbZrjLNaU8MtopqFFHj31Ljd1iVn6ZNbpuktv9Um": 95.43,
-    "3m5VHigDzkW3wiDbVUPoDksRkLZiCTMStQuAeZGDgUsX": 91.95
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 2.3,
-   "low_pct": 0.0,
-   "value": -0.5526,
-   "missing": 0,
-   "last_pct": 2.35
+   "last_pct": -1.59
   }
  ],
  "closed": [
@@ -29712,6 +29683,29 @@
    "pnl_pct": -62.69,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 4156,
+   "kind": "call",
+   "mint": "5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump",
+   "name": "ZEAL",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T07:14:30Z",
+   "entry_market": 8.707663227e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 2.3,
+   "low_pct": -98.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T07:15:52Z",
+   "exit_market": 1.139e-06,
+   "pnl": -9.8793,
+   "pnl_pct": -98.79,
+   "reason": "SL -40%",
+   "hold_min": 1.4
   }
  ],
  "seen": {},
@@ -29721,7 +29715,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37806,
+  "scans": 37808,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -29729,14 +29723,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T08:25:51Z",
-   4897756.141
-  ],
-  [
-   "2026-12-22T08:26:42Z",
-   4897756.1723
-  ],
   [
    "2026-12-22T08:27:52Z",
    4897756.0825
@@ -49728,13 +49714,17 @@
   [
    "2026-12-26T07:14:30Z",
    7123497.8751
+  ],
+  [
+   "2026-12-26T07:15:24Z",
+   7123497.7732
+  ],
+  [
+   "2026-12-26T07:15:52Z",
+   7123488.5281
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T15:01:51Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BORK [SpyDefiLive] — φούσκωσε ήδη πριν το call, λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-24T15:03:51Z",
    "msg": "ΑΓΟΡΑ CONNOR [SpyDefiLive] — call @ 0.000286903 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
@@ -50930,9 +50920,13 @@
   {
    "t": "2026-12-26T07:14:30Z",
    "msg": "ΑΓΟΡΑ ZEAL [SpyDefiLive] — call @ 8.70766e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-26T07:15:52Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ZEAL — SL -40% — -9.88$ (κορυφή +2%)"
   }
  ],
- "last_run": "2026-12-26T07:14:30Z",
+ "last_run": "2026-12-26T07:15:52Z",
  "next_id": 4157,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -51343,8 +51337,8 @@
  },
  "last_dump_check": 1798269270,
  "shield": {
-  "taken": 1309,
-  "taken_pnl": 7123398.9131,
+  "taken": 1310,
+  "taken_pnl": 7123389.0338,
   "blocked": 2844,
   "blocked_pnl": 232222456.6713,
   "cluster_n": 13,

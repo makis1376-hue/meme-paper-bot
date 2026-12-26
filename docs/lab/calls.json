@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239822777.0874542,
+ "balance": 239822767.20542824,
  "positions": [
   {
    "id": 2364,
@@ -57,26 +57,9 @@
    "entry_liq": 44456,
    "peak_pct": 0.0,
    "low_pct": -5.2,
-   "value": -1.2459,
+   "value": -1.0746,
    "missing": 0,
-   "last_pct": -5.16
-  },
-  {
-   "id": 2402,
-   "mint": "5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump",
-   "name": "ZEAL",
-   "channel": "SpyDefiLive",
-   "msg": 53277,
-   "entry_market": 8.912e-05,
-   "entry": 9.26848e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T07:14:08Z",
-   "entry_ts": 1798269248,
-   "delay_min": 1.1,
-   "entry_liq": 18621,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0
+   "last_pct": -3.31
   }
  ],
  "closed": [
@@ -43243,6 +43226,24 @@
    "peak_pct": 78.5,
    "low_pct": -28.7,
    "reason": "κλείδωμα κέρδους (κορυφή +78%)"
+  },
+  {
+   "id": 2402,
+   "name": "ZEAL",
+   "mint": "5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump",
+   "channel": "SpyDefiLive",
+   "msg": 53277,
+   "entry_time": "2026-12-26T07:14:08Z",
+   "exit_time": "2026-12-26T07:15:52Z",
+   "delay_min": 1.1,
+   "entry_market": 8.912e-05,
+   "exit_market": 1.139e-06,
+   "hold_min": 1.7,
+   "pnl": -9.882,
+   "pnl_pct": -98.82,
+   "peak_pct": 0.0,
+   "low_pct": -98.7,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -43252,19 +43253,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37806,
+  "scans": 37808,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-22T08:25:21Z",
-   239823320.2565
-  ],
-  [
-   "2026-12-22T08:26:42Z",
-   239823320.2388
-  ],
   [
    "2026-12-22T08:27:21Z",
    239823320.1253
@@ -63256,13 +63249,17 @@
   [
    "2026-12-26T07:14:08Z",
    239822771.872
+  ],
+  [
+   "2026-12-26T07:15:24Z",
+   239822771.1947
+  ],
+  [
+   "2026-12-26T07:15:52Z",
+   239822762.1612
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T10:09:33Z",
-   "msg": "ΚΛΕΙΣΙΜΟ PAIR [SpyDefiLive] — TP +100% — +10.32$ (κορυφή +120%)"
-  },
   {
    "t": "2026-12-24T10:42:33Z",
    "msg": "ΑΓΟΡΑ DOUGH — call από SpyDefiLive (πριν 2′) @ 0.0001601, ρευστ. 28,598$"
@@ -64458,9 +64455,13 @@
   {
    "t": "2026-12-26T07:14:08Z",
    "msg": "ΑΓΟΡΑ ZEAL — call από SpyDefiLive (πριν 1′) @ 8.912e-05, ρευστ. 18,621$"
+  },
+  {
+   "t": "2026-12-26T07:15:52Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ZEAL [SpyDefiLive] — SL -40% — -9.88$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-26T07:14:08Z",
+ "last_run": "2026-12-26T07:15:52Z",
  "next_id": 2403,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -64501,8 +64502,8 @@
    "last_id": 53277,
    "posts": 7967,
    "calls": 6670,
-   "pnl": 239682975.7597,
-   "trades": 1885,
+   "pnl": 239682965.8777,
+   "trades": 1886,
    "wins": 458,
    "dupes": 1870
   },
