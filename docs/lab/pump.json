@@ -29600,7 +29600,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37615,
+  "scans": 37617,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -29608,14 +29608,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T04:49:48Z",
-   4897757.5005
-  ],
-  [
-   "2026-12-22T04:51:01Z",
-   4897757.9324
-  ],
   [
    "2026-12-22T04:51:48Z",
    4897758.1536
@@ -49607,6 +49599,14 @@
   [
    "2026-12-26T03:51:49Z",
    7123498.2079
+  ],
+  [
+   "2026-12-26T03:51:54Z",
+   7123498.2079
+  ],
+  [
+   "2026-12-26T03:54:00Z",
+   7123498.2079
   ]
  ],
  "log": [
@@ -50811,7 +50811,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Fuku [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool"
   }
  ],
- "last_run": "2026-12-26T03:51:49Z",
+ "last_run": "2026-12-26T03:54:00Z",
  "next_id": 4145,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -50873,39 +50873,9 @@
    "cluster_pct": null,
    "peak_pct": 9.9,
    "low_pct": -8.4,
-   "value": -1.1178,
+   "value": -1.0546,
    "missing": 0,
-   "last_pct": -3.78
-  },
-  {
-   "id": 4143,
-   "kind": "call",
-   "mint": "vtzZCw3HoYna8X73d5xxhwo4Fvzyu4RGiMYEqXwpump",
-   "name": "POKE",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 6.197796718e-05,
-   "entry": 6.44570858672e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T03:37:37Z",
-   "entry_ts": 1798256257,
-   "pool": "B7oJuncTrZuTC3npMq8YEadWa7qCqoH71Dw8pinkTAQw",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "Eat4gxU62NkzuYLhZURDHsncuR71ePjQhtduPyMwZNiM": 493.81,
-    "F47Dnjf7bCvxFxFMQxyABrxZhHxHtFF3i21DH6RoQf9T": 443.68,
-    "BBAuCCwEmbFLRsSXHFRCKqpG5myGfCB9xeLYywL3ZJnE": 298.71,
-    "29ftrM6CQNhrx41J5EaNvEBsj6axUCk5B28ZM5BoS9ck": 209.22,
-    "AzWnNS9isJR9HZ6WAEAUwqVMu5SAwHsPNmrmEVCroyMS": 178.23
-   },
-   "cluster_pct": null,
-   "peak_pct": 25.3,
-   "low_pct": -15.8,
-   "value": -2.2255,
-   "missing": 0,
-   "last_pct": -15.78
+   "last_pct": -3.09
   }
  ],
  "events": [],
@@ -51314,12 +51284,12 @@
   "vtzZCw3HoYna8X73d5xxhwo4Fvzyu4RGiMYEqXwpump": 1798256257,
   "ATkL7QakyF8Fbg2md2pyyfKkyUpWj5aLRCVg7MQppump": 1798256618
  },
- "last_dump_check": 1798257109,
+ "last_dump_check": 1798257240,
  "shield": {
   "taken": 1305,
   "taken_pnl": 7123399.362,
-  "blocked": 2834,
-  "blocked_pnl": 232222502.6794,
+  "blocked": 2835,
+  "blocked_pnl": 232222496.382,
   "cluster_n": 13,
   "cluster_pnl": -47.5689
  },
@@ -120708,6 +120678,30 @@
    "pnl_pct": -54.49,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 4143,
+   "kind": "call",
+   "mint": "vtzZCw3HoYna8X73d5xxhwo4Fvzyu4RGiMYEqXwpump",
+   "name": "POKE",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-12-26T03:37:37Z",
+   "entry_market": 6.197796718e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 25.3,
+   "low_pct": -59.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T03:54:00Z",
+   "exit_market": 2.486e-05,
+   "pnl": -6.2974,
+   "pnl_pct": -62.97,
+   "reason": "SL -40%",
+   "hold_min": 16.4
   }
  ],
  "wallets": {
