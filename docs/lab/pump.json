@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7123480.915007706,
+ "balance": 7123475.026966184,
  "positions": [
   {
    "id": 4155,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 13.9,
    "low_pct": -11.5,
-   "value": -1.1483,
+   "value": -1.2326,
    "missing": 0,
-   "last_pct": -4.11
+   "last_pct": -5.02
   }
  ],
  "closed": [
@@ -29775,6 +29775,29 @@
    "pnl_pct": -27.63,
    "reason": "κλείδωμα κέρδους (κορυφή +52%)",
    "hold_min": 7.3
+  },
+  {
+   "id": 4162,
+   "kind": "call",
+   "mint": "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump",
+   "name": "ZEAL",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-26T09:17:42Z",
+   "entry_market": 2.621995946e-06,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -55.5,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T09:17:42Z",
+   "exit_market": 1.168e-06,
+   "pnl": -5.888,
+   "pnl_pct": -58.88,
+   "reason": "SL -40%",
+   "hold_min": 0.0
   }
  ],
  "seen": {},
@@ -29784,22 +29807,14 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37926,
+  "scans": 37928,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
-  "bubbles_ok": 1137,
+  "bubbles_ok": 1138,
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T10:40:52Z",
-   4897770.8885
-  ],
-  [
-   "2026-12-22T10:41:56Z",
-   4897771.1511
-  ],
   [
    "2026-12-22T10:42:53Z",
    4897770.8555
@@ -49791,17 +49806,17 @@
   [
    "2026-12-26T09:15:39Z",
    7123479.7667
+  ],
+  [
+   "2026-12-26T09:16:51Z",
+   7123479.7667
+  ],
+  [
+   "2026-12-26T09:17:42Z",
+   7123473.7944
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T16:00:57Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ULTRON [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
-  },
-  {
-   "t": "2026-12-24T16:00:57Z",
-   "msg": "ΚΛΕΙΣΙΜΟ CONNOR — SL -40% — -6.83$ (κορυφή +2%)"
-  },
   {
    "t": "2026-12-24T16:03:35Z",
    "msg": "ΚΛΕΙΣΙΜΟ $T800 — χρόνος — -3.25$ (κορυφή +2%)"
@@ -50993,10 +51008,18 @@
   {
    "t": "2026-12-26T09:02:57Z",
    "msg": "ΚΛΕΙΣΙΜΟ Freenet — κλείδωμα κέρδους (κορυφή +52%) — -2.76$ (κορυφή +52%)"
+  },
+  {
+   "t": "2026-12-26T09:17:42Z",
+   "msg": "ΑΓΟΡΑ ZEAL [GemsmineEth] — call @ 2.622e-06 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-26T09:17:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ZEAL — SL -40% — -5.89$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-26T09:15:39Z",
- "next_id": 4162,
+ "last_run": "2026-12-26T09:17:42Z",
+ "next_id": 4163,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [],
@@ -51402,12 +51425,13 @@
   "ARbT279EqmKsiALLh8HWz3Y21BfE9qytVKsW5T6gpump": 1798273378,
   "rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu": 1798274440,
   "CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump": 1798274834,
-  "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": 1798275338
+  "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": 1798275338,
+  "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump": 1798276662
  },
- "last_dump_check": 1798276496,
+ "last_dump_check": 1798276662,
  "shield": {
-  "taken": 1313,
-  "taken_pnl": 7123380.5048,
+  "taken": 1314,
+  "taken_pnl": 7123374.6168,
   "blocked": 2846,
   "blocked_pnl": 232222441.5566,
   "cluster_n": 13,
@@ -139719,54 +139743,6 @@
    "first": "2026-12-22T14:27:50Z",
    "last": "2026-12-25T10:32:23Z"
   },
-  "Df7dbmbCKc97nguYjqpZXmZRH1ModPue2BqV6TmQAHsh": {
-   "n": 1,
-   "usd": 199.72,
-   "mints": [
-    "BADcwR6R1f5h3xfrS5ZdRggS9LtdCG4dRt6SFcksiEqd"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-22T14:27:50Z",
-   "last": "2026-12-22T14:27:50Z"
-  },
-  "3N1P5RjQpa63rHJhSUQT9SZArm2YVVsBNsbgsCvYbvbG": {
-   "n": 1,
-   "usd": 140.66,
-   "mints": [
-    "BADcwR6R1f5h3xfrS5ZdRggS9LtdCG4dRt6SFcksiEqd"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-22T14:27:50Z",
-   "last": "2026-12-22T14:27:50Z"
-  },
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": {
-   "n": 1,
-   "usd": 1540.98,
-   "mints": [
-    "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-22T14:37:50Z",
-   "last": "2026-12-22T14:37:50Z"
-  },
-  "EifirzZRnk3dNqCe4WrBLSdG7qHAXWgbJHU1yDsqMwsT": {
-   "n": 1,
-   "usd": 612.41,
-   "mints": [
-    "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-22T14:37:50Z",
-   "last": "2026-12-22T14:37:50Z"
-  },
   "DmNZHA5iHdqC5WiGUzaxQeXdEHafQTkKAzg7QhfNEPTr": {
    "n": 1,
    "usd": 598.09,
@@ -148495,16 +148471,18 @@
    "last": "2026-12-23T22:07:54Z"
   },
   "2DnzhJbisvz2L1F2KSzNqK8z6h4tfbM4f8GtGrJdMJNU": {
-   "n": 1,
-   "usd": 1760.46,
+   "n": 2,
+   "usd": 3601.03,
    "mints": [
-    "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump"
+    "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump",
+    "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump"
    ],
    "channels": [
-    "SpyDefiLive"
+    "SpyDefiLive",
+    "GemsmineEth"
    ],
    "first": "2026-12-23T22:07:54Z",
-   "last": "2026-12-23T22:07:54Z"
+   "last": "2026-12-26T09:17:42Z"
   },
   "7t4FdQBiFuxhRfsCBYxU1TpSxw2SbLFE9UepgeQrfhf7": {
    "n": 1,
@@ -161137,10 +161115,142 @@
    ],
    "first": "2026-12-26T08:55:38Z",
    "last": "2026-12-26T08:55:38Z"
+  },
+  "DUCfucnDadHjzs1g8zQffZyqKCQ6V1Vo6beHvSM9rZC2": {
+   "n": 1,
+   "usd": 1843.17,
+   "mints": [
+    "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-26T09:17:42Z",
+   "last": "2026-12-26T09:17:42Z"
+  },
+  "9QJi5uuMN8teWFZFkTpLKZPpaWHXSVvmfFcUq1ErHoP3": {
+   "n": 1,
+   "usd": 1836.21,
+   "mints": [
+    "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-26T09:17:42Z",
+   "last": "2026-12-26T09:17:42Z"
+  },
+  "E1wdGX5SNXZ5S5HKgbRdXXxVwQzorjjXobFyaP3Fi9q8": {
+   "n": 1,
+   "usd": 1835.26,
+   "mints": [
+    "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-26T09:17:42Z",
+   "last": "2026-12-26T09:17:42Z"
+  },
+  "6dLUHhQTvDi5p85pYiyknszTrCaSYFwp9Pq5E6isxQVj": {
+   "n": 1,
+   "usd": 1831.0,
+   "mints": [
+    "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump"
+   ],
+   "channels": [
+    "GemsmineEth"
+   ],
+   "first": "2026-12-26T09:17:42Z",
+   "last": "2026-12-26T09:17:42Z"
   }
  },
  "repeat_wallets": 649,
  "bubbles": [
+  {
+   "name": "ZEAL",
+   "mint": "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump",
+   "time": "2026-12-26T09:17:42Z",
+   "cluster_pct": 0.0,
+   "groups": [],
+   "holders": [
+    {
+     "w": "G977Y9qNaWyB9rgYehFnEeLFCqib3guv2zc7nWKtWJ2d",
+     "pct": 2.59,
+     "g": null
+    },
+    {
+     "w": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "AaTyHvp3Nm88vjLcpLq3YtNbpvHv3rTzdKdAtN1WYHTA",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "AkFcxpfzAbCPBDbgA9ynuXQ4xw92o6obz2ppLLJbDgFc",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "ApV2jCQaegKEVurDNA89UGugNWQ1eTJ9wkEsYx9VSdY7",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "EKHsY5fx6i9qP67NdPFAfHuinY9hCbJJVVd4vE7c7bfX",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "4JE6drTqMhjSU3fVL1P8A9YUGfMpdRaCvYv5KDufSTa7",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "5tztZwcg3z3Cdri7AA63tFR2XNBt9UwBtY6CCmMW68vz",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "6uzuomTKym9oJi6MJMTuGpjcUq9eBNNoYLFvHdHuYvrJ",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "A8bP7nYpJg1jaqb8UXF6G2SWXkMpxnJztKoga2nH3rKF",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "5ZtzVYRuF7sEhot31S68xHRCKDMkDdFtTp1iujTRjowV",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "6CtBXhwkkZ6uJej2BYJ1HGsbx3KDgVXegrEMNzKBWQBq",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "DcxpYQNtMj8CkeksMkUejFw36atWWAXf3nzJRhJpCoXs",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "EoFg5Vz94U5gK7N9ki3zWa1MrWWTmjoC1bmWiQz62T9",
+     "pct": 0.0,
+     "g": null
+    },
+    {
+     "w": "5SCyvJe3sdifKvnQrNVCYqgdT3WwJ9YxGzJdavxocnkM",
+     "pct": 0.0,
+     "g": null
+    }
+   ]
+  },
   {
    "name": "Freenet",
    "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
@@ -162056,90 +162166,6 @@
     {
      "w": "7DWxMck6FvHWbsAZBiKXfP4r5V7ebbD4hkL8pdf8dSvE",
      "pct": 1.12,
-     "g": null
-    }
-   ]
-  },
-  {
-   "name": "Pinu",
-   "mint": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
-   "time": "2026-12-26T02:00:40Z",
-   "cluster_pct": 0.0,
-   "groups": [],
-   "holders": [
-    {
-     "w": "4z8JASCAC56wfVw7MT95TGUZpSnrZF7m3qYasXW1zSqi",
-     "pct": 2.91,
-     "g": null
-    },
-    {
-     "w": "HUwKFtbUoF2m7BvqJ24HcNWu2YjtsMuVRcNtFrpaNMxm",
-     "pct": 2.73,
-     "g": null
-    },
-    {
-     "w": "APUnpSv4HDpNPfed4dPqAnz75REWYbM5vTHaTnApLe1P",
-     "pct": 2.23,
-     "g": null
-    },
-    {
-     "w": "7s98K37yqAc22rxNJK5YwaDkcDsHFKMqNH1EnG8fJBVW",
-     "pct": 2.21,
-     "g": null
-    },
-    {
-     "w": "7GcFuHrjrQLyJA6aeKpdkdyQgGtG5kmbU29PGXwxEcoT",
-     "pct": 2.03,
-     "g": null
-    },
-    {
-     "w": "GgdSEP8QCCmfu7zvX6m8AxvqhTf1RKKzM2DW4KEdWhys",
-     "pct": 1.75,
-     "g": null
-    },
-    {
-     "w": "AjP8ubEeHRev4ALgVehN5Qf9Rs7hrtprnwjWf77CeY4e",
-     "pct": 1.53,
-     "g": null
-    },
-    {
-     "w": "BFyqJrxVn8RwVXr1uKX9F41ieGbW7yBbAnSSZRmmJuRf",
-     "pct": 1.35,
-     "g": null
-    },
-    {
-     "w": "5EjTa8WxVCDgnvA17nQFXTPpeXUK5mEPfZu2KbNhma6K",
-     "pct": 1.26,
-     "g": null
-    },
-    {
-     "w": "3wp5hzFK7hmbmtBLgQScPXgVwJJn8gPW9F87daSDJR7d",
-     "pct": 0.95,
-     "g": null
-    },
-    {
-     "w": "JC686HU4oo7KuV3LaDh4v633hfDfWKpZKCRcfxzr33Zq",
-     "pct": 0.6,
-     "g": null
-    },
-    {
-     "w": "5srJVainwe5e7hipW2MHRka75W84YBNWWUpn4qv9pgiM",
-     "pct": 0.55,
-     "g": null
-    },
-    {
-     "w": "mP4tnNkwAtRLpSZG5CqcH3CVPJHgVw7XH3j6YRyayQP",
-     "pct": 0.44,
-     "g": null
-    },
-    {
-     "w": "6ZhCM1FJeM9P4rTmmcXrgewvnkPwifY2h3P2Dq6wFExb",
-     "pct": 0.44,
-     "g": null
-    },
-    {
-     "w": "CK61FYzp1YUj9nfFePrjrwVHXUn6b7Tc9AQRDV6tjDyi",
-     "pct": 0.42,
      "g": null
     }
    ]
