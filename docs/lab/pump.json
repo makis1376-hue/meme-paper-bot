@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7123507.216115211,
- "positions": [
-  {
-   "id": 4147,
-   "kind": "call",
-   "mint": "Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump",
-   "name": "MITNC",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 0.0001086504736,
-   "entry": 0.000112996492544,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T04:16:15Z",
-   "entry_ts": 1798258575,
-   "pool": "5r52qiSX5Bo3ZSCa8otoCQMARH6uho8jnihbJJmcb1iF",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "GoneDviiDx7cnXg3e72LMJh6a2k3NZPpr3i7eMJoJUTu": 275.63,
-    "2yDEStr5muT5f11k8PUZTgbpMt77LQ8CVf4DEzSNA4ia": 262.11,
-    "8zkgFGVZrDLieViwqiXFCydSX6WL5hsxmUu55yBdsNsZ": 257.49,
-    "378eQ9psZWUDDth2VJgr6dfzJ3nCdW7NM4NsX5PUemrw": 236.93,
-    "5Evb9RZjVL8gRHshFbAgLnXcpv8PWiZG7CoXzzKkcXcz": 235.47
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 4.4,
-   "low_pct": -21.2,
-   "value": -2.2068,
-   "missing": 0,
-   "last_pct": -15.57
-  }
- ],
+ "balance": 7123505.592162809,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -29637,6 +29607,29 @@
    "pnl_pct": -15.92,
    "reason": "χρόνος",
    "hold_min": 360.6
+  },
+  {
+   "id": 4147,
+   "kind": "call",
+   "mint": "Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump",
+   "name": "MITNC",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-12-26T04:16:15Z",
+   "entry_market": 0.0001086504736,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 4.4,
+   "low_pct": -21.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T05:02:21Z",
+   "exit_market": 9.859e-05,
+   "pnl": -1.624,
+   "pnl_pct": -16.24,
+   "reason": "dump: οι insiders πούλησαν 56%",
+   "hold_min": 46.1
   }
  ],
  "seen": {},
@@ -29646,7 +29639,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37683,
+  "scans": 37685,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -29654,14 +29647,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T06:08:54Z",
-   4897748.3841
-  ],
-  [
-   "2026-12-22T06:11:01Z",
-   4897748.4975
-  ],
   [
    "2026-12-22T06:11:06Z",
    4897748.4975
@@ -49653,13 +49638,17 @@
   [
    "2026-12-26T05:00:21Z",
    7123505.0093
+  ],
+  [
+   "2026-12-26T05:01:34Z",
+   7123505.4571
+  ],
+  [
+   "2026-12-26T05:02:21Z",
+   7123505.5922
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T13:33:44Z",
-   "msg": "ΑΓΟΡΑ STABLEHOUSE [SpyDefiLive] — call @ 2.95282e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-24T13:47:54Z",
    "msg": "ΑΓΟΡΑ PEARL [SpyDefiLive] — call @ 0.00037705 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
@@ -50855,9 +50844,13 @@
   {
    "t": "2026-12-26T04:56:21Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα FMM [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-26T05:02:21Z",
+   "msg": "ΚΛΕΙΣΙΜΟ MITNC — dump: οι insiders πούλησαν 56% — -1.62$ (κορυφή +4%)"
   }
  ],
- "last_run": "2026-12-26T05:00:21Z",
+ "last_run": "2026-12-26T05:02:21Z",
  "next_id": 4150,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -50887,10 +50880,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 9.9,
-   "low_pct": -27.0,
-   "value": -3.2594,
+   "low_pct": -31.1,
+   "value": -3.6326,
    "missing": 0,
-   "last_pct": -26.98
+   "last_pct": -31.02
   },
   {
    "id": 4149,
@@ -50918,9 +50911,9 @@
    "cluster_pct": null,
    "peak_pct": 0.0,
    "low_pct": -25.0,
-   "value": -2.2038,
+   "value": -3.0293,
    "missing": 0,
-   "last_pct": -15.54
+   "last_pct": -24.48
   }
  ],
  "events": [],
@@ -50938,7 +50931,6 @@
   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798170262,
   "wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump": 1798072447,
   "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798217834,
-  "Gpk72Kw4y9izRstFEFddeHAiDKQsYunxU7pnvusNpump": 1798002109,
   "4Ljd9CMLVdyrQxjmXKXhwpDobsXkR8EcK8SuE2FEpump": 1798002349,
   "DJFL85wayn7RrxMDc3tDNeNpxpApYj6gnXvZojGaP4kw": 1798002468,
   "EaQF4c6qWzUZQMPUA9bzhFzzsMkfWazLkqXvJ8mpump": 1798002829,
@@ -51328,10 +51320,10 @@
   "BY9LbL7H8bCF3GJku4VHMhGyd8KUvVf1D8oUaR9BjmX3": 1798259781,
   "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": 1798260981
  },
- "last_dump_check": 1798261221,
+ "last_dump_check": 1798261341,
  "shield": {
-  "taken": 1307,
-  "taken_pnl": 7123406.806,
+  "taken": 1308,
+  "taken_pnl": 7123405.182,
   "blocked": 2838,
   "blocked_pnl": 232222477.511,
   "cluster_n": 13,
