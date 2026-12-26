@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7191374.536515745,
+ "balance": 7191372.237418904,
  "positions": [
-  {
-   "id": 4208,
-   "kind": "call",
-   "mint": "8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC",
-   "name": "CTO",
-   "channel": "SpyDefiLive",
-   "entry_market": 9.413081723e-05,
-   "entry": 9.789604991920001e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T17:42:34Z",
-   "entry_ts": 1798306954,
-   "pool": "RcMGqbehv6xUJ5dwmHDKFKGzbxRpvCTQ8egRja26AFp",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "k7vL5ZFYYrYH7uS5Am6GeFRCoKrmzDNFjyD7xwfTdMJ": 987.03,
-    "4guP5ZUVemMNvJPQCkGmcaAYyYrjP1M9y42Td24ycNBR": 969.52,
-    "2uxNgUjCAqjTKZFxgg4xwvoZzYUQiv2GSD8oj7mjrqpD": 772.24,
-    "Nfv8KmnM3kHKJrHpfhrm3SvDr1HikHAa4HNX5oZzAoW": 493.85,
-    "BANGeR3NupnmTsLE6jfBAQ8bjaeUGhEEiBS4S7WQPUMP": 432.28
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 34.1,
-   "low_pct": -25.8,
-   "value": -2.8992,
-   "missing": 0,
-   "last_pct": -23.08
-  },
   {
    "id": 4210,
    "kind": "call",
@@ -58,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 5.2,
    "low_pct": -0.9,
-   "value": -0.3633,
+   "value": -0.3714,
    "missing": 0,
-   "last_pct": 4.4
+   "last_pct": 4.31
   },
   {
    "id": 4242,
@@ -30498,6 +30469,29 @@
    "pnl_pct": -58.84,
    "reason": "SL -40%",
    "hold_min": 4.8
+  },
+  {
+   "id": 4208,
+   "kind": "call",
+   "mint": "8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC",
+   "name": "CTO",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T17:42:34Z",
+   "entry_market": 9.413081723e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 34.1,
+   "low_pct": -25.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T23:44:17Z",
+   "exit_market": 7.853e-05,
+   "pnl": -2.2991,
+   "pnl_pct": -22.99,
+   "reason": "χρόνος",
+   "hold_min": 361.7
   }
  ],
  "seen": {},
@@ -30507,7 +30501,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 38664,
+  "scans": 38666,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -30515,14 +30509,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-23T02:52:15Z",
-   4897729.1837
-  ],
-  [
-   "2026-12-23T02:52:26Z",
-   4897729.1837
-  ],
   [
    "2026-12-23T02:54:39Z",
    4897729.5185
@@ -50514,13 +50500,17 @@
   [
    "2026-12-26T23:42:03Z",
    7191370.3392
+  ],
+  [
+   "2026-12-26T23:42:12Z",
+   7191370.3392
+  ],
+  [
+   "2026-12-26T23:44:17Z",
+   7191370.9312
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T09:15:07Z",
-   "msg": "ΚΛΕΙΣΙΜΟ RACCT — dump: οι insiders πούλησαν 58% — -1.01$ (κορυφή +2%)"
-  },
   {
    "t": "2026-12-25T09:19:11Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα IQRAM [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -51716,9 +51706,13 @@
   {
    "t": "2026-12-26T23:35:03Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Cryptokoin [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-26T23:44:17Z",
+   "msg": "ΚΛΕΙΣΙΜΟ CTO — χρόνος — -2.30$ (κορυφή +34%)"
   }
  ],
- "last_run": "2026-12-26T23:42:03Z",
+ "last_run": "2026-12-26T23:44:17Z",
  "next_id": 4251,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -51779,9 +51773,9 @@
    "cluster_pct": null,
    "peak_pct": 6.9,
    "low_pct": -27.0,
-   "value": -3.2402,
+   "value": -3.143,
    "missing": 0,
-   "last_pct": -26.77
+   "last_pct": -25.72
   },
   {
    "id": 4249,
@@ -51840,9 +51834,9 @@
    "cluster_pct": null,
    "peak_pct": 60.0,
    "low_pct": 0.0,
-   "value": 4.7686,
+   "value": 3.3358,
    "missing": 0,
-   "last_pct": 59.99
+   "last_pct": 44.47
   }
  ],
  "events": [],
@@ -52227,10 +52221,10 @@
   "RSTVzrTXNbrTxWmd5iJzn3FjfNVFAyxbui2rKmuKnLy": 1798325185,
   "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": 1798328103
  },
- "last_dump_check": 1798328523,
+ "last_dump_check": 1798328657,
  "shield": {
-  "taken": 1341,
-  "taken_pnl": 7191274.1264,
+  "taken": 1342,
+  "taken_pnl": 7191271.8273,
   "blocked": 2900,
   "blocked_pnl": 232235256.5647,
   "cluster_n": 13,
