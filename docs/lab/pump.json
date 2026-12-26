@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -25.9,
-   "value": -3.1596,
+   "value": -3.1289,
    "missing": 0,
-   "last_pct": -25.9
+   "last_pct": -25.56
   },
   {
    "id": 4183,
@@ -58,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 21.9,
    "low_pct": -22.7,
-   "value": -2.3188,
+   "value": -1.1571,
    "missing": 0,
-   "last_pct": -16.79
+   "last_pct": -4.2
   }
  ],
  "closed": [
@@ -30016,7 +30016,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 38291,
+  "scans": 38293,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -30024,14 +30024,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T19:42:47Z",
-   4897751.3818
-  ],
-  [
-   "2026-12-22T19:44:46Z",
-   4897751.2404
-  ],
   [
    "2026-12-22T19:46:00Z",
    4897750.7982
@@ -50023,6 +50015,14 @@
   [
    "2026-12-26T15:49:48Z",
    7191409.4584
+  ],
+  [
+   "2026-12-26T15:51:56Z",
+   7191410.6508
+  ],
+  [
+   "2026-12-26T15:52:00Z",
+   7191410.6508
   ]
  ],
  "log": [
@@ -51227,7 +51227,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BTC3 [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-26T15:49:48Z",
+ "last_run": "2026-12-26T15:52:00Z",
  "next_id": 4189,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -51259,36 +51259,6 @@
    "value": -0.8376,
    "missing": 0,
    "last_pct": -0.74
-  },
-  {
-   "id": 4188,
-   "kind": "call",
-   "mint": "ARFfA63coNk1GpeENETFdWsYwfRpxeVPSr2dbFoEpump",
-   "name": "BTC3",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001852345844,
-   "entry": 0.000192643967776,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T15:49:44Z",
-   "entry_ts": 1798300184,
-   "pool": "7KRVDzDjBfsqucsKqx764GF6Xduv9rzfDJB4wd8P12mv",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 203.13,
-    "9XZjxhF8VwgprGBVCpjNdUHxeiKzNtTkQ3SQNNBi1hAW": 185.24,
-    "4AxaYNqgQAi1ErgYhzhiut935rJnZ3R6dRenH9HvJfTL": 170.14,
-    "2AbbrkxdzweL1SzFD21ymvxQSDgMGTrfd6gQaRsNVzkQ": 167.41,
-    "7qFTxqavmrtoQCapfA15Cp9qwD1TKhWfdb7izhacKQy6": 165.54
-   },
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": -22.7,
-   "value": -2.3008,
-   "missing": 0,
-   "last_pct": -16.59
   }
  ],
  "events": [],
@@ -51692,12 +51662,12 @@
   "HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump": 1798299524,
   "ARFfA63coNk1GpeENETFdWsYwfRpxeVPSr2dbFoEpump": 1798300184
  },
- "last_dump_check": 1798300184,
+ "last_dump_check": 1798300316,
  "shield": {
   "taken": 1322,
   "taken_pnl": 7191314.5267,
-  "blocked": 2861,
-  "blocked_pnl": 232222354.9088,
+  "blocked": 2862,
+  "blocked_pnl": 232222344.9652,
   "cluster_n": 13,
   "cluster_pnl": -47.5689
  },
@@ -121743,6 +121713,30 @@
    "pnl_pct": -48.46,
    "reason": "SL -40%",
    "hold_min": 13.4
+  },
+  {
+   "id": 4188,
+   "kind": "call",
+   "mint": "ARFfA63coNk1GpeENETFdWsYwfRpxeVPSr2dbFoEpump",
+   "name": "BTC3",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T15:49:44Z",
+   "entry_market": 0.0001852345844,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": -99.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T15:51:56Z",
+   "exit_market": 1.131e-06,
+   "pnl": -9.9436,
+   "pnl_pct": -99.44,
+   "reason": "SL -40%",
+   "hold_min": 2.2
   }
  ],
  "wallets": {
