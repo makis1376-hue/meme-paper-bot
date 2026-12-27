@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7191375.336444641,
+ "balance": 7191370.07973715,
  "positions": [
   {
    "id": 4242,
@@ -87,9 +87,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 5.2,
    "low_pct": -8.5,
-   "value": -1.2857,
+   "value": -1.3773,
    "missing": 0,
-   "last_pct": -5.59
+   "last_pct": -6.59
   },
   {
    "id": 4270,
@@ -116,38 +116,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 32.3,
    "low_pct": -4.4,
-   "value": 0.9465,
+   "value": 0.2555,
    "missing": 0,
-   "last_pct": 18.59
-  },
-  {
-   "id": 4271,
-   "kind": "call",
-   "mint": "81UMKhVgjN5osgBTVJQSWhZrVZ3rwdsMPZZbgnihpump",
-   "name": "PEPE++",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.000136049606,
-   "entry": 0.00014149159024000001,
-   "notional": 10.0,
-   "entry_time": "2026-12-27T04:00:56Z",
-   "entry_ts": 1798344056,
-   "pool": "5Wuztg1xeX5JedfmBFNmHxtPeifmDf2NboptZLd2kzFv",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2gRR2RKwfusYmwVAux7EkixYpH6M3jvwpCEfzdfPxsLP": 2373.77,
-    "8cf4E25j7Y2Bdmt9HF8eNc2JgCyKN2hvPZtbpD4E6McR": 2372.81,
-    "9a6VvU1V9V16FKquG5RPUwt3U27eJSM2RmcrCp6ungA4": 173.49,
-    "5mFngCUB4Cub2cuN2V4F7fP9yqajEGATTGYmLtgevNv": 172.83,
-    "5sw7eTfEJdAVaSirVb7T5LSd4aQyoE8MJJ7aHnZ71oF5": 168.45
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 32.1,
-   "low_pct": -16.1,
-   "value": -2.2517,
-   "missing": 0,
-   "last_pct": -16.06
+   "last_pct": 11.1
   }
  ],
  "closed": [
@@ -30734,6 +30705,29 @@
    "pnl_pct": -69.2,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 4271,
+   "kind": "call",
+   "mint": "81UMKhVgjN5osgBTVJQSWhZrVZ3rwdsMPZZbgnihpump",
+   "name": "PEPE++",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-27T04:00:56Z",
+   "entry_market": 0.000136049606,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 32.1,
+   "low_pct": -48.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-27T04:15:16Z",
+   "exit_market": 6.991e-05,
+   "pnl": -5.2567,
+   "pnl_pct": -52.57,
+   "reason": "SL -40%",
+   "hold_min": 14.3
   }
  ],
  "seen": {},
@@ -30743,7 +30737,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 38894,
+  "scans": 38896,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -30751,14 +30745,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-23T06:57:31Z",
-   4897725.9324
-  ],
-  [
-   "2026-12-23T06:58:50Z",
-   4897725.9324
-  ],
   [
    "2026-12-23T06:59:50Z",
    4897725.9324
@@ -50750,13 +50736,17 @@
   [
    "2026-12-27T04:12:51Z",
    7191372.0885
+  ],
+  [
+   "2026-12-27T04:12:57Z",
+   7191372.0885
+  ],
+  [
+   "2026-12-27T04:15:16Z",
+   7191368.3009
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T14:48:57Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ZEC-MAS [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-25T14:52:29Z",
    "msg": "ΚΛΕΙΣΙΜΟ JELLYT — κλείδωμα κέρδους (κορυφή +58%) — -0.07$ (κορυφή +58%)"
@@ -51952,9 +51942,13 @@
   {
    "t": "2026-12-27T04:08:07Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Hedwig [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-27T04:15:16Z",
+   "msg": "ΚΛΕΙΣΙΜΟ PEPE++ — SL -40% — -5.26$ (κορυφή +32%)"
   }
  ],
- "last_run": "2026-12-27T04:12:51Z",
+ "last_run": "2026-12-27T04:15:16Z",
  "next_id": 4275,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -52007,11 +52001,11 @@
    ],
    "insiders": {},
    "cluster_pct": null,
-   "peak_pct": 6.9,
+   "peak_pct": 37.5,
    "low_pct": -17.4,
-   "value": -1.0936,
+   "value": 2.6906,
    "missing": 0,
-   "last_pct": -3.51
+   "last_pct": 37.48
   },
   {
    "id": 4274,
@@ -52039,9 +52033,9 @@
    "cluster_pct": null,
    "peak_pct": 0.0,
    "low_pct": -12.8,
-   "value": -1.2967,
+   "value": -1.8438,
    "missing": 0,
-   "last_pct": -5.71
+   "last_pct": -11.64
   }
  ],
  "events": [],
@@ -52423,10 +52417,10 @@
   "Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump": 1798344240,
   "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798344487
  },
- "last_dump_check": 1798344771,
+ "last_dump_check": 1798344916,
  "shield": {
-  "taken": 1350,
-  "taken_pnl": 7191274.9263,
+  "taken": 1351,
+  "taken_pnl": 7191269.6696,
   "blocked": 2915,
   "blocked_pnl": 232235242.7501,
   "cluster_n": 13,
