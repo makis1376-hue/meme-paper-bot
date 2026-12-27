@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239822449.8024345,
+ "balance": 239822441.88492453,
  "positions": [
   {
    "id": 2494,
@@ -19,9 +19,9 @@
    "entry_liq": 54953,
    "peak_pct": 24.3,
    "low_pct": -10.7,
-   "value": -1.6357,
+   "value": -1.5392,
    "missing": 0,
-   "last_pct": -9.39
+   "last_pct": -8.34
   },
   {
    "id": 2495,
@@ -57,9 +57,9 @@
    "entry_liq": 126060,
    "peak_pct": 12.5,
    "low_pct": -12.4,
-   "value": -1.1785,
+   "value": -1.1535,
    "missing": 0,
-   "last_pct": -4.43
+   "last_pct": -4.16
   },
   {
    "id": 2498,
@@ -95,9 +95,9 @@
    "entry_liq": 36974,
    "peak_pct": 0.0,
    "low_pct": -21.2,
-   "value": -1.8713,
+   "value": -1.8903,
    "missing": 0,
-   "last_pct": -11.94
+   "last_pct": -12.14
   },
   {
    "id": 2507,
@@ -133,9 +133,9 @@
    "entry_liq": 17161,
    "peak_pct": 17.3,
    "low_pct": -28.1,
-   "value": -2.7801,
+   "value": -2.6678,
    "missing": 0,
-   "last_pct": -21.78
+   "last_pct": -20.57
   },
   {
    "id": 2510,
@@ -151,29 +151,10 @@
    "delay_min": 0.9,
    "entry_liq": 7452,
    "peak_pct": 7.1,
-   "low_pct": -6.1,
-   "value": -1.3342,
+   "low_pct": -6.5,
+   "value": -1.3725,
    "missing": 0,
-   "last_pct": -6.12
-  },
-  {
-   "id": 2517,
-   "mint": "3vb79g8pBveJfApWrRaSPvSziYkq7U2HLs7U9LHUpump",
-   "name": "SCOOP",
-   "channel": "SpyDefiLive",
-   "msg": 53578,
-   "entry_market": 3.109e-05,
-   "entry": 3.2333600000000005e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-27T21:40:01Z",
-   "entry_ts": 1798407601,
-   "delay_min": 1.0,
-   "entry_liq": 10821,
-   "peak_pct": 8.6,
-   "low_pct": -27.4,
-   "value": -3.3018,
-   "missing": 0,
-   "last_pct": -27.44
+   "last_pct": -6.54
   }
  ],
  "closed": [
@@ -45320,6 +45301,24 @@
    "peak_pct": 84.6,
    "low_pct": -1.5,
    "reason": "κλείδωμα κέρδους (κορυφή +85%)"
+  },
+  {
+   "id": 2517,
+   "name": "SCOOP",
+   "mint": "3vb79g8pBveJfApWrRaSPvSziYkq7U2HLs7U9LHUpump",
+   "channel": "SpyDefiLive",
+   "msg": 53578,
+   "entry_time": "2026-12-27T21:40:01Z",
+   "exit_time": "2026-12-27T21:55:36Z",
+   "delay_min": 1.0,
+   "entry_market": 3.109e-05,
+   "exit_market": 7.014e-06,
+   "hold_min": 15.6,
+   "pnl": -7.9175,
+   "pnl_pct": -79.18,
+   "peak_pct": 8.6,
+   "low_pct": -77.4,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -45329,19 +45328,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 39798,
+  "scans": 39800,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-23T23:04:24Z",
-   239823034.7841
-  ],
-  [
-   "2026-12-23T23:05:49Z",
-   239823035.7646
-  ],
   [
    "2026-12-23T23:06:24Z",
    239823035.4772
@@ -65333,13 +65324,17 @@
   [
    "2026-12-27T21:53:41Z",
    239822434.1304
+  ],
+  [
+   "2026-12-27T21:54:07Z",
+   239822434.1304
+  ],
+  [
+   "2026-12-27T21:55:36Z",
+   239822429.6912
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T21:13:58Z",
-   "msg": "ΑΓΟΡΑ Daughter — call από GemsmineEth (πριν 1′) @ 4.144e-05, ρευστ. 12,813$"
-  },
   {
    "t": "2026-12-25T21:16:15Z",
    "msg": "ΚΛΕΙΣΙΜΟ Daughter [GemsmineEth] — SL -40% — -5.10$ (κορυφή +10%)"
@@ -66535,9 +66530,13 @@
   {
    "t": "2026-12-27T21:40:01Z",
    "msg": "ΑΓΟΡΑ SCOOP — call από SpyDefiLive (πριν 1′) @ 3.109e-05, ρευστ. 10,821$"
+  },
+  {
+   "t": "2026-12-27T21:55:36Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SCOOP [SpyDefiLive] — SL -40% — -7.92$ (κορυφή +9%)"
   }
  ],
- "last_run": "2026-12-27T21:53:41Z",
+ "last_run": "2026-12-27T21:55:36Z",
  "next_id": 2518,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -66578,8 +66577,8 @@
    "last_id": 53580,
    "posts": 8270,
    "calls": 6931,
-   "pnl": 239682781.3735,
-   "trades": 1973,
+   "pnl": 239682773.456,
+   "trades": 1974,
    "wins": 478,
    "dupes": 1937
   },
