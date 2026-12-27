@@ -2,28 +2,8 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -1350.0711857522938,
- "positions": [
-  {
-   "id": 911,
-   "mint": "GxEG1tsNAdvwJhoudhd4Fzeyf19HpnQ5nkcgHQshpump",
-   "name": "Whale",
-   "kol": "Jack Duval",
-   "kols": 1,
-   "entry_market": 4.061e-05,
-   "entry": 4.2234400000000003e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-27T05:03:17Z",
-   "entry_ts": 1798347797,
-   "peak_pct": 8.3,
-   "low_pct": -9.1,
-   "value": -1.6103,
-   "bad_ticks": 0,
-   "last_px": 3.691e-05,
-   "missing": 0,
-   "last_pct": -9.11
-  }
- ],
+ "balance": -1354.6363743189597,
+ "positions": [],
  "closed": [
   {
    "id": 2,
@@ -15500,6 +15480,23 @@
    "low_pct": -60.7,
    "reason": "SL −40%",
    "hold_min": 1.5
+  },
+  {
+   "id": 911,
+   "name": "Whale",
+   "mint": "GxEG1tsNAdvwJhoudhd4Fzeyf19HpnQ5nkcgHQshpump",
+   "kol": "Jack Duval",
+   "kols": 1,
+   "entry_time": "2026-12-27T05:03:17Z",
+   "exit_time": "2026-12-27T05:06:37Z",
+   "entry_market": 4.061e-05,
+   "exit_market": 2.391e-05,
+   "pnl": -4.5652,
+   "pnl_pct": -45.65,
+   "peak_pct": 8.3,
+   "low_pct": -41.1,
+   "reason": "SL −40%",
+   "hold_min": 3.3
   }
  ],
  "seen": {},
@@ -15509,21 +15506,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28378,
+  "scans": 28380,
   "pools_checked": 0,
   "rejects": {},
   "kol_buys": 18614,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-23T07:43:31Z",
-   -1165.4297
-  ],
-  [
-   "2026-12-23T07:44:31Z",
-   -1165.4297
-  ],
   [
    "2026-12-23T07:45:39Z",
    -1165.4172
@@ -35515,13 +35504,17 @@
   [
    "2026-12-27T05:05:31Z",
    -1351.6815
+  ],
+  [
+   "2026-12-27T05:06:37Z",
+   -1354.6364
+  ],
+  [
+   "2026-12-27T05:07:37Z",
+   -1354.6364
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-22T21:13:28Z",
-   "msg": "ΑΓΟΡΑ zANT — αγόρασε ο MAMBA @ 0.0001174, ρευστ. 32,815$"
-  },
   {
    "t": "2026-12-22T21:21:28Z",
    "msg": "ΑΓΟΡΑ AI — αγόρασε ο MAMBA @ 5.872e-06, ρευστ. 6,333$"
@@ -36717,33 +36710,37 @@
   {
    "t": "2026-12-27T05:03:17Z",
    "msg": "ΑΓΟΡΑ Whale — αγόρασε ο Jack Duval @ 4.061e-05, ρευστ. 12,288$"
+  },
+  {
+   "t": "2026-12-27T05:06:37Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Whale [Jack Duval] — SL −40% — -4.57$"
   }
  ],
- "last_run": "2026-12-27T05:05:31Z",
+ "last_run": "2026-12-27T05:07:37Z",
  "next_id": 912,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1798347931,
+ "last_poll": 1798348057,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "27WUUXGKfYtBJ232D5ibhKFpwLdeZnP41FQracbSd4wt95zLaQuf8Dh4kK2N3oBWwv8QwqaiHGn7at13Zd95gunh",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "2KdBWUu977zjPVU5GP61cBdCS3rdZw9dHMsjAePJJPNTaQTMSHB4SnEAoJ2FCpVLDQt2Vf2NUpKp8c5ubyAuLv8n",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "T1FWwETDCBPH5z99TqrsaorpqSTtoctS4AhwBF8NQGHooD4c6q2NwwpjQn4JHq9NKosfcca8SEEjLAAfnxbNeHp",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "3T5QbzQyCiFjGUpYvGaGpAMs2si1Lo9M1pJS3rEH6rjxeY547XpSpoy72tXYQXmwuy53WRk5AKgGs4TD8y7Fjsdk",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "3XctN2qjgNtQaYXyMDn9wXXwiBPFumsNc4Rkzcn6pKNVkN2LwwicGyQZkLKFStzQpj62qUxqS6pyvJKQ5Tsh5qQj",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "2ZW97sXzRme4SNXJorZn8kthECXWmgWzdqSXZdUBNQ1HZzeyCw37SMYUkbd94ZTdiaJ2fkEeW4CaRqnB3UYrJS3s",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "3jwDRLwKcythAcwHFaR79F8PXQXWZ7zJbjK17EkdNmwTcpMCcEW11THHfzeqgQVYmBzo9rQuDAZ8fvPJ5vXoWNfD",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "612tzcVYGgJcDMWT67Pm77eUTBiGfL26Fhb7M5aCihpCoU6eHfZdgZrzHaoPfe1AniMHecRJbwkdU3EjxLRS626e",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "5w8dCsBGh3xz2x4hCACLEu8xKze42NE6dzxeK7FWbeR9K57JLM36r3AHTsLJYoyy972suJUKBcFd6n3CwNYMPUXT",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "4mWsYYfm3W4uuyZxPTXcc4EqVvBqKNy6kbdyXmqJY3DBbohJuxdjETNgNLejXVrDsiSXcfRcpRGsHEH8Xs9MoDBW",
-  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "5fJ1pJcdh8PHKVWngRnirpqs5qybfxC6Xt2wxPMHs7S4WinhVP6oaevfU4xP7uiVhhC45iXHLncwthMVGJ2ngLTs",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4YmSWNL3UPBjmoicWbZwDNa98PzLFf1yoxcBJeTZsfbEx8SnK6PauZu7GYJJgXrhp4t1q2iz3XW95JTrdaX4C399",
-  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "5v63CbEsuSgvbML73h64UpDpSydLGyAYzmdQN498TB8jv5hbRijyUN3Auvda8omDonvqtu1od3KtZfYjG5JTg1Pw",
+  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "4sR3iz4JcTfAnAgAJHZKeYboP8Wn3Bo11Xbn2aJhjPnQHD3stsmBvrKk2nKT5ZfE35B48BpwsjnVrPHdoXoEdYcC",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4ormN4Miohh9n8tsqN181YnLGSx65GXyZr4TArd99jtjXmDTCZ5ccRN5K67BJS5PRbnLghbYMLoHgyEzj6FddAJ5",
+  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "5zPkLE1BsKEBLKm7Gqm6i8fG4mXTnxoYceutSQaM5BocYHK8kDUNfSyQKPkpjmAwzsfXXYSJa99zjFqabpE37fR",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "48Ybv3T7QW9iNf7m7dutfosrRtk2bP6G47wkJcPQ3Wvy6ox4z6HGKrrpfKR5oArH2xH5MmN3pU5NQCqXbPiZVnPt",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "43rE45hbrGkH5ENM9ghph3vbKiwjp45ZgMpM9cGxcBGRmmmpraTTPt62vzW5wEK9b82EBqDsReuh6ywPxLbBoSUH",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "512Gd9KyRkh6q9ExXYinQ3vzXSGRvxAoXuJf6PWRrdzUQ6n7ET5DYJ9fBdFhbVn7itxb8VaGdJDChm9fo9sNZFeP",
-  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "4Gz5CRvrzJBu866beCQzGtLL3KiCBWqPnWcha8Cnjrg4DcK4D3X6L4CRX4Zo6VycCpqv2YsVujjKSGmUU3oc2kDo",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "jnXVeVWR7tSxCaJdhpryczYpd6y5UFN4RDPPTKLkHfcVDBmD3R8JkBTJZ7hqZGk51cSvJCmXq4BBD29XUWyi5Mn",
+  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "2PWx7YVomWr2ZLSccjaLaP79frt9sPQuoRTky7NzG2QkCjrKoRRHh2rusxLYKnn2WYHVcJdxPaoa8pnSGd6dvEcV",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "4rhWmb9pKcdAxh6wTi8ZY3oacM1pSNFrWSSebYoeaMYFKHwnA6cRs2E9av9qdkq6sNdPrPfu4P1pU9YUUgYokSFg",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "5pV4J9xK1s17EbGUhmhCMLhiQQf9v3HstWQKgGVcfDSVS3mPD7T1nqRWbKauytLb4eKjFsdfDu3hyunqL1bD6onJ",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "3kbxwFoFqjiTbF6SYw8d5UuLCttMifqwRT1Y62widFwRUsfdZCNyimkhUu6PasZhYHQYL9zTiQDVJUqdGi84GrGN",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "5ePem98ZqseyMAGRujWHL7SzK9vtcjeusRhTuLqhXB8HLc6B5pkfTXC8jYf5XoMz4M55R8WFDua8vRQnCuWpDv1e",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "4fiSBdPJ9Szqpo7DzqWek9UU2payyfK5LBqALsb1BmFZUseYJer1WQE3TCNBZuUhWdEQowjHJUEYQGbWqn2sMyEJ",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "3kLLceFaSg2aZH2GiqUvNAr3U13qv66Lf4JhcXfiVaeArQi1b7hzkPayZoppQGCM1rGATAp8GS3MeJj9oWokb1A5"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "4nwodvHSSsFSGETwqYNkwNj36o6VBa5vKFpYoCAr2YeNWxizmpFCQFUFWgQwNmVdSB1C8S7kVnV3VphqYctUwmtC",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "53dJiD5Ko18n3XkPCRA8ujG4h6pHUFX8N5MLr4oZRVgHKjpwfHiENACNtrqcnPMYv45UoPvokDn5gagsq4nbeSfg"
  },
  "bought": {
   "HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ": 1798158188,
@@ -39287,9 +39284,9 @@
    "pnl": -44.17
   },
   "Jack Duval": {
-   "trades": 23,
+   "trades": 24,
    "wins": 5,
-   "pnl": -56.5824
+   "pnl": -61.1476
   },
   "Shawty": {
    "trades": 23,
