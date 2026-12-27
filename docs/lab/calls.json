@@ -2,27 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239822480.48956558,
+ "balance": 239822481.14491075,
  "positions": [
-  {
-   "id": 2463,
-   "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
-   "name": "LAMPORT",
-   "channel": "SpyDefiLive",
-   "msg": 53409,
-   "entry_market": 0.0003823,
-   "entry": 0.00039759200000000005,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T22:19:20Z",
-   "entry_ts": 1798323560,
-   "delay_min": 2.2,
-   "entry_liq": 48345,
-   "peak_pct": 18.7,
-   "low_pct": -9.5,
-   "value": 0.7036,
-   "missing": 0,
-   "last_pct": 15.96
-  },
   {
    "id": 2476,
    "mint": "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump",
@@ -38,9 +19,9 @@
    "entry_liq": 114512,
    "peak_pct": 14.2,
    "low_pct": -9.9,
-   "value": 0.08,
+   "value": 0.1723,
    "missing": 0,
-   "last_pct": 9.2
+   "last_pct": 10.2
   },
   {
    "id": 2483,
@@ -76,9 +57,9 @@
    "entry_liq": 31069,
    "peak_pct": 19.4,
    "low_pct": -26.4,
-   "value": 0.6245,
+   "value": 0.7122,
    "missing": 0,
-   "last_pct": 15.1
+   "last_pct": 16.05
   },
   {
    "id": 2488,
@@ -95,9 +76,9 @@
    "entry_liq": 12825,
    "peak_pct": 45.9,
    "low_pct": -0.4,
-   "value": 1.9247,
+   "value": 2.0519,
    "missing": 0,
-   "last_pct": 29.18
+   "last_pct": 30.56
   },
   {
    "id": 2491,
@@ -132,10 +113,10 @@
    "delay_min": 1.1,
    "entry_liq": 7730,
    "peak_pct": 3.4,
-   "low_pct": -8.5,
-   "value": -1.5571,
+   "low_pct": -8.9,
+   "value": -1.5927,
    "missing": 0,
-   "last_pct": -8.54
+   "last_pct": -8.92
   }
  ],
  "closed": [
@@ -44868,6 +44849,24 @@
    "peak_pct": 250.8,
    "low_pct": -22.7,
    "reason": "TP +100%"
+  },
+  {
+   "id": 2463,
+   "name": "LAMPORT",
+   "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
+   "channel": "SpyDefiLive",
+   "msg": 53409,
+   "entry_time": "2026-12-26T22:19:20Z",
+   "exit_time": "2026-12-27T10:20:29Z",
+   "delay_min": 2.2,
+   "entry_market": 0.0003823,
+   "exit_market": 0.0004413,
+   "hold_min": 721.2,
+   "pnl": 0.6553,
+   "pnl_pct": 6.55,
+   "peak_pct": 18.7,
+   "low_pct": -9.5,
+   "reason": "12 ώρες"
   }
  ],
  "seen": {},
@@ -44877,19 +44876,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 39227,
+  "scans": 39229,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-23T12:35:38Z",
-   239823259.1024
-  ],
-  [
-   "2026-12-23T12:37:34Z",
-   239823256.5298
-  ],
   [
    "2026-12-23T12:38:08Z",
    239823256.7085
@@ -64881,13 +64872,17 @@
   [
    "2026-12-27T10:18:38Z",
    239822483.0992
+  ],
+  [
+   "2026-12-27T10:20:29Z",
+   239822483.3225
+  ],
+  [
+   "2026-12-27T10:20:33Z",
+   239822483.3225
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T15:03:41Z",
-   "msg": "ΑΓΟΡΑ INSTAR — call από SpyDefiLive (πριν 2′) @ 0.000513, ρευστ. 61,233$"
-  },
   {
    "t": "2026-12-25T15:11:07Z",
    "msg": "ΚΛΕΙΣΙΜΟ JELLYPAY [SpyDefiLive] — SL -40% — -6.77$ (κορυφή +44%)"
@@ -66083,9 +66078,13 @@
   {
    "t": "2026-12-27T10:07:28Z",
    "msg": "ΚΛΕΙΣΙΜΟ $1 [SpyDefiLive] — TP +100% — +22.38$ (κορυφή +251%)"
+  },
+  {
+   "t": "2026-12-27T10:20:29Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LAMPORT [SpyDefiLive] — 12 ώρες — +0.66$ (κορυφή +19%)"
   }
  ],
- "last_run": "2026-12-27T10:18:38Z",
+ "last_run": "2026-12-27T10:20:33Z",
  "next_id": 2493,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -66126,9 +66125,9 @@
    "last_id": 53476,
    "posts": 8166,
    "calls": 6840,
-   "pnl": 239682798.6286,
-   "trades": 1954,
-   "wins": 471,
+   "pnl": 239682799.2839,
+   "trades": 1955,
+   "wins": 472,
    "dupes": 1905
   },
   "Doraemon_Call": {
