@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 18.5,
    "low_pct": -30.0,
-   "value": -3.3512,
+   "value": -3.4057,
    "missing": 0,
-   "last_pct": -27.97
+   "last_pct": -28.56
   }
  ],
  "closed": [
@@ -31234,7 +31234,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 39888,
+  "scans": 39890,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -31242,14 +31242,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-24T00:48:37Z",
-   4897653.2323
-  ],
-  [
-   "2026-12-24T00:49:09Z",
-   4897652.983
-  ],
   [
    "2026-12-24T00:50:22Z",
    4897653.1413
@@ -51241,6 +51233,14 @@
   [
    "2026-12-27T23:30:20Z",
    7191322.6621
+  ],
+  [
+   "2026-12-27T23:31:19Z",
+   7191322.6076
+  ],
+  [
+   "2026-12-27T23:32:20Z",
+   7191322.6076
   ]
  ],
  "log": [
@@ -52445,7 +52445,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα POTTER [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-27T23:30:20Z",
+ "last_run": "2026-12-27T23:32:20Z",
  "next_id": 4353,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -52475,39 +52475,9 @@
    "cluster_pct": 25.62,
    "peak_pct": 18.3,
    "low_pct": -5.1,
-   "value": -0.5773,
+   "value": -0.6337,
    "missing": 0,
-   "last_pct": 2.08
-  },
-  {
-   "id": 4351,
-   "kind": "call",
-   "mint": "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump",
-   "name": "MISO",
-   "channel": "SpyDefiLive",
-   "entry_market": 6.048438237e-05,
-   "entry": 6.29037576648e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-27T23:08:18Z",
-   "entry_ts": 1798412898,
-   "pool": "J8cdFUM7GQ7fSCd9b1UTXLPgZCZQnWty6AWR3pNFR1CN",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2MQBAZfMyihiFyPcz8CNoACYCHeMG172g7Ebt57hCMxY": 288.97,
-    "55wWqNteuQSR6ffVXDmCeDuihtMiD8N9RksPxLtNmeQ9": 110.23,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 104.8,
-    "H2oWCfMWahYdgxo4RJVNVno1zfxZRAfv914XmuGotUnW": 59.21,
-    "Gu5zpBeGT532j6xDKwZ3WyF4jj6Vgemi6deDkZrgoFVg": 58.97
-   },
-   "cluster_pct": null,
-   "peak_pct": 58.3,
-   "low_pct": -14.0,
-   "value": 2.0596,
-   "missing": 0,
-   "last_pct": 30.65
+   "last_pct": 1.47
   }
  ],
  "events": [],
@@ -52856,12 +52826,12 @@
   "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump": 1798412898,
   "6nnTZHRHZ1AnYnooza6Y6ZADqspisqhq2wXMWrQMpump": 1798414100
  },
- "last_dump_check": 1798414220,
+ "last_dump_check": 1798414340,
  "shield": {
   "taken": 1377,
   "taken_pnl": 7191225.6031,
-  "blocked": 2971,
-  "blocked_pnl": 232235014.6386,
+  "blocked": 2972,
+  "blocked_pnl": 232235012.9683,
   "cluster_n": 14,
   "cluster_pnl": -49.8388
  },
@@ -125608,6 +125578,30 @@
    "pnl_pct": -74.22,
    "reason": "SL -40%",
    "hold_min": 1.0
+  },
+  {
+   "id": 4351,
+   "kind": "call",
+   "mint": "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump",
+   "name": "MISO",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-27T23:08:18Z",
+   "entry_market": 6.048438237e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 58.3,
+   "low_pct": -14.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-27T23:32:20Z",
+   "exit_market": 5.458e-05,
+   "pnl": -1.6703,
+   "pnl_pct": -16.7,
+   "reason": "κλείδωμα κέρδους (κορυφή +58%)",
+   "hold_min": 24.0
   }
  ],
  "wallets": {
