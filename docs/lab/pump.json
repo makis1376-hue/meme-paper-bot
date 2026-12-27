@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7191369.264767367,
+ "balance": 7191359.726305829,
  "positions": [
   {
    "id": 4301,
@@ -34,28 +34,6 @@
    "last_pct": 11.45
   },
   {
-   "id": 4302,
-   "kind": "call",
-   "mint": "ATJwBrkntu6d8yV9GfD8MEz4pyLKXpeLwctsnWuEpump",
-   "name": "Snape",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.685734133e-06,
-   "entry": 3.83316349832e-06,
-   "notional": 10.0,
-   "entry_time": "2026-12-27T13:16:20Z",
-   "entry_ts": 1798377380,
-   "pool": "G1f1piBGrmVmsnbJHRDyKzU7geUexrtBaPRtZZLPPMvn",
-   "flags": [
-    "ρηχό pool"
-   ],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 28
-  },
-  {
    "id": 4303,
    "kind": "call",
    "mint": "2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R",
@@ -80,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 10.9,
    "low_pct": 0.0,
-   "value": -0.2792,
+   "value": -0.3558,
    "missing": 0,
-   "last_pct": 5.31
+   "last_pct": 4.48
   }
  ],
  "closed": [
@@ -30983,6 +30961,29 @@
    "pnl_pct": -5.97,
    "reason": "χρόνος",
    "hold_min": 361.3
+  },
+  {
+   "id": 4302,
+   "kind": "call",
+   "mint": "ATJwBrkntu6d8yV9GfD8MEz4pyLKXpeLwctsnWuEpump",
+   "name": "Snape",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-27T13:16:20Z",
+   "entry_market": 3.685734133e-06,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-27T13:48:44Z",
+   "exit_market": 1.8428670665000001e-07,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "reason": "χάθηκε η τιμή (rug;)",
+   "hold_min": 32.4
   }
  ],
  "seen": {},
@@ -30992,7 +30993,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 39401,
+  "scans": 39403,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -31000,14 +31001,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-23T15:38:49Z",
-   4897715.0259
-  ],
-  [
-   "2026-12-23T15:40:35Z",
-   4897714.793
-  ],
   [
    "2026-12-23T15:40:49Z",
    4897714.793
@@ -50999,13 +50992,17 @@
   [
    "2026-12-27T13:46:47Z",
    7191369.2736
+  ],
+  [
+   "2026-12-27T13:47:22Z",
+   7191369.2666
+  ],
+  [
+   "2026-12-27T13:48:44Z",
+   7191359.6585
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T18:52:39Z",
-   "msg": "ΑΓΟΡΑ HOLD [SpyDefiLive] — call @ 3.88063e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-25T18:59:24Z",
    "msg": "ΚΛΕΙΣΙΜΟ HOLD — SL -40% — -7.79$ (κορυφή +0%)"
@@ -52201,9 +52198,13 @@
   {
    "t": "2026-12-27T13:32:46Z",
    "msg": "ΚΛΕΙΣΙΜΟ OPENNEON — χρόνος — -0.60$ (κορυφή +26%)"
+  },
+  {
+   "t": "2026-12-27T13:48:44Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Snape — χάθηκε η τιμή (rug;) — -9.54$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-27T13:46:47Z",
+ "last_run": "2026-12-27T13:48:44Z",
  "next_id": 4307,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -52327,7 +52328,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 20
+   "missing": 22
   }
  ],
  "events": [],
@@ -52689,10 +52690,10 @@
   "5xJQ2q5Q77HUfbEFUwAtKpEMNjwxfPq8csuF6HYMVk7T": 1798378007,
   "Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump": 1798378127
  },
- "last_dump_check": 1798379124,
+ "last_dump_check": 1798379324,
  "shield": {
-  "taken": 1364,
-  "taken_pnl": 7191268.8547,
+  "taken": 1365,
+  "taken_pnl": 7191259.3162,
   "blocked": 2934,
   "blocked_pnl": 232235201.4472,
   "cluster_n": 13,
