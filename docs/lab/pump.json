@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7191193.718219268,
+ "balance": 7191188.304493733,
  "positions": [],
  "closed": [
   {
@@ -32392,6 +32392,29 @@
    "pnl_pct": -56.93,
    "reason": "SL -40%",
    "hold_min": 2.0
+  },
+  {
+   "id": 4551,
+   "kind": "call",
+   "mint": "2Byrn4N2RtEbS1sV9DuAJL1s3F495NsCsACde3A3pump",
+   "name": "2027InC",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-29T13:24:42Z",
+   "entry_market": 1.951307284e-06,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -0.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-29T13:24:42Z",
+   "exit_market": 9.695e-07,
+   "pnl": -5.4137,
+   "pnl_pct": -54.14,
+   "reason": "rug (έφυγε η ρευστότητα)",
+   "hold_min": 0.0
   }
  ],
  "seen": {},
@@ -32401,22 +32424,14 @@
   "entries": 0
  },
  "stats": {
-  "scans": 41780,
+  "scans": 41782,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
-  "bubbles_ok": 1255,
+  "bubbles_ok": 1256,
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-25T11:20:19Z",
-   6718831.316
-  ],
-  [
-   "2026-12-25T11:21:08Z",
-   6718831.4401
-  ],
   [
    "2026-12-25T11:22:10Z",
    6718831.7014
@@ -52408,17 +52423,17 @@
   [
    "2026-12-29T13:22:35Z",
    7191193.7182
+  ],
+  [
+   "2026-12-29T13:24:42Z",
+   7191188.3045
+  ],
+  [
+   "2026-12-29T13:24:49Z",
+   7191188.3045
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-27T16:09:25Z",
-   "msg": "ΑΓΟΡΑ 20267 [SpyDefiLive] — call @ 0.000236139 · καθαρό"
-  },
-  {
-   "t": "2026-12-27T16:09:25Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα malfina [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-27T16:31:27Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα OKXPAD [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -53610,10 +53625,18 @@
   {
    "t": "2026-12-29T13:20:51Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Kumchi [GemsmineEth] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-29T13:24:42Z",
+   "msg": "ΑΓΟΡΑ 2027InC [SpyDefiLive] — call @ 1.95131e-06 · σημάδια: ρηχό pool"
+  },
+  {
+   "t": "2026-12-29T13:24:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ 2027InC — rug (έφυγε η ρευστότητα) — -5.41$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-29T13:22:35Z",
- "next_id": 4551,
+ "last_run": "2026-12-29T13:24:49Z",
+ "next_id": 4552,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -53733,9 +53756,9 @@
    "cluster_pct": null,
    "peak_pct": 19.9,
    "low_pct": -6.7,
-   "value": 1.0714,
+   "value": -0.2213,
    "missing": 0,
-   "last_pct": 19.94
+   "last_pct": 5.94
   }
  ],
  "events": [
@@ -54113,12 +54136,13 @@
   "FLiZADJ7hLJ71TX2E8LNN5tikbHQ3EHcrecPNfySpump": 1798549124,
   "3vpFiVmhBYLTE2KfoARmWQqzZoMUZ4BvUqJ24dqFpump": 1798549483,
   "ETmQAgEd9TVi64sHkMBecoPMtRNUKsNdn1qm7bUdpump": 1798549724,
-  "8iSboT6LZKizLaF73Fzct94VwZQS2fUoSmVCB6rRpump": 1798550451
+  "8iSboT6LZKizLaF73Fzct94VwZQS2fUoSmVCB6rRpump": 1798550451,
+  "2Byrn4N2RtEbS1sV9DuAJL1s3F495NsCsACde3A3pump": 1798550682
  },
- "last_dump_check": 1798549604,
+ "last_dump_check": 1798550682,
  "shield": {
-  "taken": 1430,
-  "taken_pnl": 7191093.3078,
+  "taken": 1431,
+  "taken_pnl": 7191087.8941,
   "blocked": 3115,
   "blocked_pnl": 232266642.2302,
   "cluster_n": 15,
@@ -170885,6 +170909,30 @@
  "repeat_wallets": 709,
  "bubbles": [
   {
+   "name": "2027InC",
+   "mint": "2Byrn4N2RtEbS1sV9DuAJL1s3F495NsCsACde3A3pump",
+   "time": "2026-12-29T13:24:42Z",
+   "cluster_pct": 0.0,
+   "groups": [],
+   "holders": [
+    {
+     "w": "5Y8VSEnUsuSVL3RjWTXK3Q8BkySonL5Gx38miP7ypki4",
+     "pct": 5.86,
+     "g": null
+    },
+    {
+     "w": "3tQnq6e72Nf8daJbVWBdHpJA1DzRoHdm8mtjq2af62Ne",
+     "pct": 2.11,
+     "g": null
+    },
+    {
+     "w": "3ARedmhXiNBLF54Yzg7TM9Fys4Q11LLxvwehcdJqc3vv",
+     "pct": 0.0,
+     "g": null
+    }
+   ]
+  },
+  {
    "name": "Max",
    "mint": "3vpFiVmhBYLTE2KfoARmWQqzZoMUZ4BvUqJ24dqFpump",
    "time": "2026-12-29T13:04:43Z",
@@ -171822,90 +171870,6 @@
     {
      "w": "GZVSEAajExLJEvACHHQcujBw7nJq98GWUEZtood9LM9b",
      "pct": 1.03,
-     "g": null
-    }
-   ]
-  },
-  {
-   "name": "MOLLOP",
-   "mint": "6HYrjth4ppii1ifswUgrXh7o879PZXZa4RxqM84apump",
-   "time": "2026-12-29T03:31:12Z",
-   "cluster_pct": 0.0,
-   "groups": [],
-   "holders": [
-    {
-     "w": "CWdsxQ2phV97Wk38S6GsLgh1CiN6Ronq7TKHETis3bxt",
-     "pct": 3.48,
-     "g": null
-    },
-    {
-     "w": "DtjYbZntc2mEm1UrZHNcKguak6h6QM4S5xobnwFgg92Y",
-     "pct": 3.46,
-     "g": null
-    },
-    {
-     "w": "4xbeoxDPTUeiaAvt5afxNtLHPYqUW7Xb3X4sK8sMvCqQ",
-     "pct": 2.46,
-     "g": null
-    },
-    {
-     "w": "J6TDXvarvpBdPXTaTU8eJbtso1PUCYKGkVtMKUUY8iEa",
-     "pct": 2.3,
-     "g": null
-    },
-    {
-     "w": "9CQKjrYoMht2b19dm7gXpLAt1EuE8izqGbSCFDXxCAwc",
-     "pct": 2.09,
-     "g": null
-    },
-    {
-     "w": "HWaKJXeHTBRn9r1tQFcGSf1Z7o4iExYyrvyMTwYgseXF",
-     "pct": 1.94,
-     "g": null
-    },
-    {
-     "w": "7LwDVaBAaniWoigLEuCKhwMjewudBGQrQT5LmQcA5yWU",
-     "pct": 1.9,
-     "g": null
-    },
-    {
-     "w": "DYdcR9Xa3JHecrxD3WcURLd3d13oKfiMNDVuvHN5N3eB",
-     "pct": 1.8,
-     "g": null
-    },
-    {
-     "w": "Edu4S28ZotGKSCQMw51RmEW8R8RLjiBL6s1pZoTaomxC",
-     "pct": 1.51,
-     "g": null
-    },
-    {
-     "w": "HPtBybrXTRNAAGdVEw99NRogyyygRkHXXWGbz5gtvVAo",
-     "pct": 1.47,
-     "g": null
-    },
-    {
-     "w": "BfTPYJ9eZeNtgFrErGh92AEg4stUSzjqQxjjseoK9BH1",
-     "pct": 1.44,
-     "g": null
-    },
-    {
-     "w": "HFWN6X9iiCA3doqKgANRremwEDTctn4QKKG1Pqwyo3Gv",
-     "pct": 1.41,
-     "g": null
-    },
-    {
-     "w": "GooabfPAN3qF6RTiz72xfCxDLJ3xPfcu1MwTzg4gViC4",
-     "pct": 1.38,
-     "g": null
-    },
-    {
-     "w": "9oC3XYAs2oeU39NeNFke8m3JGixMq7g8PfANsmsbKR8W",
-     "pct": 1.33,
-     "g": null
-    },
-    {
-     "w": "BdpYHJy6tvvQF2yaSiyA1DYJSVdsiQnV8TNX7ruk5AJM",
-     "pct": 1.18,
      "g": null
     }
    ]
