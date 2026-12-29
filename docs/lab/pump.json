@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7191238.463982691,
+ "balance": 7191228.590283608,
  "positions": [
   {
    "id": 4459,
@@ -87,9 +87,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 14.6,
    "low_pct": -38.9,
-   "value": -3.6158,
+   "value": -3.7294,
    "missing": 0,
-   "last_pct": -30.84
+   "last_pct": -32.07
   },
   {
    "id": 4491,
@@ -116,38 +116,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.1,
    "low_pct": -5.0,
-   "value": -0.9514,
+   "value": -0.8394,
    "missing": 0,
-   "last_pct": -1.97
-  },
-  {
-   "id": 4493,
-   "kind": "call",
-   "mint": "Fys8m6TBGBtAAi4BEt57CNMNEeWxEiNNXJAtkH89pump",
-   "name": "WINU",
-   "channel": "SpyDefiLive",
-   "entry_market": 9.428033123e-05,
-   "entry": 9.80515444792e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-29T01:25:58Z",
-   "entry_ts": 1798507558,
-   "pool": "J55knZN453YieDtky3mKUJgKRXXSz9TSuEQXuU1AFa2C",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "7YzELoVhVqZXj2h3mAwRUdeqwkiKdowLyrG42zgrgwib": 87.04,
-    "8nosPu7jH8veFm4JDJtVHWYBz7dCvEUT5XUqcoT39kEZ": 80.62,
-    "BwUhTt9pMq8jkHpaM1di5o1nBLXWFf9CytVBNG7adAdU": 61.25,
-    "HX9UWVkGzCkWKBY75QTzWeNTYxa8CvDWYsUVuPunfV59": 17.98,
-    "3G5QoGs7N1LUC85BzC5WyrTczvUkEgJ4bjrjxCNNNjBx": 9.93
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 4.3,
-   "low_pct": -13.4,
-   "value": -1.2147,
-   "missing": 0,
-   "last_pct": -4.83
+   "last_pct": -0.76
   }
  ],
  "closed": [
@@ -32088,6 +32059,29 @@
    "pnl_pct": -23.78,
    "reason": "χρόνος",
    "hold_min": 361.2
+  },
+  {
+   "id": 4493,
+   "kind": "call",
+   "mint": "Fys8m6TBGBtAAi4BEt57CNMNEeWxEiNNXJAtkH89pump",
+   "name": "WINU",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-29T01:25:58Z",
+   "entry_market": 9.428033123e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 4.3,
+   "low_pct": -98.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-29T01:49:43Z",
+   "exit_market": 1.29e-06,
+   "pnl": -9.8737,
+   "pnl_pct": -98.74,
+   "reason": "SL -40%",
+   "hold_min": 23.8
   }
  ],
  "seen": {},
@@ -32097,7 +32091,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 41198,
+  "scans": 41200,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -32105,14 +32099,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-25T00:37:38Z",
-   6718800.686
-  ],
-  [
-   "2026-12-25T00:39:10Z",
-   6718799.7829
-  ],
   [
    "2026-12-25T00:39:38Z",
    6718799.7829
@@ -52104,13 +52090,17 @@
   [
    "2026-12-29T01:48:39Z",
    7191230.758
+  ],
+  [
+   "2026-12-29T01:49:43Z",
+   7191222.0974
+  ],
+  [
+   "2026-12-29T01:50:18Z",
+   7191222.0974
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-27T00:54:36Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα TORRES [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-27T00:54:36Z",
    "msg": "ΑΓΟΡΑ IF [SpyDefiLive] — call @ 3.36693e-05 · σημάδια: ολοκαίνουριο pool"
@@ -53306,9 +53296,13 @@
   {
    "t": "2026-12-29T01:25:58Z",
    "msg": "ΑΓΟΡΑ WINU [SpyDefiLive] — call @ 9.42803e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-29T01:49:43Z",
+   "msg": "ΚΛΕΙΣΙΜΟ WINU — SL -40% — -9.87$ (κορυφή +4%)"
   }
  ],
- "last_run": "2026-12-29T01:48:39Z",
+ "last_run": "2026-12-29T01:50:18Z",
  "next_id": 4494,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -53400,9 +53394,9 @@
    "cluster_pct": null,
    "peak_pct": 35.2,
    "low_pct": -25.8,
-   "value": -2.352,
+   "value": -2.3841,
    "missing": 0,
-   "last_pct": -17.15
+   "last_pct": -17.49
   },
   {
    "id": 4483,
@@ -53462,9 +53456,9 @@
    "cluster_pct": null,
    "peak_pct": 82.9,
    "low_pct": -38.2,
-   "value": 4.7461,
+   "value": 5.1343,
    "missing": 0,
-   "last_pct": 59.75
+   "last_pct": 63.95
   }
  ],
  "events": [],
@@ -53828,8 +53822,8 @@
  },
  "last_dump_check": 1798508919,
  "shield": {
-  "taken": 1410,
-  "taken_pnl": 7191138.0536,
+  "taken": 1411,
+  "taken_pnl": 7191128.1799,
   "blocked": 3072,
   "blocked_pnl": 232266593.1787,
   "cluster_n": 15,
