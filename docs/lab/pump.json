@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7191193.788394785,
+ "balance": 7191196.13492364,
  "positions": [
   {
    "id": 4512,
@@ -42,9 +42,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 9.3,
    "low_pct": -1.2,
-   "value": -0.5192,
+   "value": -0.3184,
    "missing": 0,
-   "last_pct": 2.71
+   "last_pct": 4.88
   },
   {
    "id": 4532,
@@ -69,36 +69,9 @@
    "cluster_pct": 5.53,
    "peak_pct": 7.8,
    "low_pct": -0.6,
-   "value": -0.8266,
+   "value": -0.7021,
    "missing": 0,
-   "last_pct": -0.62
-  },
-  {
-   "id": 4540,
-   "kind": "call",
-   "mint": "4PaMZVQvikQqwiUggdsCiWn6hWeHGAK61dRKkSA7pump",
-   "name": "Anthropig",
-   "channel": "SpyDefiLive",
-   "entry_market": 8.724968628e-05,
-   "entry": 9.073967373119999e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-29T10:33:18Z",
-   "entry_ts": 1798540398,
-   "pool": "DbNwB2kQHZinhdkiU2XuRanNPDo2PMU1DDXX9h6zayc5",
-   "flags": [],
-   "insiders": {
-    "27uFpsf1gxQZmteHArKXzf9nrRVVwyfGUasSmfCArjd6": 430.23,
-    "JAKUPEVcWCxFdJ1G3zPyfWutYPiMb97FDq387vLHfbhg": 316.61,
-    "87GSom3HRrZrx6rqohVBpytjdCF44Eo6UrVHZfoEX31r": 297.54,
-    "5nz2J4Swu8XnJ25qWDCiSG4DhCGLyNE15mn4x2fexLPo": 253.3,
-    "sssssVx7D5Rdpxc5sG9dScUpRpa7jvZfGVkGiQZWwFk": 252.46
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 13.5,
-   "low_pct": -8.9,
-   "value": 0.475,
-   "missing": 0,
-   "last_pct": 13.48
+   "last_pct": 0.73
   }
  ],
  "closed": [
@@ -32336,6 +32309,27 @@
    "pnl_pct": 0.19,
    "reason": "χρόνος",
    "hold_min": 360.4
+  },
+  {
+   "id": 4540,
+   "kind": "call",
+   "mint": "4PaMZVQvikQqwiUggdsCiWn6hWeHGAK61dRKkSA7pump",
+   "name": "Anthropig",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-29T10:33:18Z",
+   "entry_market": 8.724968628e-05,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 33.8,
+   "low_pct": -8.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-29T10:43:05Z",
+   "exit_market": 0.0001167,
+   "pnl": 2.3465,
+   "pnl_pct": 23.47,
+   "reason": "dump: οι insiders πούλησαν 55%",
+   "hold_min": 9.8
   }
  ],
  "seen": {},
@@ -32345,7 +32339,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 41628,
+  "scans": 41630,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -32353,14 +32347,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-25T08:33:29Z",
-   6718821.0172
-  ],
-  [
-   "2026-12-25T08:33:34Z",
-   6718821.0172
-  ],
   [
    "2026-12-25T08:35:44Z",
    6718820.9299
@@ -52352,13 +52338,17 @@
   [
    "2026-12-29T10:41:02Z",
    7191192.5404
+  ],
+  [
+   "2026-12-29T10:41:25Z",
+   7191192.5404
+  ],
+  [
+   "2026-12-29T10:43:05Z",
+   7191194.7372
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-27T13:24:28Z",
-   "msg": "ΑΓΟΡΑ IRA [SpyDefiLive] — call @ 4.1325e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-27T13:26:47Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MARKETCPP [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -53554,9 +53544,13 @@
   {
    "t": "2026-12-29T10:34:53Z",
    "msg": "ΚΛΕΙΣΙΜΟ 2027 — χρόνος — +0.02$ (κορυφή +25%)"
+  },
+  {
+   "t": "2026-12-29T10:43:05Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Anthropig — dump: οι insiders πούλησαν 55% — +2.35$ (κορυφή +34%)"
   }
  ],
- "last_run": "2026-12-29T10:41:02Z",
+ "last_run": "2026-12-29T10:43:05Z",
  "next_id": 4541,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -53616,10 +53610,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 4.7,
-   "low_pct": -9.5,
-   "value": -1.642,
+   "low_pct": -12.2,
+   "value": -1.8981,
    "missing": 0,
-   "last_pct": -9.46
+   "last_pct": -12.23
   },
   {
    "id": 4539,
@@ -54023,10 +54017,10 @@
   "B6HPizALK4hdZcdVta6oZPTJH67Kgk6UCVrvhxe1pump": 1798540008,
   "4PaMZVQvikQqwiUggdsCiWn6hWeHGAK61dRKkSA7pump": 1798540398
  },
- "last_dump_check": 1798540862,
+ "last_dump_check": 1798540985,
  "shield": {
-  "taken": 1423,
-  "taken_pnl": 7191093.378,
+  "taken": 1424,
+  "taken_pnl": 7191095.7245,
   "blocked": 3109,
   "blocked_pnl": 232266675.3509,
   "cluster_n": 15,
