@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16086506.520578152,
+ "balance": 16086502.053701976,
  "positions": [
   {
    "id": 4750,
@@ -23,9 +23,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 49.8,
    "low_pct": 0.0,
-   "value": 2.0212,
+   "value": 2.0756,
    "missing": 0,
-   "last_pct": 30.23
+   "last_pct": 30.82
   },
   {
    "id": 4759,
@@ -57,35 +57,6 @@
    "last_pct": 1.27
   },
   {
-   "id": 4760,
-   "kind": "call",
-   "mint": "VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK",
-   "name": "VOXOL",
-   "channel": "SpyDefiLive",
-   "entry_market": 5.346819685e-05,
-   "entry": 5.5606924724000006e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T21:40:26Z",
-   "entry_ts": 1798666826,
-   "pool": "EXZLZbaC8J2etxtTungWKzX6jnZoSoufUWoDPjLKL8mb",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "4g8TZ2v9JwB7Rm6MRjpVXvE3pw98itxkYwdghwJmFT3S": 1278.51,
-    "rBSYEmrZettneLYFu4iEdu8mwA6wr2pHv1kcjuVXUcx": 870.35,
-    "96SWZDSHZNzFuotB1TCGJzjinEbr5p6MBxVMKWmnaas3": 650.19,
-    "bZAPMMzawMqtCKo8Azd2foF577riD3w7BH2gp6eThMn": 528.69,
-    "Hy7nXeDEqxMZH9vxtmMVMKGhiz1JsXSjb5dAsde6Enep": 257.15
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 4.9,
-   "low_pct": -39.4,
-   "value": -4.1924,
-   "missing": 0,
-   "last_pct": -37.08
-  },
-  {
    "id": 4766,
    "kind": "call",
    "mint": "1y6w5mM9xEpdgyWmHW66XMHwraPrmhni9cSHiLgPZHZ",
@@ -108,9 +79,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 32.6,
    "low_pct": -26.0,
-   "value": 1.0469,
+   "value": 0.9739,
    "missing": 0,
-   "last_pct": 19.67
+   "last_pct": 18.88
   }
  ],
  "closed": [
@@ -33857,6 +33828,29 @@
    "pnl_pct": -9.68,
    "reason": "κλείδωμα κέρδους (κορυφή +92%)",
    "hold_min": 182.4
+  },
+  {
+   "id": 4760,
+   "kind": "call",
+   "mint": "VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK",
+   "name": "VOXOL",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T21:40:26Z",
+   "entry_market": 5.346819685e-05,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 4.9,
+   "low_pct": -40.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T23:22:55Z",
+   "exit_market": 3.205e-05,
+   "pnl": -4.4669,
+   "pnl_pct": -44.67,
+   "reason": "SL -40%",
+   "hold_min": 102.5
   }
  ],
  "seen": {},
@@ -33866,7 +33860,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 43386,
+  "scans": 43388,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -33874,14 +33868,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T17:55:20Z",
-   7191398.5574
-  ],
-  [
-   "2026-12-26T17:57:09Z",
-   7191398.4648
-  ],
   [
    "2026-12-26T17:58:48Z",
    7191397.9735
@@ -53873,13 +53859,17 @@
   [
    "2026-12-30T23:21:24Z",
    16086504.7445
+  ],
+  [
+   "2026-12-30T23:22:55Z",
+   16086504.4514
+  ],
+  [
+   "2026-12-30T23:22:58Z",
+   16086504.4514
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-29T11:31:09Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CBQC [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-29T12:01:43Z",
    "msg": "ΑΓΟΡΑ PENGUINS [SpyDefiLive] — call @ 4.10462e-05 · σημάδια: ολοκαίνουριο pool"
@@ -55075,9 +55065,13 @@
   {
    "t": "2026-12-30T23:18:45Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CRYPTOK [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-30T23:22:55Z",
+   "msg": "ΚΛΕΙΣΙΜΟ VOXOL — SL -40% — -4.47$ (κορυφή +5%)"
   }
  ],
- "last_run": "2026-12-30T23:21:24Z",
+ "last_run": "2026-12-30T23:22:58Z",
  "next_id": 4776,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -55106,41 +55100,11 @@
     "GFt53EdeN8NHp3E5oaFSBwM45xRsM7oKGxZKu7Cnyoxx": 56.86
    },
    "cluster_pct": null,
-   "peak_pct": 11.3,
+   "peak_pct": 12.9,
    "low_pct": -12.6,
-   "value": -0.8293,
+   "value": 0.3942,
    "missing": 0,
-   "last_pct": -0.65
-  },
-  {
-   "id": 4774,
-   "kind": "call",
-   "mint": "4q7YxjYiAcvF51PHZEyrLnYXEKhZoQnvoRPpLs6ypump",
-   "name": "BENTO",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 2.757476708e-05,
-   "entry": 2.86777577632e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T23:09:54Z",
-   "entry_ts": 1798672194,
-   "pool": "A7nUT9sZSpUFkP6r7gKARiwCKsiDMyMKaPXKav37dg1p",
-   "flags": [
-    "ρηχό pool",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "9Wxpz6j19NZNsfZFhwrnhpsSkUmQiJQTzAGiLqjU2X7p": 496.65,
-    "2TzT8Pabjbtc9JejYGRVtpigzH9ydVNWwcqk4NYHVUEY": 393.4,
-    "kdKr3pXbMCJZYd2Arj1h9cMURH6HcbzPJnqpULoskRm": 294.92,
-    "CXoUJHtBGnuNR6zJ3zm8nTnNzCwXxFViXh29d1kTJQmK": 175.91,
-    "EpnMMCP8J3yeoC2EdhAZN4VR1FDZsfBUgoT3qeNH32cr": 150.66
-   },
-   "cluster_pct": null,
-   "peak_pct": 31.2,
-   "low_pct": -27.4,
-   "value": -3.2982,
-   "missing": 0,
-   "last_pct": -27.4
+   "last_pct": 12.6
   },
   {
    "id": 4775,
@@ -55169,9 +55133,9 @@
    "cluster_pct": null,
    "peak_pct": 28.6,
    "low_pct": -3.8,
-   "value": 1.8708,
+   "value": -0.3155,
    "missing": 0,
-   "last_pct": 28.6
+   "last_pct": 4.92
   }
  ],
  "events": [
@@ -55611,10 +55575,10 @@
  },
  "last_dump_check": 1798672884,
  "shield": {
-  "taken": 1490,
-  "taken_pnl": 16086406.11,
-  "blocked": 3277,
-  "blocked_pnl": 232266200.0115,
+  "taken": 1491,
+  "taken_pnl": 16086401.6431,
+  "blocked": 3278,
+  "blocked_pnl": 232266194.9926,
   "cluster_n": 17,
   "cluster_pnl": -56.3189
  },
@@ -135892,6 +135856,30 @@
    "pnl_pct": -50.88,
    "reason": "SL -40%",
    "hold_min": 33.9
+  },
+  {
+   "id": 4774,
+   "kind": "call",
+   "mint": "4q7YxjYiAcvF51PHZEyrLnYXEKhZoQnvoRPpLs6ypump",
+   "name": "BENTO",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-12-30T23:09:54Z",
+   "entry_market": 2.757476708e-05,
+   "flags": [
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 31.2,
+   "low_pct": -46.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T23:22:55Z",
+   "exit_market": 1.488e-05,
+   "pnl": -5.0189,
+   "pnl_pct": -50.19,
+   "reason": "SL -40%",
+   "hold_min": 13.0
   }
  ],
  "wallets": {
