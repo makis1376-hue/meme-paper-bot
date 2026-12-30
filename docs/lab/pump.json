@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 15902092.380180486,
+ "balance": 15902092.03408788,
  "positions": [
   {
    "id": 4602,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 39.4,
    "low_pct": -2.1,
-   "value": 0.756,
+   "value": 0.7531,
    "missing": 0,
-   "last_pct": 16.52
+   "last_pct": 16.49
   },
   {
    "id": 4610,
@@ -79,9 +79,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 40.6,
    "low_pct": -6.2,
-   "value": 1.1824,
+   "value": 0.5615,
    "missing": 0,
-   "last_pct": 21.14
+   "last_pct": 14.42
   },
   {
    "id": 4627,
@@ -106,9 +106,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 5.3,
    "low_pct": -24.6,
-   "value": -1.5314,
+   "value": -1.5419,
    "missing": 0,
-   "last_pct": -8.26
+   "last_pct": -8.37
   },
   {
    "id": 4639,
@@ -135,32 +135,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 28.3,
    "low_pct": -4.7,
-   "value": 0.2719,
+   "value": 0.0537,
    "missing": 0,
-   "last_pct": 11.28
-  },
-  {
-   "id": 4646,
-   "kind": "call",
-   "mint": "8z55XXNPSr6XDAuEyDgaVYgqvMmeVAgpTexAXLGzpump",
-   "name": "BALL",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0002352176314,
-   "entry": 0.000244626336656,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T01:31:07Z",
-   "entry_ts": 1798594267,
-   "pool": "2UPJt5MpwRfLQRACLk1yCPwfJZYpzQr3s1F3vE4DtXsC",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 60.0,
-   "low_pct": 0.0,
-   "value": 4.3043,
-   "missing": 0,
-   "last_pct": 54.96
+   "last_pct": 8.91
   }
  ],
  "closed": [
@@ -33049,6 +33026,29 @@
    "pnl_pct": -0.96,
    "reason": "χρόνος",
    "hold_min": 361.4
+  },
+  {
+   "id": 4646,
+   "kind": "call",
+   "mint": "8z55XXNPSr6XDAuEyDgaVYgqvMmeVAgpTexAXLGzpump",
+   "name": "BALL",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T01:31:07Z",
+   "entry_market": 0.0002352176314,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 60.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T01:39:43Z",
+   "exit_market": 0.000246,
+   "pnl": -0.3461,
+   "pnl_pct": -3.46,
+   "reason": "κλείδωμα κέρδους (κορυφή +60%)",
+   "hold_min": 8.6
   }
  ],
  "seen": {},
@@ -33058,7 +33058,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42330,
+  "scans": 42332,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -33066,14 +33066,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-25T22:33:15Z",
-   6718842.1377
-  ],
-  [
-   "2026-12-25T22:35:29Z",
-   6718841.2102
-  ],
   [
    "2026-12-25T22:35:34Z",
    6718841.2102
@@ -53065,13 +53057,17 @@
   [
    "2026-12-30T01:38:17Z",
    15902097.1417
+  ],
+  [
+   "2026-12-30T01:39:43Z",
+   15902092.175
+  ],
+  [
+   "2026-12-30T01:40:32Z",
+   15902091.6388
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-28T15:47:48Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Feesleft [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-28T15:47:48Z",
    "msg": "ΚΛΕΙΣΙΜΟ COLONY — SL -40% — -4.55$ (κορυφή +3%)"
@@ -54267,9 +54263,13 @@
   {
    "t": "2026-12-30T01:38:12Z",
    "msg": "ΚΛΕΙΣΙΜΟ 486 — χρόνος — -0.10$ (κορυφή +16%)"
+  },
+  {
+   "t": "2026-12-30T01:39:43Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BALL — κλείδωμα κέρδους (κορυφή +60%) — -0.35$ (κορυφή +60%)"
   }
  ],
- "last_run": "2026-12-30T01:38:17Z",
+ "last_run": "2026-12-30T01:40:32Z",
  "next_id": 4647,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54752,10 +54752,10 @@
   "C29tJH12Szo6bCCeRvbXecsk9wNofcAsQW1As6Rspump": 1798594267,
   "8z55XXNPSr6XDAuEyDgaVYgqvMmeVAgpTexAXLGzpump": 1798594267
  },
- "last_dump_check": 1798594692,
+ "last_dump_check": 1798594832,
  "shield": {
-  "taken": 1452,
-  "taken_pnl": 15901991.9698,
+  "taken": 1453,
+  "taken_pnl": 15901991.6237,
   "blocked": 3184,
   "blocked_pnl": 232266463.8735,
   "cluster_n": 15,
