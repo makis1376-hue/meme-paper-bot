@@ -33307,7 +33307,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42767,
+  "scans": 42769,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -33315,14 +33315,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T06:34:02Z",
-   7123499.3233
-  ],
-  [
-   "2026-12-26T06:34:57Z",
-   7123499.3233
-  ],
   [
    "2026-12-26T06:36:03Z",
    7123499.3233
@@ -53314,6 +53306,14 @@
   [
    "2026-12-30T09:13:29Z",
    16086500.1517
+  ],
+  [
+   "2026-12-30T09:15:24Z",
+   16086500.1517
+  ],
+  [
+   "2026-12-30T09:15:30Z",
+   16086500.1517
   ]
  ],
  "log": [
@@ -54518,7 +54518,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Riftbreaker [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-30T09:13:29Z",
+ "last_run": "2026-12-30T09:15:30Z",
  "next_id": 4692,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54549,9 +54549,9 @@
    "cluster_pct": null,
    "peak_pct": 42.2,
    "low_pct": -1.7,
-   "value": 1.3135,
+   "value": 1.2157,
    "missing": 0,
-   "last_pct": 22.56
+   "last_pct": 21.5
   },
   {
    "id": 4684,
@@ -54579,39 +54579,9 @@
    "cluster_pct": null,
    "peak_pct": 44.3,
    "low_pct": 0.0,
-   "value": 0.9418,
+   "value": 1.0733,
    "missing": 0,
-   "last_pct": 18.54
-  },
-  {
-   "id": 4690,
-   "kind": "call",
-   "mint": "9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
-   "name": "WORTHLESS",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.405116895e-05,
-   "entry": 3.5413215708000007e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T08:59:43Z",
-   "entry_ts": 1798621183,
-   "pool": "EqeuseHwZr1htL3qX1kxk6ZY9De7UMZ7u5CANQMxWkGd",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 225.65,
-    "794KgMaCJ4ozxHJAq9TuGB4uz7xbcYt1BRrkUL7MyNiW": 179.28,
-    "3s2poPbPYEXBZ3WeshFmC86XruH9WfUY5UTF7P7MyRxe": 137.09,
-    "ABKm5V1WmsewrLMd5vxbwfgVRd2XpAvUQkcUTtM8HZfF": 118.89,
-    "H1JsVNSpz9horMtu9yiYmq9fvVeaCrwQ7EHXCWuNMhr1": 118.48
-   },
-   "cluster_pct": null,
-   "peak_pct": 83.8,
-   "low_pct": 0.0,
-   "value": 6.9645,
-   "missing": 0,
-   "last_pct": 83.78
+   "last_pct": 19.96
   },
   {
    "id": 4691,
@@ -54642,7 +54612,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 3
+   "missing": 5
   }
  ],
  "events": [
@@ -55056,8 +55026,8 @@
  "shield": {
   "taken": 1470,
   "taken_pnl": 16086399.7412,
-  "blocked": 3216,
-  "blocked_pnl": 232266358.7193,
+  "blocked": 3217,
+  "blocked_pnl": 232266356.3476,
   "cluster_n": 15,
   "cluster_pnl": -51.3428
  },
@@ -133841,6 +133811,30 @@
    "pnl_pct": -47.26,
    "reason": "SL -40%",
    "hold_min": 17.5
+  },
+  {
+   "id": 4690,
+   "kind": "call",
+   "mint": "9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
+   "name": "WORTHLESS",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T08:59:43Z",
+   "entry_market": 3.405116895e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 83.8,
+   "low_pct": -17.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T09:15:24Z",
+   "exit_market": 2.814e-05,
+   "pnl": -2.3717,
+   "pnl_pct": -23.72,
+   "reason": "κλείδωμα κέρδους (κορυφή +84%)",
+   "hold_min": 15.7
   }
  ],
  "wallets": {
