@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 239822449.72292703,
+ "balance": 239822443.0077376,
  "positions": [
   {
    "id": 2662,
@@ -19,9 +19,9 @@
    "entry_liq": 20943,
    "peak_pct": 10.7,
    "low_pct": -35.0,
-   "value": -3.5767,
+   "value": -3.5421,
    "missing": 0,
-   "last_pct": -30.41
+   "last_pct": -30.04
   },
   {
    "id": 2670,
@@ -57,9 +57,9 @@
    "entry_liq": 102020,
    "peak_pct": 37.9,
    "low_pct": -3.3,
-   "value": 1.4632,
+   "value": 1.4938,
    "missing": 0,
-   "last_pct": 24.18
+   "last_pct": 24.52
   },
   {
    "id": 2685,
@@ -95,9 +95,9 @@
    "entry_liq": 47901,
    "peak_pct": 26.8,
    "low_pct": -15.5,
-   "value": -1.8763,
+   "value": -1.6499,
    "missing": 0,
-   "last_pct": -11.99
+   "last_pct": -9.54
   },
   {
    "id": 2692,
@@ -114,9 +114,9 @@
    "entry_liq": 26008,
    "peak_pct": 24.6,
    "low_pct": -33.3,
-   "value": 0.0279,
+   "value": -0.2843,
    "missing": 0,
-   "last_pct": 8.64
+   "last_pct": 5.25
   },
   {
    "id": 2702,
@@ -152,26 +152,9 @@
    "entry_liq": 17238,
    "peak_pct": 88.2,
    "low_pct": -22.6,
-   "value": 7.3679,
+   "value": 3.598,
    "missing": 0,
-   "last_pct": 88.15
-  },
-  {
-   "id": 2708,
-   "mint": "8bt7cHxCqjNuxPLM2surrEtxZZF9WSsVeiHJh56dpump",
-   "name": "SPEEDRUN",
-   "channel": "SpyDefiLive",
-   "msg": 54211,
-   "entry_market": 9.813e-05,
-   "entry": 0.0001020552,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T05:26:09Z",
-   "entry_ts": 1798608369,
-   "delay_min": 1.6,
-   "entry_liq": 19424,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0
+   "last_pct": 47.31
   }
  ],
  "closed": [
@@ -48756,6 +48739,24 @@
    "peak_pct": 142.0,
    "low_pct": -5.0,
    "reason": "TP +100%"
+  },
+  {
+   "id": 2708,
+   "name": "SPEEDRUN",
+   "mint": "8bt7cHxCqjNuxPLM2surrEtxZZF9WSsVeiHJh56dpump",
+   "channel": "SpyDefiLive",
+   "msg": 54211,
+   "entry_time": "2026-12-30T05:26:09Z",
+   "exit_time": "2026-12-30T05:28:04Z",
+   "delay_min": 1.6,
+   "entry_market": 9.813e-05,
+   "exit_market": 3.492e-05,
+   "hold_min": 1.9,
+   "pnl": -6.7152,
+   "pnl_pct": -67.15,
+   "peak_pct": 0.0,
+   "low_pct": -64.4,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -48765,19 +48766,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42547,
+  "scans": 42549,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-26T02:33:30Z",
-   239822846.5451
-  ],
-  [
-   "2026-12-26T02:35:11Z",
-   239822845.935
-  ],
   [
    "2026-12-26T02:35:39Z",
    239822845.935
@@ -68769,13 +68762,17 @@
   [
    "2026-12-30T05:26:09Z",
    239822450.8134
+  ],
+  [
+   "2026-12-30T05:26:32Z",
+   239822448.308
+  ],
+  [
+   "2026-12-30T05:28:04Z",
+   239822440.3077
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-28T10:45:46Z",
-   "msg": "ΚΛΕΙΣΙΜΟ EVK [SpyDefiLive] — SL -40% — -6.72$ (κορυφή +46%)"
-  },
   {
    "t": "2026-12-28T11:12:00Z",
    "msg": "ΑΓΟΡΑ BUFFET — call από SpyDefiLive (πριν 1′) @ 2.099e-05, ρευστ. 8,368$"
@@ -69971,9 +69968,13 @@
   {
    "t": "2026-12-30T05:26:09Z",
    "msg": "ΑΓΟΡΑ SPEEDRUN — call από SpyDefiLive (πριν 2′) @ 9.813e-05, ρευστ. 19,424$"
+  },
+  {
+   "t": "2026-12-30T05:28:04Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SPEEDRUN [SpyDefiLive] — SL -40% — -6.72$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-30T05:26:09Z",
+ "last_run": "2026-12-30T05:28:04Z",
  "next_id": 2709,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -70014,8 +70015,8 @@
    "last_id": 54211,
    "posts": 8901,
    "calls": 7479,
-   "pnl": 239682753.4978,
-   "trades": 2129,
+   "pnl": 239682746.7826,
+   "trades": 2130,
    "wins": 526,
    "dupes": 2125
   },
