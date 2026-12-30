@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16086540.766693858,
+ "balance": 16086540.290326212,
  "positions": [
   {
    "id": 4701,
@@ -51,10 +51,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 7.9,
-   "low_pct": -2.3,
-   "value": -0.9832,
+   "low_pct": -3.4,
+   "value": -1.0871,
    "missing": 0,
-   "last_pct": -2.32
+   "last_pct": -3.44
   },
   {
    "id": 4705,
@@ -79,9 +79,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 31.4,
    "low_pct": -22.0,
-   "value": -2.587,
+   "value": -2.6842,
    "missing": 0,
-   "last_pct": -19.69
+   "last_pct": -20.75
   },
   {
    "id": 4712,
@@ -108,36 +108,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 37.6,
    "low_pct": -9.4,
-   "value": 1.7911,
+   "value": 1.7752,
    "missing": 0,
-   "last_pct": 27.74
-  },
-  {
-   "id": 4715,
-   "kind": "call",
-   "mint": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
-   "name": "BLOOD",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0003188828552,
-   "entry": 0.000331638169408,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T13:59:14Z",
-   "entry_ts": 1798639154,
-   "pool": "7xH9W2u7EJdvoDxmheTrCL46TMByQAVMNXrAEUy77Bbi",
-   "flags": [],
-   "insiders": {
-    "C8XfXrChczdqWcEpByKiHj15gSyFpscSGAGN1a6EQdA1": 1519.27,
-    "AuPPMJwmSb1qdbfgyTojSD6stJmTscD5bn2e98DbScNu": 558.17,
-    "9Wxpz6j19NZNsfZFhwrnhpsSkUmQiJQTzAGiLqjU2X7p": 463.62,
-    "4BQ6ATUt26GFdiYQfht23iwfKyYD9D7XbL5ATqNGk3xK": 327.4,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 268.23
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 41.5,
-   "low_pct": -0.0,
-   "value": 0.2705,
-   "missing": 0,
-   "last_pct": 11.26
+   "last_pct": 27.56
   }
  ],
  "closed": [
@@ -33549,6 +33522,27 @@
    "pnl_pct": 19.69,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 31.4
+  },
+  {
+   "id": 4715,
+   "kind": "call",
+   "mint": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
+   "name": "BLOOD",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T13:59:14Z",
+   "entry_market": 0.0003188828552,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 41.5,
+   "low_pct": -0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T16:08:15Z",
+   "exit_market": 0.000329,
+   "pnl": -0.4764,
+   "pnl_pct": -4.76,
+   "reason": "dump: οι insiders πούλησαν 57%",
+   "hold_min": 129.0
   }
  ],
  "seen": {},
@@ -33558,7 +33552,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 43130,
+  "scans": 43131,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -33566,10 +33560,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T12:52:22Z",
-   7191419.6041
-  ],
   [
    "2026-12-26T12:52:27Z",
    7191419.6041
@@ -53565,13 +53555,13 @@
   [
    "2026-12-30T16:05:40Z",
    16086540.8045
+  ],
+  [
+   "2026-12-30T16:08:15Z",
+   16086539.8406
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-29T01:25:58Z",
-   "msg": "ΑΓΟΡΑ WINU [SpyDefiLive] — call @ 9.42803e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-29T01:49:43Z",
    "msg": "ΚΛΕΙΣΙΜΟ WINU — SL -40% — -9.87$ (κορυφή +4%)"
@@ -54767,9 +54757,13 @@
   {
    "t": "2026-12-30T15:57:59Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Noelle [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-30T16:08:15Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BLOOD — dump: οι insiders πούλησαν 57% — -0.48$ (κορυφή +42%)"
   }
  ],
- "last_run": "2026-12-30T16:05:40Z",
+ "last_run": "2026-12-30T16:08:15Z",
  "next_id": 4722,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54801,9 +54795,9 @@
    "cluster_pct": null,
    "peak_pct": 84.1,
    "low_pct": -21.9,
-   "value": 2.7182,
+   "value": 2.9495,
    "missing": 0,
-   "last_pct": 37.78
+   "last_pct": 40.29
   },
   {
    "id": 4716,
@@ -55253,10 +55247,10 @@
   "8yHwDSaJR8H2Y8ugoXQUWqBJ1nRucanVZfYvra5cpump": 1798645441,
   "FRVoCSezV4mmmSDkzDH62n5nFKS1Y8NxQCSZWmCPpump": 1798646279
  },
- "last_dump_check": 1798646732,
+ "last_dump_check": 1798646895,
  "shield": {
-  "taken": 1475,
-  "taken_pnl": 16086440.3561,
+  "taken": 1476,
+  "taken_pnl": 16086439.8797,
   "blocked": 3238,
   "blocked_pnl": 232266312.7748,
   "cluster_n": 15,
