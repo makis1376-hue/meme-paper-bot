@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 15902092.557449251,
+ "balance": 15902093.440595847,
  "positions": [
   {
    "id": 4624,
@@ -27,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 95.4,
    "low_pct": -6.2,
-   "value": 5.7422,
+   "value": 5.602,
    "missing": 0,
-   "last_pct": 70.54
+   "last_pct": 69.02
   },
   {
    "id": 4627,
@@ -54,9 +54,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 6.3,
    "low_pct": -24.6,
-   "value": -1.1517,
+   "value": -1.1225,
    "missing": 0,
-   "last_pct": -4.14
+   "last_pct": -3.83
   },
   {
    "id": 4639,
@@ -83,38 +83,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 28.3,
    "low_pct": -4.7,
-   "value": -0.9212,
+   "value": -0.8048,
    "missing": 0,
-   "last_pct": -1.65
-  },
-  {
-   "id": 4653,
-   "kind": "call",
-   "mint": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
-   "name": "Dittmann",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.644584346e-05,
-   "entry": 4.83036771984e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T03:29:56Z",
-   "entry_ts": 1798601396,
-   "pool": "EkGYgWM2nBdpQLfoaSULJ7R6AgMXsWGnT35jCdyLrN8",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "8jJ1GwBzFRC9XMLxHxrWo4fxgEbhV8sBTJMfqknaSjhi": 167.44,
-    "FK8yeCeA9ZuDkRfuwUpSxpwbr3ikmBfXBFZqCUyGqikx": 142.71,
-    "8jmagxJ1YCczd8PNzsQ8VYHv4QVtmViKYDS46mH5aA2L": 138.63,
-    "5hqZDJQidTDmjCrLLYi1NiwNUuCZYFc4vo9bPPMr3w85": 137.45,
-    "DnjgGUuj4vVW6DTofHvkSa3aMvgh3mjK3aNoG1GTn1YY": 125.45
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 4.1,
-   "low_pct": 0.0,
-   "value": -0.3868,
-   "missing": 0,
-   "last_pct": 4.14
+   "last_pct": -0.38
   }
  ],
  "closed": [
@@ -33118,6 +33089,29 @@
    "pnl_pct": -55.94,
    "reason": "SL -40%",
    "hold_min": 9.1
+  },
+  {
+   "id": 4653,
+   "kind": "call",
+   "mint": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
+   "name": "Dittmann",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T03:29:56Z",
+   "entry_market": 4.644584346e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 17.9,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T03:32:12Z",
+   "exit_market": 5.476e-05,
+   "pnl": 0.8831,
+   "pnl_pct": 8.83,
+   "reason": "dump: οι insiders πούλησαν 56%",
+   "hold_min": 2.3
   }
  ],
  "seen": {},
@@ -33127,7 +33121,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42436,
+  "scans": 42438,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -33135,14 +33129,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T00:27:28Z",
-   6718827.2684
-  ],
-  [
-   "2026-12-26T00:28:37Z",
-   6718827.2684
-  ],
   [
    "2026-12-26T00:29:28Z",
    6718827.2684
@@ -53134,13 +53120,17 @@
   [
    "2026-12-30T03:29:56Z",
    15902095.8399
+  ],
+  [
+   "2026-12-30T03:31:29Z",
+   15902095.9865
+  ],
+  [
+   "2026-12-30T03:32:12Z",
+   15902097.1153
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-28T16:47:32Z",
-   "msg": "ΑΓΟΡΑ SQUEEZE [SpyDefiLive] — call @ 5.69362e-05 · καθαρό"
-  },
   {
    "t": "2026-12-28T16:54:25Z",
    "msg": "ΑΓΟΡΑ PEPAD [SpyDefiLive] — call @ 0.000304376 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
@@ -54336,9 +54326,13 @@
   {
    "t": "2026-12-30T03:29:56Z",
    "msg": "ΑΓΟΡΑ Dittmann [SpyDefiLive] — call @ 4.64458e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-30T03:32:12Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Dittmann — dump: οι insiders πούλησαν 56% — +0.88$ (κορυφή +18%)"
   }
  ],
- "last_run": "2026-12-30T03:29:56Z",
+ "last_run": "2026-12-30T03:32:12Z",
  "next_id": 4654,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54399,9 +54393,9 @@
    "cluster_pct": null,
    "peak_pct": 85.5,
    "low_pct": 0.0,
-   "value": 3.5644,
+   "value": 2.2466,
    "missing": 0,
-   "last_pct": 46.95
+   "last_pct": 32.67
   }
  ],
  "events": [
@@ -54795,10 +54789,10 @@
   "5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH": 1798599828,
   "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798601396
  },
- "last_dump_check": 1798601396,
+ "last_dump_check": 1798601532,
  "shield": {
-  "taken": 1457,
-  "taken_pnl": 15901992.1471,
+  "taken": 1458,
+  "taken_pnl": 15901993.0302,
   "blocked": 3189,
   "blocked_pnl": 232266450.9814,
   "cluster_n": 15,
