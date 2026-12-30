@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16086500.693836091,
- "positions": [
-  {
-   "id": 4688,
-   "kind": "call",
-   "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-   "name": "2027",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.001421037873,
-   "entry": 0.00147787938792,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T08:27:13Z",
-   "entry_ts": 1798619233,
-   "pool": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "6nRjkx3h1Tw1vxn93eTtgf9pL8P17Mu2sEiynNVHTC8n": 780.59,
-    "7nNCddHGeLXQsJjG9YjTEffzrjy32i8k6xXLSwCmwQWA": 645.68,
-    "DDgGRqnsS5C2nN6R79HVaHWx4gNvSrW8J3nRukRnVM6j": 463.42,
-    "BHwTei4Jwwt9W1JAD4dg9Qj4TLyPH694ZxW2r25pRjtd": 245.68,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 216.47
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.8,
-   "low_pct": -4.4,
-   "value": -0.698,
-   "missing": 0,
-   "last_pct": 0.77
-  }
- ],
+ "balance": 16086500.151712095,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -33305,6 +33275,29 @@
    "pnl_pct": 1844354.82,
    "reason": "TP +100%",
    "hold_min": 43.8
+  },
+  {
+   "id": 4688,
+   "kind": "call",
+   "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+   "name": "2027",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T08:27:13Z",
+   "entry_market": 0.001421037873,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 2.5,
+   "low_pct": -4.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T08:47:44Z",
+   "exit_market": 0.001456,
+   "pnl": -0.5421,
+   "pnl_pct": -5.42,
+   "reason": "dump: οι insiders πούλησαν 51%",
+   "hold_min": 20.5
   }
  ],
  "seen": {},
@@ -33314,7 +33307,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42739,
+  "scans": 42741,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -33322,14 +33315,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T06:01:05Z",
-   7123499.3233
-  ],
-  [
-   "2026-12-26T06:02:07Z",
-   7123499.3233
-  ],
   [
    "2026-12-26T06:03:06Z",
    7123499.3233
@@ -53321,13 +53306,17 @@
   [
    "2026-12-30T08:45:44Z",
    16086499.9958
+  ],
+  [
+   "2026-12-30T08:47:03Z",
+   16086499.9308
+  ],
+  [
+   "2026-12-30T08:47:44Z",
+   16086500.1517
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-28T21:08:12Z",
-   "msg": "ΚΛΕΙΣΙΜΟ SI — SL -40% — -9.90$ (κορυφή +13%)"
-  },
   {
    "t": "2026-12-28T21:08:12Z",
    "msg": "ΚΛΕΙΣΙΜΟ MASK002 — rug (έφυγε η ρευστότητα) — -6.29$ (κορυφή +0%)"
@@ -54523,9 +54512,13 @@
   {
    "t": "2026-12-30T08:30:50Z",
    "msg": "ΚΛΕΙΣΙΜΟ MM — TP +100% — +184435.48$ (κορυφή +1998059%)"
+  },
+  {
+   "t": "2026-12-30T08:47:44Z",
+   "msg": "ΚΛΕΙΣΙΜΟ 2027 — dump: οι insiders πούλησαν 51% — -0.54$ (κορυφή +2%)"
   }
  ],
- "last_run": "2026-12-30T08:45:44Z",
+ "last_run": "2026-12-30T08:47:44Z",
  "next_id": 4690,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54556,9 +54549,9 @@
    "cluster_pct": null,
    "peak_pct": 42.2,
    "low_pct": -1.7,
-   "value": 2.6225,
+   "value": 2.8506,
    "missing": 0,
-   "last_pct": 36.74
+   "last_pct": 39.21
   },
   {
    "id": 4684,
@@ -54586,39 +54579,9 @@
    "cluster_pct": null,
    "peak_pct": 44.3,
    "low_pct": 0.0,
-   "value": 2.0863,
+   "value": 1.9162,
    "missing": 0,
-   "last_pct": 30.93
-  },
-  {
-   "id": 4689,
-   "kind": "call",
-   "mint": "9EbFkSd1nXVoQ2iFxk6Jr1WXGGkAVXhZpZH4NYAgpump",
-   "name": "Riftbreaker",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.229324738e-05,
-   "entry": 3.35849772752e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T08:29:36Z",
-   "entry_ts": 1798619376,
-   "pool": "BFFByqgpYXaVicek1y4aZDG6DfsnUcxcq5AWGLD14zKW",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2F7S56YghUz4UpQ8ivUe6ceUhzoZiGvXPtbnJY43pJrJ": 358.0,
-    "H1JsVNSpz9horMtu9yiYmq9fvVeaCrwQ7EHXCWuNMhr1": 290.0,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 127.03,
-    "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": 80.54,
-    "7jCVVbxZJezoiZ38ApC5FQVZaH8bT9Xt5bK2uXa1BhcY": 80.51
-   },
-   "cluster_pct": null,
-   "peak_pct": 47.1,
-   "low_pct": -29.9,
-   "value": -3.5314,
-   "missing": 0,
-   "last_pct": -29.92
+   "last_pct": 29.09
   }
  ],
  "events": [
@@ -55026,12 +54989,12 @@
   "9wH4juZwRb6JnXeUWSyL44wZ8FZAPoPjre6cSkJvpump": 1798618420,
   "9EbFkSd1nXVoQ2iFxk6Jr1WXGGkAVXhZpZH4NYAgpump": 1798619376
  },
- "last_dump_check": 1798620344,
+ "last_dump_check": 1798620464,
  "shield": {
-  "taken": 1469,
-  "taken_pnl": 16086400.2833,
-  "blocked": 3215,
-  "blocked_pnl": 232266363.4455,
+  "taken": 1470,
+  "taken_pnl": 16086399.7412,
+  "blocked": 3216,
+  "blocked_pnl": 232266358.7193,
   "cluster_n": 15,
   "cluster_pnl": -51.3428
  },
@@ -133791,6 +133754,30 @@
    "pnl_pct": 91.94,
    "reason": "TP +100%",
    "hold_min": 14.0
+  },
+  {
+   "id": 4689,
+   "kind": "call",
+   "mint": "9EbFkSd1nXVoQ2iFxk6Jr1WXGGkAVXhZpZH4NYAgpump",
+   "name": "Riftbreaker",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T08:29:36Z",
+   "entry_market": 3.229324738e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 47.1,
+   "low_pct": -42.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T08:47:03Z",
+   "exit_market": 1.845e-05,
+   "pnl": -4.7262,
+   "pnl_pct": -47.26,
+   "reason": "SL -40%",
+   "hold_min": 17.5
   }
  ],
  "wallets": {
