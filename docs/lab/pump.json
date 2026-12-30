@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 15902090.980848173,
- "positions": [
-  {
-   "id": 4639,
-   "kind": "call",
-   "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
-   "name": "Poppy",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.000253776879,
-   "entry": 0.00026392795416,
-   "notional": 10.0,
-   "entry_time": "2026-12-29T23:30:16Z",
-   "entry_ts": 1798587016,
-   "pool": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "Gz2PvSTKWGbPt24LfnvZk8YiAsGGj1sajKeyJY14coof": 2458.83,
-    "By32u3U4u5p1TEpeZS5z5koFxjG6eEUrRUp1Vn6giSyo": 729.96,
-    "91paDKLCt3iWyRrJkRZNmrF3EsAUnHCjxVhNW7JU3CNx": 567.64,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 377.26,
-    "ETg2VxjsFkVdyuyyfhqP3csSpwvKkkPgMKkb79aatEHt": 311.13
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 28.3,
-   "low_pct": -14.7,
-   "value": -1.7287,
-   "missing": 0,
-   "last_pct": -10.39
-  }
- ],
+ "balance": 15902089.25219634,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -33146,6 +33116,29 @@
    "pnl_pct": -54.0,
    "reason": "SL -40%",
    "hold_min": 2.2
+  },
+  {
+   "id": 4639,
+   "kind": "call",
+   "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+   "name": "Poppy",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-29T23:30:16Z",
+   "entry_market": 0.000253776879,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 28.3,
+   "low_pct": -14.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T05:30:32Z",
+   "exit_market": 0.0002274,
+   "pnl": -1.7287,
+   "pnl_pct": -17.29,
+   "reason": "χρόνος",
+   "hold_min": 360.3
   }
  ],
  "seen": {},
@@ -33155,7 +33148,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42551,
+  "scans": 42553,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -33163,14 +33156,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T02:37:53Z",
-   7123514.1468
-  ],
-  [
-   "2026-12-26T02:39:56Z",
-   7123505.1203
-  ],
   [
    "2026-12-26T02:40:19Z",
    7123505.0843
@@ -53162,13 +53147,17 @@
   [
    "2026-12-30T05:30:12Z",
    15902089.2521
+  ],
+  [
+   "2026-12-30T05:30:32Z",
+   15902089.2522
+  ],
+  [
+   "2026-12-30T05:32:28Z",
+   15902089.2522
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-28T19:05:10Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ALONELY [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-28T19:13:40Z",
    "msg": "ΑΓΟΡΑ NIFE [SIGNALCALLS] — call @ 0.000193625 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -54364,9 +54353,13 @@
   {
    "t": "2026-12-30T05:26:24Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SPEEDRUN [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-30T05:30:32Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Poppy — χρόνος — -1.73$ (κορυφή +28%)"
   }
  ],
- "last_run": "2026-12-30T05:30:12Z",
+ "last_run": "2026-12-30T05:32:28Z",
  "next_id": 4670,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54399,7 +54392,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 16
+   "missing": 18
   }
  ],
  "events": [
@@ -54802,8 +54795,8 @@
  },
  "last_dump_check": 1798608527,
  "shield": {
-  "taken": 1462,
-  "taken_pnl": 15901990.5704,
+  "taken": 1463,
+  "taken_pnl": 15901988.8417,
   "blocked": 3204,
   "blocked_pnl": 232266400.7907,
   "cluster_n": 15,
