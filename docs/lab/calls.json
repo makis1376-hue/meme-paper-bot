@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 240006408.73299703,
+ "balance": 240006404.20771354,
  "positions": [
   {
    "id": 2803,
@@ -19,9 +19,9 @@
    "entry_liq": 107434,
    "peak_pct": 22.5,
    "low_pct": -32.5,
-   "value": -3.1154,
+   "value": -3.2163,
    "missing": 0,
-   "last_pct": -25.42
+   "last_pct": -26.51
   },
   {
    "id": 2805,
@@ -57,9 +57,9 @@
    "entry_liq": 71246,
    "peak_pct": 6.8,
    "low_pct": -26.0,
-   "value": -1.8058,
+   "value": -1.9412,
    "missing": 0,
-   "last_pct": -11.23
+   "last_pct": -12.7
   },
   {
    "id": 2817,
@@ -76,9 +76,9 @@
    "entry_liq": 44277,
    "peak_pct": 5.7,
    "low_pct": -11.9,
-   "value": -1.1427,
+   "value": -1.1234,
    "missing": 0,
-   "last_pct": -4.05
+   "last_pct": -3.84
   },
   {
    "id": 2835,
@@ -95,28 +95,9 @@
    "entry_liq": 17853,
    "peak_pct": 44.5,
    "low_pct": -31.9,
-   "value": -3.2975,
+   "value": -1.0262,
    "missing": 0,
-   "last_pct": -27.39
-  },
-  {
-   "id": 2836,
-   "mint": "EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump",
-   "name": "SIRM",
-   "channel": "SpyDefiLive",
-   "msg": 54599,
-   "entry_market": 3.765e-05,
-   "entry": 3.9156e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-31T16:44:47Z",
-   "entry_ts": 1798735487,
-   "delay_min": 3.0,
-   "entry_liq": 11630,
-   "peak_pct": 0.0,
-   "low_pct": -23.6,
-   "value": -2.9513,
-   "missing": 0,
-   "last_pct": -23.64
+   "last_pct": -2.78
   }
  ],
  "closed": [
@@ -51059,6 +51040,24 @@
    "peak_pct": 0.0,
    "low_pct": -57.5,
    "reason": "SL -40%"
+  },
+  {
+   "id": 2836,
+   "name": "SIRM",
+   "mint": "EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump",
+   "channel": "SpyDefiLive",
+   "msg": 54599,
+   "entry_time": "2026-12-31T16:44:47Z",
+   "exit_time": "2026-12-31T16:54:00Z",
+   "delay_min": 3.0,
+   "entry_market": 3.765e-05,
+   "exit_market": 2.233e-05,
+   "hold_min": 9.2,
+   "pnl": -4.5253,
+   "pnl_pct": -45.25,
+   "peak_pct": 0.0,
+   "low_pct": -40.7,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -51068,19 +51067,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 44168,
+  "scans": 44170,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-27T09:13:54Z",
-   239822459.2365
-  ],
-  [
-   "2026-12-27T09:15:42Z",
-   239822459.8999
-  ],
   [
    "2026-12-27T09:16:03Z",
    239822459.8999
@@ -71072,13 +71063,17 @@
   [
    "2026-12-31T16:52:18Z",
    240006398.6893
+  ],
+  [
+   "2026-12-31T16:54:00Z",
+   240006399.2375
+  ],
+  [
+   "2026-12-31T16:54:03Z",
+   240006399.1696
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-29T23:23:48Z",
-   "msg": "ΚΛΕΙΣΙΜΟ WHOSRIGHT [GemsmineEth] — SL -40% — -4.70$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-29T23:26:56Z",
    "msg": "ΑΓΟΡΑ Claudinator — call από GemsmineEth (πριν 1′) @ 0.0001504, ρευστ. 24,835$"
@@ -72274,9 +72269,13 @@
   {
    "t": "2026-12-31T16:44:47Z",
    "msg": "ΑΓΟΡΑ SIRM — call από SpyDefiLive (πριν 3′) @ 3.765e-05, ρευστ. 11,630$"
+  },
+  {
+   "t": "2026-12-31T16:54:00Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SIRM [SpyDefiLive] — SL -40% — -4.53$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-31T16:52:18Z",
+ "last_run": "2026-12-31T16:54:03Z",
  "next_id": 2837,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -72317,8 +72316,8 @@
    "last_id": 54600,
    "posts": 9290,
    "calls": 7813,
-   "pnl": 239866754.1022,
-   "trades": 2243,
+   "pnl": 239866749.5769,
+   "trades": 2244,
    "wins": 551,
    "dupes": 2210
   },
