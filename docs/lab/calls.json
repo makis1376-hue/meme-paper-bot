@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 240006377.9758698,
+ "balance": 240006378.08583507,
  "positions": [
   {
    "id": 2803,
@@ -19,9 +19,9 @@
    "entry_liq": 107434,
    "peak_pct": 22.5,
    "low_pct": -35.1,
-   "value": -3.5772,
+   "value": -3.1685,
    "missing": 0,
-   "last_pct": -30.42
+   "last_pct": -25.99
   },
   {
    "id": 2805,
@@ -57,9 +57,9 @@
    "entry_liq": 71246,
    "peak_pct": 6.8,
    "low_pct": -26.0,
-   "value": -1.639,
+   "value": -1.6609,
    "missing": 0,
-   "last_pct": -9.42
+   "last_pct": -9.66
   },
   {
    "id": 2817,
@@ -81,25 +81,6 @@
    "last_pct": -8.02
   },
   {
-   "id": 2839,
-   "mint": "4fYsVrTny8UvQxo29W8phB4Rzv6JMpQfyJfqjZmMpump",
-   "name": "shitpissass",
-   "channel": "SpyDefiLive",
-   "msg": 54605,
-   "entry_market": 5.848e-05,
-   "entry": 6.08192e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-31T17:21:28Z",
-   "entry_ts": 1798737688,
-   "delay_min": 1.7,
-   "entry_liq": 14843,
-   "peak_pct": 54.2,
-   "low_pct": 0.0,
-   "value": 1.3633,
-   "missing": 0,
-   "last_pct": 23.1
-  },
-  {
    "id": 2841,
    "mint": "HrZh7koZFedTSHng4bVmhULwejpmVdSKUYxaf2N5im1b",
    "name": "CATOSHI",
@@ -112,9 +93,11 @@
    "entry_ts": 1798738554,
    "delay_min": 2.0,
    "entry_liq": 94103,
-   "peak_pct": 0.0,
+   "peak_pct": 0.8,
    "low_pct": 0.0,
-   "value": 0.0
+   "value": -0.6937,
+   "missing": 0,
+   "last_pct": 0.82
   }
  ],
  "closed": [
@@ -51147,6 +51130,24 @@
    "peak_pct": 0.0,
    "low_pct": -54.9,
    "reason": "SL -40%"
+  },
+  {
+   "id": 2839,
+   "name": "shitpissass",
+   "mint": "4fYsVrTny8UvQxo29W8phB4Rzv6JMpQfyJfqjZmMpump",
+   "channel": "SpyDefiLive",
+   "msg": 54605,
+   "entry_time": "2026-12-31T17:21:28Z",
+   "exit_time": "2026-12-31T17:37:04Z",
+   "delay_min": 1.7,
+   "entry_market": 5.848e-05,
+   "exit_market": 6.405e-05,
+   "hold_min": 15.6,
+   "pnl": 0.11,
+   "pnl_pct": 1.1,
+   "peak_pct": 54.2,
+   "low_pct": 0.0,
+   "reason": "κλείδωμα κέρδους (κορυφή +54%)"
   }
  ],
  "seen": {},
@@ -51156,19 +51157,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 44198,
+  "scans": 44200,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-27T09:48:15Z",
-   239822456.1456
-  ],
-  [
-   "2026-12-27T09:48:25Z",
-   239822456.1456
-  ],
   [
    "2026-12-27T09:51:15Z",
    239822457.1296
@@ -71160,13 +71153,17 @@
   [
    "2026-12-31T17:35:54Z",
    240006376.9527
+  ],
+  [
+   "2026-12-31T17:37:04Z",
+   240006375.3159
+  ],
+  [
+   "2026-12-31T17:37:25Z",
+   240006375.3924
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-30T01:30:52Z",
-   "msg": "ΑΓΟΡΑ 10M — call από SpyDefiLive (πριν 1′) @ 3.232e-05, ρευστ. 10,738$"
-  },
   {
    "t": "2026-12-30T01:30:52Z",
    "msg": "ΑΓΟΡΑ BALL — call από SpyDefiLive (πριν 1′) @ 0.0002437, ρευστ. 32,229$"
@@ -72362,9 +72359,13 @@
   {
    "t": "2026-12-31T17:35:54Z",
    "msg": "ΑΓΟΡΑ CATOSHI — call από SpyDefiLive (πριν 2′) @ 0.0004034, ρευστ. 94,103$"
+  },
+  {
+   "t": "2026-12-31T17:37:04Z",
+   "msg": "ΚΛΕΙΣΙΜΟ shitpissass [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +54%) — +0.11$ (κορυφή +54%)"
   }
  ],
- "last_run": "2026-12-31T17:35:54Z",
+ "last_run": "2026-12-31T17:37:25Z",
  "next_id": 2842,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -72405,9 +72406,9 @@
    "last_id": 54610,
    "posts": 9300,
    "calls": 7823,
-   "pnl": 239866728.4002,
-   "trades": 2247,
-   "wins": 551,
+   "pnl": 239866728.5102,
+   "trades": 2248,
+   "wins": 552,
    "dupes": 2215
   },
   "Doraemon_Call": {
@@ -75359,251 +75360,6 @@
    "msgs": 20,
    "calls": 9,
    "last_post": "2026-12-04T14:05:12Z"
-  },
-  "Selbyarc": {
-   "from": "SIGNALCALLS",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "buteringems": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 20
-  },
-  "nopaidcallshere": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 20
-  },
-  "nothingandwin": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 20
-  },
-  "PONSCATS": {
-   "from": "Marshmellow100xCalls",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 20
-  },
-  "TeamZoltoad": {
-   "from": "GemsmineEth",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "groot_callmain": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "ShitcoinBonanza": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "bagcalls": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "Krakenchaincalls": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "EZMoneyCalls": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "houseofdegeneracy": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "KDdegenHouse": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "killereyesCP": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "RiskyGemsHuntersCalls": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "pengenpalisade": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "Sherlock_CaLL": {
-   "from": "SpyDefiLiveRH",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "SirisCrypt": {
-   "from": "SMOKERSCLUB420415",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "rajgokal": {
-   "from": "SMOKERSCLUB420415",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "BeachClubSolana": {
-   "from": "SMOKERSCLUB420415",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "dibstrending": {
-   "from": "AnimeGems",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "DibsBotX": {
-   "from": "AnimeGems",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "TOKENBOOKCHANNEL": {
-   "from": "Akatsuki_Calls_x1000",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "QuantumSunWukong": {
-   "from": "Akatsuki_Calls_x1000",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "ClinkFamily": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "DefiLlama": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "covetrade": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "MaestroBots": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "coingecko": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "gmgnai": {
-   "from": "CryptoLord100xCalls",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "skelirexx": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "atlasx_ai": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "hydra_ai_base": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "crateum": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "prismprotocolhq": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "quadracomputer": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "coinbase": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "IQGonBase": {
-   "from": "EarlyBirdTG",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "CapybaraL337": {
-   "from": "mewgambles",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "ShroudedMonk": {
-   "from": "reapergamble",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "kevinace": {
-   "from": "reapergamble",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "CryptoTwitXYZ": {
-   "from": "reapergamble",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "aelluswamy": {
-   "from": "reapergamble",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "Z2izy": {
-   "from": "reapergamble",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "cpnk_eth": {
-   "from": "MitchGemsGambles",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "Pontifex266Arch": {
-   "from": "MineGems",
-   "first": "2026-12-31T17:09:05Z",
-   "seen": 10
-  },
-  "thebigjewball": {
-   "from": "reapergamble",
-   "first": "2026-12-31T17:15:37Z",
-   "seen": 8
-  },
-  "Doxxedgems": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-31T17:26:04Z",
-   "seen": 10
-  },
-  "OhMyJackCCS": {
-   "from": "SpyDefiLive",
-   "first": "2026-12-31T17:35:54Z",
-   "seen": 2
   }
  },
  "retired": [
@@ -75613,7 +75369,7 @@
   "BrownGemsCalls",
   "madcatsCalls"
  ],
- "last_probe": 1798736828,
+ "last_probe": 1798738645,
  "active": [
   "SpyDefiLive",
   "Doraemon_Call",
