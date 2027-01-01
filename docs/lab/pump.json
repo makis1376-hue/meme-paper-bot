@@ -2,29 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16178077.178195428,
+ "balance": 16178078.062165214,
  "positions": [
-  {
-   "id": 4973,
-   "kind": "call",
-   "mint": "8eEFmbVdVwUmSr1QcThRwey2mzLAYhFwSvpktFUCpump",
-   "name": "CHURRO",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001423123279,
-   "entry": 0.000148004821016,
-   "notional": 10.0,
-   "entry_time": "2027-01-01T10:33:03Z",
-   "entry_ts": 1798799583,
-   "pool": "211NNdLxfH5mRszppD7sNdSfFM7P3owC4UGKHKg7QkT6",
-   "flags": [],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 45.7,
-   "low_pct": 0.0,
-   "value": 0.884,
-   "missing": 0,
-   "last_pct": 17.91
-  },
   {
    "id": 4995,
    "kind": "call",
@@ -50,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.7,
    "low_pct": -7.2,
-   "value": -1.1156,
+   "value": -1.035,
    "missing": 0,
-   "last_pct": -3.75
+   "last_pct": -2.88
   },
   {
    "id": 5001,
@@ -106,9 +85,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 11.4,
    "low_pct": -29.1,
-   "value": -2.8994,
+   "value": -3.2437,
    "missing": 0,
-   "last_pct": -23.08
+   "last_pct": -26.81
   },
   {
    "id": 5012,
@@ -135,9 +114,9 @@
    "cluster_pct": 5.13,
    "peak_pct": 2.3,
    "low_pct": -1.0,
-   "value": -0.8212,
+   "value": -0.8343,
    "missing": 0,
-   "last_pct": -0.56
+   "last_pct": -0.71
   }
  ],
  "closed": [
@@ -35196,6 +35175,27 @@
    "pnl_pct": -51.64,
    "reason": "SL -40%",
    "hold_min": 4.0
+  },
+  {
+   "id": 4973,
+   "kind": "call",
+   "mint": "8eEFmbVdVwUmSr1QcThRwey2mzLAYhFwSvpktFUCpump",
+   "name": "CHURRO",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-01T10:33:03Z",
+   "entry_market": 0.0001423123279,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 45.7,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-01T16:33:28Z",
+   "exit_market": 0.0001678,
+   "pnl": 0.884,
+   "pnl_pct": 8.84,
+   "reason": "χρόνος",
+   "hold_min": 360.4
   }
  ],
  "seen": {},
@@ -35205,7 +35205,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45324,
+  "scans": 45326,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -35213,14 +35213,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T08:07:03Z",
-   7191313.4048
-  ],
-  [
-   "2026-12-28T08:07:08Z",
-   7191313.4048
-  ],
   [
    "2026-12-28T08:09:33Z",
    7191313.3014
@@ -55212,13 +55204,17 @@
   [
    "2027-01-01T16:32:15Z",
    16178071.4058
+  ],
+  [
+   "2027-01-01T16:33:28Z",
+   16178071.3961
+  ],
+  [
+   "2027-01-01T16:34:16Z",
+   16178071.129
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-30T22:47:12Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα PFN [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-30T23:04:20Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα GOO [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -56414,9 +56410,13 @@
   {
    "t": "2027-01-01T16:20:27Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα POKEMON [SpyDefiLive] — ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2027-01-01T16:33:28Z",
+   "msg": "ΚΛΕΙΣΙΜΟ CHURRO — χρόνος — +0.88$ (κορυφή +46%)"
   }
  ],
- "last_run": "2027-01-01T16:32:15Z",
+ "last_run": "2027-01-01T16:34:16Z",
  "next_id": 5014,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -56445,11 +56445,11 @@
     "5ksRAJLGyWb6X54hbjV1KrfgCSSFr4WFofiKzM5RUiFj": 124.44
    },
    "cluster_pct": null,
-   "peak_pct": 68.4,
+   "peak_pct": 74.9,
    "low_pct": -3.7,
-   "value": 5.2341,
+   "value": 6.1448,
    "missing": 0,
-   "last_pct": 65.04
+   "last_pct": 74.9
   }
  ],
  "events": [
@@ -56900,10 +56900,10 @@
   "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798820285,
   "CNq2Cnd6TrsNUn35zHwHHENuT8PnHiUmTBTEetBPpump": 1798820427
  },
- "last_dump_check": 1798821135,
+ "last_dump_check": 1798821256,
  "shield": {
-  "taken": 1548,
-  "taken_pnl": 16177976.7678,
+  "taken": 1549,
+  "taken_pnl": 16177977.6518,
   "blocked": 3458,
   "blocked_pnl": 232265597.8007,
   "cluster_n": 17,
