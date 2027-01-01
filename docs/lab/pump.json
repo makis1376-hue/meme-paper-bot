@@ -34816,7 +34816,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 44950,
+  "scans": 44952,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -34824,14 +34824,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T00:43:38Z",
-   7191320.9852
-  ],
-  [
-   "2026-12-28T00:43:41Z",
-   7191320.9852
-  ],
   [
    "2026-12-28T00:45:45Z",
    7191320.6765
@@ -54823,13 +54815,17 @@
   [
    "2027-01-01T09:30:09Z",
    16086443.8971
+  ],
+  [
+   "2027-01-01T09:32:22Z",
+   16086443.8971
+  ],
+  [
+   "2027-01-01T09:32:26Z",
+   16086443.8971
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-30T17:11:37Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ok [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-30T17:19:16Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CMINER [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -56025,10 +56021,14 @@
   {
    "t": "2027-01-01T09:24:27Z",
    "msg": "ΚΛΕΙΣΙΜΟ 齐夏 — dump: οι insiders πούλησαν 57% — +0.63$ (κορυφή +15%)"
+  },
+  {
+   "t": "2027-01-01T09:32:22Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BRENDA [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2027-01-01T09:30:09Z",
- "next_id": 4966,
+ "last_run": "2027-01-01T09:32:26Z",
+ "next_id": 4967,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -56058,9 +56058,9 @@
    "cluster_pct": null,
    "peak_pct": 4.3,
    "low_pct": -8.1,
-   "value": -0.7202,
+   "value": -0.7893,
    "missing": 0,
-   "last_pct": 0.53
+   "last_pct": -0.22
   }
  ],
  "events": [
@@ -56506,14 +56506,15 @@
   "zk6u1c1cSEKYTUK91F4UE7bYwvqLtsYrNzBUuMMpump": 1798794488,
   "GmsPWETgCxPhpuBLYCfR1WdhPvkZDqHwV8CZDCmWpump": 1798794728,
   "CEEwNMyvsG4hkLQV6JTrfnPCfftK2BJKDeK7mT5CTNFT": 1798794967,
-  "H3FH4rThQxTukzh9LDHqRtVQpbmohJ72twfMSyLvpump": 1798795207
+  "H3FH4rThQxTukzh9LDHqRtVQpbmohJ72twfMSyLvpump": 1798795207,
+  "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump": 1798795942
  },
  "last_dump_check": 1798795467,
  "shield": {
   "taken": 1537,
   "taken_pnl": 16086343.4866,
-  "blocked": 3426,
-  "blocked_pnl": 232265704.0094,
+  "blocked": 3427,
+  "blocked_pnl": 232265699.1682,
   "cluster_n": 17,
   "cluster_pnl": -56.3189
  },
@@ -140463,6 +140464,32 @@
    "pnl_pct": -22.09,
    "reason": "κλείδωμα κέρδους (κορυφή +58%)",
    "hold_min": 12.0
+  },
+  {
+   "id": 4966,
+   "kind": "call",
+   "mint": "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump",
+   "name": "BRENDA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-01T09:32:22Z",
+   "entry_market": 1.862700874e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 11.8,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-01T09:32:22Z",
+   "exit_market": 1.041e-05,
+   "pnl": -4.8412,
+   "pnl_pct": -48.41,
+   "reason": "rug (έφυγε η ρευστότητα)",
+   "hold_min": 0.0
   }
  ],
  "wallets": {
@@ -149007,17 +149034,18 @@
    "last": "2026-12-06T15:56:04Z"
   },
   "7Q8rvHKi1brA49epwVyinrqX6rMKZxZqW1FoUgpXTpTs": {
-   "n": 2,
-   "usd": 295.87,
+   "n": 3,
+   "usd": 414.59,
    "mints": [
     "8JBCccKnDFB5Vxft66Hw9UpC3cqBvN1EAJtkmkXdiJK3",
-    "AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump"
+    "AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump",
+    "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump"
    ],
    "channels": [
     "SpyDefiLive"
    ],
    "first": "2026-12-06T10:00:28Z",
-   "last": "2026-12-07T03:12:48Z"
+   "last": "2027-01-01T09:32:22Z"
   },
   "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6": {
    "n": 4,
@@ -162460,30 +162488,6 @@
    "first": "2026-12-28T07:55:35Z",
    "last": "2026-12-31T21:42:33Z"
   },
-  "3Hp5s4SrAy44kdfZuASKMjB8iaedGgE8qwgCbfTbQD1P": {
-   "n": 1,
-   "usd": 152.84,
-   "mints": [
-    "85GhE62tikCfTCzu9HrcCqfZTSPVZ916pfJomzC3pump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-28T09:24:36Z",
-   "last": "2026-12-28T09:24:36Z"
-  },
-  "ESVvxmRqNaTNJQCLkgUMcnsrThheR353XFNg3Nrw79ac": {
-   "n": 1,
-   "usd": 149.13,
-   "mints": [
-    "85GhE62tikCfTCzu9HrcCqfZTSPVZ916pfJomzC3pump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-28T09:24:36Z",
-   "last": "2026-12-28T09:24:36Z"
-  },
   "9jMz16ooEdcCVJEgpu4ZQWxzekVftF6F64EhWk6Wj3u5": {
    "n": 1,
    "usd": 143.54,
@@ -165221,16 +165225,17 @@
    "last": "2026-12-28T22:16:08Z"
   },
   "6DsLjj3D5genj9iX127hpxTQL47ohQwSd9utRxUv2fhN": {
-   "n": 1,
-   "usd": 115.6,
+   "n": 2,
+   "usd": 295.93,
    "mints": [
-    "7J6rWZ8vpNafCdxnQBu2sXsKGafJycgDg1cVtuBJpump"
+    "7J6rWZ8vpNafCdxnQBu2sXsKGafJycgDg1cVtuBJpump",
+    "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump"
    ],
    "channels": [
     "SpyDefiLive"
    ],
    "first": "2026-12-28T21:24:47Z",
-   "last": "2026-12-28T21:24:47Z"
+   "last": "2027-01-01T09:32:22Z"
   },
   "Ca2TQcHSxr9qEHKXELDzgezSQiYNEubSbmJTboWmFYWS": {
    "n": 1,
@@ -178554,16 +178559,17 @@
    "last": "2026-12-31T17:26:29Z"
   },
   "FigzspeC7TmPrQCTU1XWKTmrcXaxcBpeRuH1Q4c2tGP2": {
-   "n": 1,
-   "usd": 180.23,
+   "n": 2,
+   "usd": 416.12,
    "mints": [
-    "sumsxd65ExxJQLGoha2QrmPqEh4nhr8hg3SuDpPpump"
+    "sumsxd65ExxJQLGoha2QrmPqEh4nhr8hg3SuDpPpump",
+    "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump"
    ],
    "channels": [
     "SpyDefiLive"
    ],
    "first": "2026-12-31T15:05:21Z",
-   "last": "2026-12-31T15:05:21Z"
+   "last": "2027-01-01T09:32:22Z"
   },
   "BGafA4pFbD27pkM5D9xr1chfUZddHSmreKwZVZBcksza": {
    "n": 1,
@@ -181372,9 +181378,33 @@
    ],
    "first": "2027-01-01T09:20:07Z",
    "last": "2027-01-01T09:20:07Z"
+  },
+  "23wQ7bodYreW3qhnh2YrW8dMkTYSkHHJqGcsiYEJS3Pr": {
+   "n": 1,
+   "usd": 238.34,
+   "mints": [
+    "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2027-01-01T09:32:22Z",
+   "last": "2027-01-01T09:32:22Z"
+  },
+  "7VZwiL23mVzQLiQHj8rDwEtathMB3dEVnbAhd1Jg8Yn2": {
+   "n": 1,
+   "usd": 117.95,
+   "mints": [
+    "5hseq8MtEvPdHqZTR2h4Srkv6b6QpP7EA3SYctq1pump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2027-01-01T09:32:22Z",
+   "last": "2027-01-01T09:32:22Z"
   }
  },
- "repeat_wallets": 780,
+ "repeat_wallets": 781,
  "bubbles": [
   {
    "name": "齐夏",
