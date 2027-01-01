@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16086433.402208328,
+ "balance": 16086433.150577484,
  "positions": [
   {
    "id": 4967,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.3,
    "low_pct": -9.4,
-   "value": -1.5135,
+   "value": -1.3739,
    "missing": 0,
-   "last_pct": -8.06
+   "last_pct": -6.55
   },
   {
    "id": 4973,
@@ -50,9 +50,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 45.7,
    "low_pct": 0.0,
-   "value": 0.7867,
+   "value": 0.7737,
    "missing": 0,
-   "last_pct": 16.86
+   "last_pct": 16.72
   },
   {
    "id": 4992,
@@ -79,38 +79,9 @@
    "cluster_pct": 8.31,
    "peak_pct": 25.0,
    "low_pct": 0.0,
-   "value": 1.0354,
+   "value": 0.9967,
    "missing": 0,
-   "last_pct": 19.55
-  },
-  {
-   "id": 4993,
-   "kind": "call",
-   "mint": "57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump",
-   "name": "xQc",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.000738608e-05,
-   "entry": 3.1207681523200004e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-01T13:19:18Z",
-   "entry_ts": 1798809558,
-   "pool": "CM99ekTgNUXEoeerXLjZX6U7J3f1JAYghezkUCnEjs52",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 267.29,
-    "QMC4Zebm3YLpND3p4asKZNzPZYVToixYdEeuGkbt1Sv": 219.04,
-    "Cf7Z68zrnmSpss7TCaGPxqtdB6q6L4rdm59PXFP6TGu": 147.59,
-    "4oJSDRqgTWEPdijC6LHXCZRn4yyMzPX5dfBWA3gQCVtg": 117.33,
-    "3DaaxpJkSey7vpgZBn4vHFQxkSxZ8XkLJUUF9ZZyt5pR": 72.44
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 17.2,
-   "low_pct": -7.8,
-   "value": 0.1267,
-   "missing": 0,
-   "last_pct": 9.71
+   "last_pct": 19.13
   }
  ],
  "closed": [
@@ -34985,6 +34956,29 @@
    "pnl_pct": -50.78,
    "reason": "SL -40%",
    "hold_min": 2.0
+  },
+  {
+   "id": 4993,
+   "kind": "call",
+   "mint": "57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump",
+   "name": "xQc",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-01T13:19:18Z",
+   "entry_market": 3.000738608e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 17.2,
+   "low_pct": -7.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-01T13:34:53Z",
+   "exit_market": 3.169e-05,
+   "pnl": -0.2516,
+   "pnl_pct": -2.52,
+   "reason": "dump: οι insiders πούλησαν 52%",
+   "hold_min": 15.6
   }
  ],
  "seen": {},
@@ -34994,7 +34988,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45170,
+  "scans": 45172,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -35002,14 +34996,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T04:42:38Z",
-   7191327.5481
-  ],
-  [
-   "2026-12-28T04:44:16Z",
-   7191327.5481
-  ],
   [
    "2026-12-28T04:44:40Z",
    7191327.5481
@@ -55001,13 +54987,17 @@
   [
    "2027-01-01T13:32:59Z",
    16086433.8375
+  ],
+  [
+   "2027-01-01T13:34:53Z",
+   16086433.5453
+  ],
+  [
+   "2027-01-01T13:34:59Z",
+   16086433.5471
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-30T19:33:58Z",
-   "msg": "ΚΛΕΙΣΙΜΟ marsbear — SL -40% — -4.67$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-30T19:37:17Z",
    "msg": "ΑΓΟΡΑ STONKY [SpyDefiLiveSol] — call @ 4.07357e-05 · σημάδια: ρηχό pool"
@@ -56203,9 +56193,13 @@
   {
    "t": "2027-01-01T13:19:18Z",
    "msg": "ΑΓΟΡΑ xQc [SpyDefiLive] — call @ 3.00074e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
+  },
+  {
+   "t": "2027-01-01T13:34:53Z",
+   "msg": "ΚΛΕΙΣΙΜΟ xQc — dump: οι insiders πούλησαν 52% — -0.25$ (κορυφή +17%)"
   }
  ],
- "last_run": "2027-01-01T13:32:59Z",
+ "last_run": "2027-01-01T13:34:59Z",
  "next_id": 4994,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -56237,9 +56231,9 @@
    "cluster_pct": null,
    "peak_pct": 41.2,
    "low_pct": -21.2,
-   "value": 1.8531,
+   "value": 0.8376,
    "missing": 0,
-   "last_pct": 28.41
+   "last_pct": 17.41
   }
  ],
  "events": [
@@ -56697,10 +56691,10 @@
   "7faZHtqsLvbAzMZaHM6Yi4qXrKQEAU5eMjBt4Ftrpump": 1798808836,
   "57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump": 1798809558
  },
- "last_dump_check": 1798810281,
+ "last_dump_check": 1798810493,
  "shield": {
-  "taken": 1540,
-  "taken_pnl": 16086332.9918,
+  "taken": 1541,
+  "taken_pnl": 16086332.7402,
   "blocked": 3447,
   "blocked_pnl": 232265648.3014,
   "cluster_n": 17,
