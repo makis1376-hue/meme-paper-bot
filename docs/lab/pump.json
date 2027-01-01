@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16178078.062165214,
+ "balance": 16178075.19870969,
  "positions": [
   {
    "id": 4995,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.7,
    "low_pct": -7.2,
-   "value": -1.035,
+   "value": -1.1951,
    "missing": 0,
-   "last_pct": -2.88
+   "last_pct": -4.61
   },
   {
    "id": 5001,
@@ -85,9 +85,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 11.4,
    "low_pct": -29.1,
-   "value": -3.0173,
+   "value": -3.3166,
    "missing": 0,
-   "last_pct": -24.35
+   "last_pct": -27.6
   },
   {
    "id": 5012,
@@ -113,39 +113,10 @@
    },
    "cluster_pct": 5.13,
    "peak_pct": 2.3,
-   "low_pct": -1.9,
-   "value": -0.8736,
+   "low_pct": -2.8,
+   "value": -0.7951,
    "missing": 0,
-   "last_pct": -1.13
-  },
-  {
-   "id": 5014,
-   "kind": "call",
-   "mint": "F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW",
-   "name": "KERMIT",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.935970814e-05,
-   "entry": 4.0934096465600005e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-01T16:36:16Z",
-   "entry_ts": 1798821376,
-   "pool": "4ih2usSEJXTbaSMqMtK3uKxQU5YADGtvc3fBcRgicZFV",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "F16XegCpA5iY2ht5SidAm2qZYA3NptpJcWYwF6yUzjqc": 892.62,
-    "2qipiYkotTH35jw4UViQ4DkqdF8Ykq2eG3Cy81um4h2F": 179.09,
-    "8G7AsYseUmYtgAT2nSYeiryQuQ3HmyGyLker1qEs3Cwz": 154.59,
-    "4UU4VH4QbBscrrot2T3sWM6d1XLTp4ELmXWb4TVxscnd": 142.91,
-    "2NAVfA9H8Mo6xbbjeSBYFJWjCq2EicaM91JMYiaAt9iF": 131.23
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 1.3,
-   "low_pct": 0.0,
-   "value": -0.6519,
-   "missing": 0,
-   "last_pct": 1.27
+   "last_pct": -0.28
   }
  ],
  "closed": [
@@ -35225,6 +35196,29 @@
    "pnl_pct": 8.84,
    "reason": "χρόνος",
    "hold_min": 360.4
+  },
+  {
+   "id": 5014,
+   "kind": "call",
+   "mint": "F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW",
+   "name": "KERMIT",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-01T16:36:16Z",
+   "entry_market": 3.935970814e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 1.3,
+   "low_pct": -22.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-01T16:38:24Z",
+   "exit_market": 3.043e-05,
+   "pnl": -2.8635,
+   "pnl_pct": -28.63,
+   "reason": "dump: οι insiders πούλησαν 67%",
+   "hold_min": 2.1
   }
  ],
  "seen": {},
@@ -35234,7 +35228,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45328,
+  "scans": 45330,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -35242,14 +35236,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T08:11:36Z",
-   7191312.571
-  ],
-  [
-   "2026-12-28T08:13:47Z",
-   7191312.6906
-  ],
   [
    "2026-12-28T08:13:50Z",
    7191312.6906
@@ -55241,13 +55227,17 @@
   [
    "2027-01-01T16:36:16Z",
    16178070.6642
+  ],
+  [
+   "2027-01-01T16:38:24Z",
+   16178068.0459
+  ],
+  [
+   "2027-01-01T16:39:33Z",
+   16178068.0717
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-30T23:09:54Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BENTO [SpyDefiLiveSol] — ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-30T23:18:45Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CRYPTOK [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -56443,44 +56433,17 @@
   {
    "t": "2027-01-01T16:36:16Z",
    "msg": "ΑΓΟΡΑ KERMIT [SpyDefiLive] — call @ 3.93597e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2027-01-01T16:38:24Z",
+   "msg": "ΚΛΕΙΣΙΜΟ KERMIT — dump: οι insiders πούλησαν 67% — -2.86$ (κορυφή +1%)"
   }
  ],
- "last_run": "2027-01-01T16:36:16Z",
+ "last_run": "2027-01-01T16:39:33Z",
  "next_id": 5015,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [
-  {
-   "id": 5011,
-   "kind": "call",
-   "mint": "7BopKtsy2172iAfoAHgK7YEgYDrpFHHZSGFRcYqp4yoy",
-   "name": "FCR",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.544289282e-05,
-   "entry": 2.64606085328e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-01T16:11:15Z",
-   "entry_ts": 1798819875,
-   "pool": "HXHx3MNgJWAmxtbLqBA8xAAP84yMpxxX1cDuWWx6VKQU",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "3Z6L2PDQZR4UzKq3GJxwEchHz47enihtPDBPAS2TDpaF": 300.33,
-    "3fn5oYVGek1BwZJXRZsBrNBZ1JopsT3mcdqQARxWbveR": 169.57,
-    "6Bnowgb7HLKBoZZyci5UyyyTxKfAYX1jXviwTkqmqrDM": 150.67,
-    "59xmSkSovD3PWav3gh3g5LdKE6X8pvZggfAY6vL2Y39G": 128.16,
-    "5ksRAJLGyWb6X54hbjV1KrfgCSSFr4WFofiKzM5RUiFj": 124.44
-   },
-   "cluster_pct": null,
-   "peak_pct": 90.5,
-   "low_pct": -3.7,
-   "value": 7.5851,
-   "missing": 0,
-   "last_pct": 90.51
-  }
- ],
+ "shadow": [],
  "events": [
   {
    "channel": "maniacapes",
@@ -56930,12 +56893,12 @@
   "CNq2Cnd6TrsNUn35zHwHHENuT8PnHiUmTBTEetBPpump": 1798820427,
   "F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW": 1798821376
  },
- "last_dump_check": 1798821376,
+ "last_dump_check": 1798821504,
  "shield": {
-  "taken": 1549,
-  "taken_pnl": 16177977.6518,
-  "blocked": 3458,
-  "blocked_pnl": 232265597.8007,
+  "taken": 1550,
+  "taken_pnl": 16177974.7883,
+  "blocked": 3459,
+  "blocked_pnl": 232265607.8021,
   "cluster_n": 17,
   "cluster_pnl": -56.3189
  },
@@ -141676,6 +141639,30 @@
    "pnl_pct": -9.69,
    "reason": "κλείδωμα κέρδους (κορυφή +51%)",
    "hold_min": 264.6
+  },
+  {
+   "id": 5011,
+   "kind": "call",
+   "mint": "7BopKtsy2172iAfoAHgK7YEgYDrpFHHZSGFRcYqp4yoy",
+   "name": "FCR",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-01T16:11:15Z",
+   "entry_market": 2.544289282e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 116.7,
+   "low_pct": -3.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-01T16:38:24Z",
+   "exit_market": 5.513e-05,
+   "pnl": 10.0014,
+   "pnl_pct": 100.01,
+   "reason": "TP +100%",
+   "hold_min": 27.2
   }
  ],
  "wallets": {
