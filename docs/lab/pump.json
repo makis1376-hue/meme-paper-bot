@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16178030.738053504,
+ "balance": 16178029.726562684,
  "positions": [
   {
    "id": 5099,
@@ -78,35 +78,6 @@
    "value": -2.5197,
    "missing": 0,
    "last_pct": -18.96
-  },
-  {
-   "id": 5119,
-   "kind": "call",
-   "mint": "CpPJtLootKBo5ZDAhP3vgxQeqryGxen11a87QvaHpump",
-   "name": "QHINOBI",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 7.48134674e-05,
-   "entry": 7.7806006096e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-02T04:31:51Z",
-   "entry_ts": 1798864311,
-   "pool": "DHav7LAsTT26T1e6T1XmbdiSYCc2CveGt1zgVDzWoZXR",
-   "flags": [
-    "φούσκωσε ήδη πριν το call"
-   ],
-   "insiders": {
-    "9Ydv8M82m17QgFLvUyFqtrmDhjQorisCqzDvASMBGnF6": 789.07,
-    "Cy65SEhWQWP39BJ4ig7nmeobgArUoraEYVF4zJkUV7L": 171.71,
-    "AToMiCSFihLWA3Z3c9ByRbZZwoVxunCmRSSXPokLFXrx": 167.35,
-    "8sd8pTRF63wttSsdGx4AwZBBjqqSr3HpiDfrEgD5mV9J": 127.5,
-    "AfHepkwbiujr68bKc4PjCtMzPiZ7iZpCRP4zQE4cCSZT": 110.93
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -22.0,
-   "value": -2.8043,
-   "missing": 0,
-   "last_pct": -22.05
   }
  ],
  "closed": [
@@ -35925,6 +35896,29 @@
    "pnl_pct": -21.6,
    "reason": "χρόνος",
    "hold_min": 360.5
+  },
+  {
+   "id": 5119,
+   "kind": "call",
+   "mint": "CpPJtLootKBo5ZDAhP3vgxQeqryGxen11a87QvaHpump",
+   "name": "QHINOBI",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2027-01-02T04:31:51Z",
+   "entry_market": 7.48134674e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -22.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-02T04:34:22Z",
+   "exit_market": 7.285e-05,
+   "pnl": -1.0115,
+   "pnl_pct": -10.11,
+   "reason": "dump: οι insiders πούλησαν 58%",
+   "hold_min": 2.5
   }
  ],
  "seen": {},
@@ -35934,7 +35928,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45834,
+  "scans": 45836,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -35942,14 +35936,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T18:06:13Z",
-   7191289.3049
-  ],
-  [
-   "2026-12-28T18:06:20Z",
-   7191289.3049
-  ],
   [
    "2026-12-28T18:07:57Z",
    7191289.0814
@@ -55941,13 +55927,17 @@
   [
    "2027-01-02T04:31:51Z",
    16178021.5219
+  ],
+  [
+   "2027-01-02T04:34:22Z",
+   16178023.3147
+  ],
+  [
+   "2027-01-02T04:34:26Z",
+   16178023.3147
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-31T16:59:57Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα gawt [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-31T17:02:15Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα shitpissass [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -57143,9 +57133,13 @@
   {
    "t": "2027-01-02T04:31:51Z",
    "msg": "ΑΓΟΡΑ QHINOBI [SpyDefiLiveSol] — call @ 7.48135e-05 · σημάδια: φούσκωσε ήδη πριν το call"
+  },
+  {
+   "t": "2027-01-02T04:34:22Z",
+   "msg": "ΚΛΕΙΣΙΜΟ QHINOBI — dump: οι insiders πούλησαν 58% — -1.01$ (κορυφή +0%)"
   }
  ],
- "last_run": "2027-01-02T04:31:51Z",
+ "last_run": "2027-01-02T04:34:26Z",
  "next_id": 5120,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -57176,69 +57170,9 @@
    "cluster_pct": null,
    "peak_pct": 32.3,
    "low_pct": -21.3,
-   "value": -0.691,
+   "value": -0.6599,
    "missing": 0,
-   "last_pct": 0.85
-  },
-  {
-   "id": 5115,
-   "kind": "call",
-   "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
-   "name": "Willow",
-   "channel": "GemsmineEth",
-   "entry_market": 0.0001167336611,
-   "entry": 0.000121403007544,
-   "notional": 10.0,
-   "entry_time": "2027-01-02T04:20:40Z",
-   "entry_ts": 1798863640,
-   "pool": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "F1jRWL8TpiP7MhxDMLWHTvjKx4VNJCJ4NU3C8BZhUMDE": 457.98,
-    "CivTXqBfnC6kbQ1FwDiQZMfyziQewjxbjiirDp1BeGDy": 173.26,
-    "2TzT8Pabjbtc9JejYGRVtpigzH9ydVNWwcqk4NYHVUEY": 135.77,
-    "23HYQbpRNLeSaqyZu5jKaEj6jQRrRGrayr91k2XjSTaF": 112.51,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 102.29
-   },
-   "cluster_pct": null,
-   "peak_pct": 67.0,
-   "low_pct": 0.0,
-   "value": 4.8504,
-   "missing": 0,
-   "last_pct": 60.88
-  },
-  {
-   "id": 5118,
-   "kind": "call",
-   "mint": "BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump",
-   "name": "YOUCHAN",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 3.721304748e-05,
-   "entry": 3.87015693792e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-02T04:31:51Z",
-   "entry_ts": 1798864311,
-   "pool": "B6NiZtXdVHBf797gxUJNVruMVYZ5gxM3ePg67nQrCgaC",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "4u6awiSAUkNKs8JJLZP4kEa5QpkqzhxEYvSmnjoQec8E": 141.23,
-    "2TzT8Pabjbtc9JejYGRVtpigzH9ydVNWwcqk4NYHVUEY": 120.71,
-    "26ZS1yGhhv8KjxUEFnYkHyyBjc4X8jZoiiKs8ACpwwT9": 105.08,
-    "Anubis512ho5t7S6LNSwoxUWdeQmX2kf3RvZ8ApHHF5w": 95.6,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 89.99
-   },
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": -26.7,
-   "value": -3.2356,
-   "missing": 0,
-   "last_pct": -26.72
+   "last_pct": 1.18
   }
  ],
  "events": [
@@ -57261,7 +57195,6 @@
   "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": 1798612774,
   "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798615779,
   "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798651800,
-  "5coKHbahxD8cRPFQVebatyEdHerH5uspsdcJjzQJETCH": 1798605259,
   "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump": 1798605379,
   "2nCsnQdHUUgu1xvjcUeiWQd4ucEP4NgdUM7DTcqJpump": 1798605849,
   "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798705658,
@@ -57706,12 +57639,12 @@
   "BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump": 1798864311,
   "CpPJtLootKBo5ZDAhP3vgxQeqryGxen11a87QvaHpump": 1798864311
  },
- "last_dump_check": 1798864311,
+ "last_dump_check": 1798864462,
  "shield": {
-  "taken": 1582,
-  "taken_pnl": 16177930.3278,
-  "blocked": 3529,
-  "blocked_pnl": 232265415.1177,
+  "taken": 1583,
+  "taken_pnl": 16177929.3163,
+  "blocked": 3531,
+  "blocked_pnl": 232265418.0053,
   "cluster_n": 17,
   "cluster_pnl": -56.3189
  },
@@ -144198,6 +144131,54 @@
    "pnl_pct": -46.85,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 5115,
+   "kind": "call",
+   "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+   "name": "Willow",
+   "channel": "GemsmineEth",
+   "entry_time": "2027-01-02T04:20:40Z",
+   "entry_market": 0.0001167336611,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 106.5,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-02T04:34:22Z",
+   "exit_market": 0.0002411,
+   "pnl": 9.0651,
+   "pnl_pct": 90.65,
+   "reason": "TP +100%",
+   "hold_min": 13.7
+  },
+  {
+   "id": 5118,
+   "kind": "call",
+   "mint": "BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump",
+   "name": "YOUCHAN",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2027-01-02T04:31:51Z",
+   "entry_market": 3.721304748e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": -58.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-02T04:34:22Z",
+   "exit_market": 1.541e-05,
+   "pnl": -6.1775,
+   "pnl_pct": -61.78,
+   "reason": "SL -40%",
+   "hold_min": 2.5
   }
  ],
  "wallets": {
