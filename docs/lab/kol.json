@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -1575.1419401427659,
+ "balance": -1578.616741203774,
  "positions": [
   {
    "id": 1020,
@@ -22,25 +22,6 @@
    "last_px": 1.368e-05,
    "missing": 0,
    "last_pct": -18.86
-  },
-  {
-   "id": 1031,
-   "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
-   "name": "Willow",
-   "kol": "rambo",
-   "kols": 1,
-   "entry_market": 0.0001131,
-   "entry": 0.000117624,
-   "notional": 10.0,
-   "entry_time": "2027-01-02T04:02:24Z",
-   "entry_ts": 1798862544,
-   "peak_pct": 0.0,
-   "low_pct": -12.2,
-   "value": -1.6425,
-   "bad_ticks": 0,
-   "last_px": 0.0001024,
-   "missing": 0,
-   "last_pct": -9.46
   }
  ],
  "closed": [
@@ -17542,6 +17523,23 @@
    "low_pct": -69.9,
    "reason": "SL −40%",
    "hold_min": 1.7
+  },
+  {
+   "id": 1031,
+   "name": "Willow",
+   "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+   "kol": "rambo",
+   "kols": 1,
+   "entry_time": "2027-01-02T04:02:24Z",
+   "exit_time": "2027-01-02T04:15:24Z",
+   "entry_market": 0.0001131,
+   "exit_market": 7.995e-05,
+   "pnl": -3.4748,
+   "pnl_pct": -34.75,
+   "peak_pct": 0.0,
+   "low_pct": -17.3,
+   "reason": "πούλησε ο rambo",
+   "hold_min": 13.0
   }
  ],
  "seen": {},
@@ -17551,21 +17549,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 35257,
+  "scans": 35259,
   "pools_checked": 0,
   "rejects": {},
   "kol_buys": 20381,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-28T17:48:17Z",
-   -1420.1409
-  ],
-  [
-   "2026-12-28T17:49:30Z",
-   -1420.1409
-  ],
   [
    "2026-12-28T17:50:30Z",
    -1420.1409
@@ -37557,13 +37547,17 @@
   [
    "2027-01-02T04:13:19Z",
    -1579.2947
+  ],
+  [
+   "2027-01-02T04:14:24Z",
+   -1580.0162
+  ],
+  [
+   "2027-01-02T04:15:24Z",
+   -1581.127
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T13:10:24Z",
-   "msg": "ΚΛΕΙΣΙΜΟ HUSS [S] — 12 ώρες — -2.97$"
-  },
   {
    "t": "2026-12-25T15:53:11Z",
    "msg": "ΑΓΟΡΑ CNC — αγόρασε ο MAMBA @ 2.436e-05, ρευστ. 9,218$"
@@ -38759,33 +38753,37 @@
   {
    "t": "2027-01-02T04:02:24Z",
    "msg": "ΑΓΟΡΑ Willow — αγόρασε ο rambo @ 0.0001131, ρευστ. 21,323$"
+  },
+  {
+   "t": "2027-01-02T04:15:24Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Willow [rambo] — πούλησε ο rambo — -3.47$"
   }
  ],
- "last_run": "2027-01-02T04:13:19Z",
+ "last_run": "2027-01-02T04:15:24Z",
  "next_id": 1032,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1798863199,
+ "last_poll": 1798863324,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "65VZZWJUhZcc8htd7jQCvbHBHxsvCz8aVhBvTmz6FRSYYkCpezfKktqPQuUZqcbhviYLp1k1Gxgmc2sPJk8rBoZM",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "2xVkqEymwugtRYjx2RuT9uizH7m83EJvjiJfuB3fa7zMixH9NuarubrnXUzdj8P2sjd6nTx5Eo6DHHUcveguDE5B",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5wdHWt72beyQzmieRgqTFpx3oD56bV7PU4AiunJmAtqE83aL1rFkcJm5AUTWf6b8bwHFzqBoBHMSQ9USEsxsSMuD",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "zGk5Z5SBdv2y6gT6pNCtemLwgPfiVmrZ1Lxi5Pd6t7kTscZb3TVcDBn7v3vRfRxjW4dKPYYeVxub5gZ2x8v95Uo",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "5DDf8GeyY3h7ouuhtmc4jAogfWLccjM5cd79FQzry3pqXyAtrV2hoJyiTvNon1hcxXcRkfhLDKEW9Lp2Qsh7t4rc",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "66fYQioHozyiC1j6S9mUP5tNvDKagg2vM1AZj2HsfHK5NEVBAu6b3LXHHwTS2YMziKQd8PhToz5jRyVNoL5TFyEf",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4CNRh6khT27xSFkxideJc7XEXQXg8gAdGgK7KZJqGrhCVUUatVYxAL9ckJ6gySYFgDsPkUHPrnPx5c614QTW3vz4",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "2afbtYWaN1vAq6tXQjw1eyhFSBd3zGTiFAABxviY9X9fA5uUBZVa8ZSUmZLn1uVHDMgaVVMVmfzFYkbWu8hGHimb",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "2VDDD8CRbcVxVU8SnscDDLXfU9LVdLaer8SN2Qcomy6FSWed2J9zLAK2ZC9gqzabprCH78U3MXiZPmsEZZuuk6yj",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "3SpoW3ftfjomyb9NAim2pDMLsh9XP6pRLE86EZXYrTNF23dCdz1nqXHwsgp4PwdvUpUGjypyj6ryBSAAeBxAk2nB",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "5wxQePt1PDbbjfFJeYcaDuqbQj7DSZ6fJm4X5BA31ZnPt4ntqwFF4wWevKg89sjzB291ZfhpZuPB2mCZU9LDCzUA",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4CaBtLQnNerNBhS92ntJ4s2rbmtUjYeqytmrrL7cch8DL9WFvJ4qtnSuZgkJv937pEqSN4X7R3SY9BPN8JkgxAKE",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "2ab87tQjizJf5GwHKc1LLi9hu2KMCyhEsKoRHTbf75DMt95gcuCTGARNLK8keXNdw2riM1iQENFUQNemRT7garhv",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "5fFMfdriVFfBnLR8Gkbaut326kCDF4LCbzmH9ETrZym5pyHwCRbUBS41RrGWtkMHmYkky3qtVRNwP2FPMJQrnQmb",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "5XNdRPJmYc9hvj2jxqdCJkwe9hm87MDTtrAf5fyyvVw9dfDnmwbk31xhAtzNjdgJ4Yt4LSna4RgWzLCLy7WUR1uu",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "4ze1eV6bE8bPs6n7yqxvwsXj1C7NxdLyM1hVvHbS9cxTk5U4TDKweQE17HmRbZAyi9RowuihRmfgj6vMmfcyR3qz",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "4ifNB6o6ZFay9msPGVxTpaExstodyr3Fo2Wf2QpzQTdDcRjD6vnY8CciRyFjyU5cRsSzfGStaEjsprrteArJAzUC",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "4wsJbZvpHkGkLBz2fez6AJY1ZTHBzJ4Es4Rn6CbvU9h9LpaLU8J8deXuSW7iPjZHDXP26szeEfvGEA9ugGyetPZZ",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "GAGNzcQPs44uCiGCe5RxX6u2g49GL658xaj5zCWHMTncqjzzFmtv8TYxdtwaHEqbAtKSQHKn6Hv5hBVGmBix9Xz",
-  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "217VfMkj8mctSY3JgdwfwpnhrNQsafKhPVKT45AoCx6mnZ6wfZfiMo24XMaHrS96TAcArz12RZ3P3v3YfJnkaZde",
-  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "2NMUqKSvHLbMCNqZjC72QZvoERToWEXVSNRyXVnFYjtqEcEWdDwuUymfHqponKK5KdrvHyMNPmHEDPHwixypwgNr",
-  "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "6hsJaYWtyvVsRRZwmPiBLYjeQwkvrsEaNR7GEyDKsg1YrhagYwvk7yLuo9ZZVoSWg3QWcUAbGYnGeWwbutBFyoD",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "GAGNzcQPs44uCiGCe5RxX6u2g49GL658xaj5zCWHMTncqjzzFmtv8TYxdtwaHEqbAtKSQHKn6Hv5hBVGmBix9Xz",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "4iCHechQCEWqc7PhFMF9Kx6hUFB87GUrLz27NndikYT8AL3C366d1J9voMRa99borDD2yrGzTHLAgsVrm2RHmepM"
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "sETP87FrosrR7VfbqbLw3c74ziRCNmdyafjwreWK7SZWhkBHXGwQuddS7BV4f8jZMdrdUFdY1Nr8VPrWuQjwZjU",
+  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "2UTLaqNP46Cpaej59pZycBJaR36fats571MFJsTueSFV8Uri3btUfJ7dyzvGSNp81tPTo43SLHd1unfoTXiftgvC",
+  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "455ZmWgmYnmnCfqmw4wjgjRsyMVmBopFHzRzTz6EAVQtURky6Dd8JrR2u8vwkhuQzQ51MhPUgDmtybQCFKu2jngz",
+  "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "4nzqWBGtV8TJbtRdsVaJN2B6RVAWTov2Lz7712kKaEuHyt47t4W6gq3bZxGzWKoBXrkR8FwTSB7jeWXGRv4aJqeB",
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3eptTTJ98jB5S2VDJTtsv9NCbqLeZZVCDdE4oQ8YanYK4V7R9gXKNbuyBgF6rBw8DVNDoWnFkaoGqLRTAujD9ZWq",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "43MWHBxCAgDxd1nMou7spqZ56F3mUXunMsd5JPinHf5GRXfuTZdLroDAaSYY2tVaWA7gbRnk7pRTJJr8VzcZqmdP"
  },
  "bought": {
   "GWKw27d8mYA2TnnrE5jDdksEVCmMsGnDsi6FzqWgVmHq": 1798719592,
@@ -41297,9 +41295,9 @@
    "pnl": -231.5338
   },
   "rambo": {
-   "trades": 123,
+   "trades": 124,
    "wins": 26,
-   "pnl": -169.0766
+   "pnl": -172.5514
   },
   "cap": {
    "trades": 40,
