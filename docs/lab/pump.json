@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16178024.346729137,
+ "balance": 16178036.162341304,
  "positions": [
   {
    "id": 5099,
@@ -75,9 +75,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -26.3,
-   "value": -2.3013,
+   "value": -2.3139,
    "missing": 0,
-   "last_pct": -16.6
+   "last_pct": -16.73
   },
   {
    "id": 5121,
@@ -103,10 +103,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 9.0,
-   "low_pct": -0.6,
-   "value": -0.5978,
+   "low_pct": -2.5,
+   "value": -0.9963,
    "missing": 0,
-   "last_pct": 1.86
+   "last_pct": -2.46
   },
   {
    "id": 5122,
@@ -128,32 +128,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.1,
    "low_pct": -2.2,
-   "value": -0.78,
+   "value": -0.7577,
    "missing": 0,
-   "last_pct": -0.12
-  },
-  {
-   "id": 5125,
-   "kind": "call",
-   "mint": "9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump",
-   "name": "Normie",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.518993766e-05,
-   "entry": 4.69975351664e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-02T05:05:47Z",
-   "entry_ts": 1798866347,
-   "pool": "7Gr3cPmGkcS31NtLwJSReHq7n85LPuXPrUAdM2ewRxcr",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 58.0,
-   "low_pct": 0.0,
-   "value": 4.5826,
-   "missing": 0,
-   "last_pct": 57.98
+   "last_pct": 0.12
   }
  ],
  "closed": [
@@ -36016,6 +35993,29 @@
    "pnl_pct": -53.8,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 5125,
+   "kind": "call",
+   "mint": "9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump",
+   "name": "Normie",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-02T05:05:47Z",
+   "entry_market": 4.518993766e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 136.3,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-02T05:09:29Z",
+   "exit_market": 0.0001068,
+   "pnl": 11.8156,
+   "pnl_pct": 118.16,
+   "reason": "TP +100%",
+   "hold_min": 3.7
   }
  ],
  "seen": {},
@@ -36025,7 +36025,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45859,
+  "scans": 45861,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -36033,14 +36033,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T18:33:52Z",
-   7191284.0361
-  ],
-  [
-   "2026-12-28T18:35:34Z",
-   7191283.9201
-  ],
   [
    "2026-12-28T18:35:52Z",
    7191283.9201
@@ -56032,13 +56024,17 @@
   [
    "2027-01-02T05:05:47Z",
    16178021.2632
+  ],
+  [
+   "2027-01-02T05:09:29Z",
+   16178028.3159
+  ],
+  [
+   "2027-01-02T05:10:36Z",
+   16178028.1074
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-31T17:51:02Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα GI [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-31T17:53:35Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Optimus [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -57234,9 +57230,13 @@
   {
    "t": "2027-01-02T05:05:47Z",
    "msg": "ΑΓΟΡΑ Normie [SpyDefiLive] — call @ 4.51899e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2027-01-02T05:09:29Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Normie — TP +100% — +11.82$ (κορυφή +136%)"
   }
  ],
- "last_run": "2027-01-02T05:05:47Z",
+ "last_run": "2027-01-02T05:10:36Z",
  "next_id": 5126,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -57267,9 +57267,9 @@
    "cluster_pct": null,
    "peak_pct": 32.3,
    "low_pct": -21.3,
-   "value": -2.0472,
+   "value": -2.0273,
    "missing": 0,
-   "last_pct": -13.84
+   "last_pct": -13.63
   }
  ],
  "events": [
@@ -57736,10 +57736,10 @@
   "E2y6aGcEdepwSNmPb6ZW2wP78qFC2PyVrWrhTBaApump": 1798866347,
   "9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump": 1798866347
  },
- "last_dump_check": 1798866347,
+ "last_dump_check": 1798866569,
  "shield": {
-  "taken": 1584,
-  "taken_pnl": 16177923.9365,
+  "taken": 1585,
+  "taken_pnl": 16177935.7521,
   "blocked": 3533,
   "blocked_pnl": 232265407.3454,
   "cluster_n": 17,
