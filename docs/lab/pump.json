@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16178026.014980659,
+ "balance": 16178025.284881935,
  "positions": [
-  {
-   "id": 5099,
-   "kind": "call",
-   "mint": "H9qKeikv2EuifXaMCWSFQSUvNHUu2dre9R3Gmz62mvjw",
-   "name": "Ajax",
-   "channel": "SpyDefiLive",
-   "entry_market": 6.234569758e-05,
-   "entry": 6.483952548320001e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-02T02:02:28Z",
-   "entry_ts": 1798855348,
-   "pool": "EGRWwHLfME2U2rahMu6BMqonMNeG5ND2CdVFPX1CcAE9",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "DFZYHaTZiRFWo23q5NQZCBTxXGZi36ZwVNP62iyB2Vmj": 1575.26,
-    "FCwq3bwsutvpenZwwHXx8UtzvGbF43B3qGLEWDeKZYmX": 293.06,
-    "67ckzjFvrPV136YZ4moZgdMMLRfA4XWmw436vbNHMECy": 260.31,
-    "4MDQXj14W3R28bj8woreNxxCSnbMvk3DBTZoSE7CnA6v": 185.06,
-    "8kPJiQycPN3xxPhHhnHFv229JseFtHwrqzTwmZkeXFpZ": 182.97
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 6.1,
-   "low_pct": -5.2,
-   "value": -0.7301,
-   "missing": 0,
-   "last_pct": 0.42
-  },
   {
    "id": 5101,
    "kind": "call",
@@ -104,9 +75,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 9.0,
    "low_pct": -13.4,
-   "value": -0.9797,
+   "value": -0.9996,
    "missing": 0,
-   "last_pct": -2.28
+   "last_pct": -2.5
   },
   {
    "id": 5141,
@@ -36109,6 +36080,29 @@
    "pnl_pct": -41.18,
    "reason": "dump: οι insiders πούλησαν 83%",
    "hold_min": 4.9
+  },
+  {
+   "id": 5099,
+   "kind": "call",
+   "mint": "H9qKeikv2EuifXaMCWSFQSUvNHUu2dre9R3Gmz62mvjw",
+   "name": "Ajax",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-02T02:02:28Z",
+   "entry_market": 6.234569758e-05,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 6.1,
+   "low_pct": -5.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-02T08:03:41Z",
+   "exit_market": 6.261e-05,
+   "pnl": -0.7301,
+   "pnl_pct": -7.3,
+   "reason": "χρόνος",
+   "hold_min": 361.2
   }
  ],
  "seen": {},
@@ -36118,7 +36112,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45987,
+  "scans": 45989,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -36126,14 +36120,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T21:13:41Z",
-   7191242.1487
-  ],
-  [
-   "2026-12-28T21:13:48Z",
-   7191242.1487
-  ],
   [
    "2026-12-28T21:16:05Z",
    7191242.5689
@@ -56125,13 +56111,17 @@
   [
    "2027-01-02T08:02:18Z",
    16178017.7422
+  ],
+  [
+   "2027-01-02T08:03:41Z",
+   16178017.7223
+  ],
+  [
+   "2027-01-02T08:03:44Z",
+   16178017.7223
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-31T20:26:13Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα OPTIMUS [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-31T20:28:40Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα 2027 [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -57327,9 +57317,13 @@
   {
    "t": "2027-01-02T07:56:15Z",
    "msg": "ΑΓΟΡΑ NEMOTRON [SpyDefiLive] — call @ 2.38116e-05 · καθαρό"
+  },
+  {
+   "t": "2027-01-02T08:03:41Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Ajax — χρόνος — -0.73$ (κορυφή +6%)"
   }
  ],
- "last_run": "2027-01-02T08:02:18Z",
+ "last_run": "2027-01-02T08:03:44Z",
  "next_id": 5144,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -57391,9 +57385,9 @@
    "cluster_pct": null,
    "peak_pct": 54.2,
    "low_pct": 0.0,
-   "value": 1.7772,
+   "value": 1.6277,
    "missing": 0,
-   "last_pct": 27.59
+   "last_pct": 25.97
   },
   {
    "id": 5142,
@@ -57424,7 +57418,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 4
+   "missing": 6
   }
  ],
  "events": [
@@ -57890,8 +57884,8 @@
  },
  "last_dump_check": 1798876938,
  "shield": {
-  "taken": 1588,
-  "taken_pnl": 16177925.6048,
+  "taken": 1589,
+  "taken_pnl": 16177924.8747,
   "blocked": 3545,
   "blocked_pnl": 232265379.8904,
   "cluster_n": 17,
