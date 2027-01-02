@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 16178034.247014306,
+ "balance": 16178033.89169044,
  "positions": [
   {
    "id": 5046,
@@ -27,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 6.3,
    "low_pct": -11.1,
-   "value": -1.2012,
+   "value": -1.0648,
    "missing": 0,
-   "last_pct": -4.68
+   "last_pct": -3.2
   },
   {
    "id": 5050,
@@ -48,38 +48,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 36.3,
    "low_pct": -27.6,
-   "value": -2.6043,
+   "value": -2.6804,
    "missing": 0,
-   "last_pct": -19.88
-  },
-  {
-   "id": 5097,
-   "kind": "call",
-   "mint": "AechPzyckSzTBCUKeJAEN6sn953HuZykFk7g1HBxpump",
-   "name": "LiveWar",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.716512005e-05,
-   "entry": 4.9051724852e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-02T01:26:49Z",
-   "entry_ts": 1798853209,
-   "pool": "EAueKKRM9pn4wh2jE3Y9GKc35nuq2X3gpcTUNmTpArrQ",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FKyA5Vwc6VZww9DQmwGHt55pYmZjWm4WWnp43SrSunGt": 66.66,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 65.4,
-    "CnhFzG9znYPYaQBw9bvAYM2JhCaJ1QpoN6XmXwR4J9a1": 63.66,
-    "Giv8VJ7GbRvUi3S4W31fkvnJrwrYj3HCSeXriNCz7M8n": 58.61,
-    "91hsLXPcYKFXshZBQmTXkwFD7y1NrAvDG6r4ZtH6M58m": 57.18
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 13.8,
-   "low_pct": 0.0,
-   "value": 0.5058,
-   "missing": 0,
-   "last_pct": 13.81
+   "last_pct": -20.7
   }
  ],
  "closed": [
@@ -35833,6 +35804,29 @@
    "pnl_pct": -72.72,
    "reason": "SL -40%",
    "hold_min": 1.5
+  },
+  {
+   "id": 5097,
+   "kind": "call",
+   "mint": "AechPzyckSzTBCUKeJAEN6sn953HuZykFk7g1HBxpump",
+   "name": "LiveWar",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-02T01:26:49Z",
+   "entry_market": 4.716512005e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 13.8,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-02T01:29:19Z",
+   "exit_market": 4.928e-05,
+   "pnl": -0.3553,
+   "pnl_pct": -3.55,
+   "reason": "dump: οι insiders πούλησαν 66%",
+   "hold_min": 2.5
   }
  ],
  "seen": {},
@@ -35842,7 +35836,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45698,
+  "scans": 45700,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -35850,14 +35844,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T15:37:32Z",
-   7191313.6632
-  ],
-  [
-   "2026-12-28T15:39:08Z",
-   7191313.571
-  ],
   [
    "2026-12-28T15:39:47Z",
    7191313.3208
@@ -55849,13 +55835,17 @@
   [
    "2027-01-02T01:27:09Z",
    16178030.9473
+  ],
+  [
+   "2027-01-02T01:29:19Z",
+   16178030.0547
+  ],
+  [
+   "2027-01-02T01:29:22Z",
+   16178030.1465
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-31T13:44:39Z",
-   "msg": "ΑΓΟΡΑ SOLTUBE [SpyDefiLive] — call @ 2.71765e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-31T13:58:41Z",
    "msg": "ΚΛΕΙΣΙΜΟ SOLTUBE — κλείδωμα κέρδους (κορυφή +62%) — -0.83$ (κορυφή +62%)"
@@ -57051,9 +57041,13 @@
   {
    "t": "2027-01-02T01:26:49Z",
    "msg": "ΑΓΟΡΑ LiveWar [SpyDefiLive] — call @ 4.71651e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2027-01-02T01:29:19Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LiveWar — dump: οι insiders πούλησαν 66% — -0.36$ (κορυφή +14%)"
   }
  ],
- "last_run": "2027-01-02T01:27:09Z",
+ "last_run": "2027-01-02T01:29:22Z",
  "next_id": 5098,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -57084,10 +57078,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 14.8,
-   "low_pct": 0.0,
-   "value": 0.6012,
+   "low_pct": -4.7,
+   "value": -1.2053,
    "missing": 0,
-   "last_pct": 14.85
+   "last_pct": -4.72
   },
   {
    "id": 5096,
@@ -57117,7 +57111,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 5
+   "missing": 7
   }
  ],
  "events": [
@@ -57577,10 +57571,10 @@
   "5Qzv1jV6JULMh2KXSDwvBZ1rCmQ3BeahiDgENpvoTDrz": 1798852955,
   "AechPzyckSzTBCUKeJAEN6sn953HuZykFk7g1HBxpump": 1798853209
  },
- "last_dump_check": 1798853209,
+ "last_dump_check": 1798853359,
  "shield": {
-  "taken": 1579,
-  "taken_pnl": 16177933.8367,
+  "taken": 1580,
+  "taken_pnl": 16177933.4814,
   "blocked": 3512,
   "blocked_pnl": 232265437.7114,
   "cluster_n": 17,
